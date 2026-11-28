@@ -1,43 +1,43 @@
 {
-  "updated": "2026-11-27T21:49:25Z",
+  "updated": "2026-11-28T20:45:18Z",
   "topics": {
     "Chemistry": {
       "emoji": "🧪",
       "articles": [
         {
-          "title": "Alien life in sulfuric acid? A surprising possible alternative to water",
-          "summary": "Alien life in sulfuric acid? Recent studies show how some kinds of organic molecules and even DNA can survive in the highly corrosive acid. The post Alien life in sulfuric acid? A surprising possible alternative to…",
-          "url": "https://earthsky.org/space/alien-life-in-sulfuric-acid-astrobiology/",
-          "source": "EarthSky",
-          "date": "2026-11-25"
-        },
-        {
-          "title": "Common sleep and anxiety drugs could be harming aging brains",
-          "summary": "Nearly one in three older adults with dementia or other cognitive disorders takes potentially harmful medications that can worsen brain function and increase the risk of hospitalization and premature death. Despite…",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261124055854.htm",
-          "source": "Science Daily",
-          "date": "2026-11-25"
-        },
-        {
-          "title": "What is a thought made of? Why human consciousness may be beyond AI’s reach",
-          "summary": "A new theory suggests that the brain may chemically encode and retrieve memories rather than relying solely on electrical signals. Researchers propose that interactions between brain cells and their molecular…",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261124055712.htm",
-          "source": "Science Daily",
-          "date": "2026-11-25"
-        },
-        {
-          "title": "Ozone hole one of the largest in decades",
-          "summary": "In contrast to the 2025 seasonal ozone hole above Antarctica, which was the fifth smallest since 1992, this year's ozone hole ranks as one of the largest in 48 years, based on long-term atmospheric observations…",
-          "url": "https://phys.org/news/2026-11-ozone-hole-largest-decades.html",
+          "title": "AI simulates electron hops over far longer times than conventional quantum calculations",
+          "summary": "To predict how a material will behave, we need to know which atoms are located where. This allows us, for example, to explain whether a material is suitable as a catalyst for certain chemical reactions. But often, that…",
+          "url": "https://phys.org/news/2026-11-ai-simulates-electron-longer-conventional.html",
           "source": "Phys.org",
           "date": "2026-11-27"
         },
         {
-          "title": "Ultracold atoms could help unravel a major flaw in quantum theory",
-          "summary": "Standard quantum theory struggles to predict how long a particle will take to get from one place to another, but an experiment with ultracold atoms could help rule out some interpretations",
-          "url": "https://www.newscientist.com/article/2600718-ultracold-atoms-could-help-unravel-a-major-flaw-in-quantum-theory/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist",
-          "date": "2026-11-26"
+          "title": "Targeted conversion of carbon dioxide into chemical feedstocks: CO₂ helps shape its own catalyst",
+          "summary": "Electrochemists at the University of Duisburg-Essen have discovered through computer simulations that carbon dioxide (CO₂) helps shape the surface of its own catalyst when the catalyst is restructured using voltage…",
+          "url": "https://phys.org/news/2026-11-conversion-carbon-dioxide-chemical-feedstocks.html",
+          "source": "Phys.org",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "Two overlooked “forever chemicals” linked to up to 2.5 times the odds of liver cancer",
+          "summary": "Scientists have linked two lesser-known “forever chemicals” to up to 2.5 times the odds of developing liver cancer. The findings reveal a potentially dangerous interaction between chemical exposure and a genetic…",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261127203625.htm",
+          "source": "Science Daily",
+          "date": "2026-11-28"
+        },
+        {
+          "title": "Symmetry shortcut narrows the search for hidden magnetic patterns",
+          "summary": "In some magnetic materials, the spins of individual atoms line up in highly ordered patterns but point in directions that almost completely cancel out, leaving the material unmagnetized. The exact arrangement of these…",
+          "url": "https://phys.org/news/2026-11-symmetry-shortcut-narrows-hidden-magnetic.html",
+          "source": "Phys.org",
+          "date": "2026-11-28"
+        },
+        {
+          "title": "RNA discovery reveals how gut bacterium adapts to life in intestinal mucus",
+          "summary": "The mucus layer in the human gut is a tough place for bacteria: nutrients are scarce, and conditions are harsh. How do bacteria adapt to such extreme environments? Researchers at the Helmholtz Institute for RNA-based…",
+          "url": "https://phys.org/news/2026-11-rna-discovery-reveals-gut-bacterium.html",
+          "source": "Phys.org",
+          "date": "2026-11-28"
         }
       ]
     },
@@ -45,25 +45,11 @@
       "emoji": "🚀",
       "articles": [
         {
-          "title": "Hera reveals stadium-sized asteroid crater from spacecraft impact",
-          "summary": "Arriving at the site of humankind's first planetary defense experiment, the European Space Agency's Hera mission has found a miniature world of surprises. Dimorphos—the small asteroid whose orbit around a second, larger…",
-          "url": "https://phys.org/news/2026-11-hera-reveals-stadium-sized-asteroid.html",
-          "source": "Phys.org",
-          "date": "2026-11-27"
-        },
-        {
           "title": "NASA Eyes Crop Candidates for Future Menus",
           "summary": "As NASA prepares for future missions to the Moon and Mars, researchers are studying crops that could provide astronauts with fresh food, nutrition, and variety far from Earth. Such crop variety can help with menus in…",
           "url": "https://science.nasa.gov/directorates/smd/nasa-eyes-crop-candidates-for-future-menus/",
           "source": "NASA",
           "date": "2026-11-25"
-        },
-        {
-          "title": "Strawberries, cucumbers and lemon basil show promise for future moon and Mars menus",
-          "summary": "As NASA prepares for future missions to the moon and Mars, researchers are studying crops that could provide astronauts with fresh food, nutrition and variety far from Earth. Such crop variety can help with menus in…",
-          "url": "https://phys.org/news/2026-11-strawberries-cucumbers-lemon-basil-future.html",
-          "source": "Phys.org",
-          "date": "2026-11-27"
         },
         {
           "title": "Artemis III Astronaut Andre Douglas Visits VAB",
@@ -78,6 +64,20 @@
           "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
           "source": "NASA",
           "date": "2026-11-27"
+        },
+        {
+          "title": "Dropping missiles from orbit? 2 European companies sign agreement to study the idea",
+          "summary": "Atmos Space Cargo will fly its first Phoenix cargo-return capsule on SpaceX's Bandwagon 3 rideshare mission, which is scheduled to launch this spring.",
+          "url": "https://www.space.com/technology/dropping-missiles-from-orbit-2-european-companies-sign-agreement-to-study-the-idea",
+          "source": "Space.com",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "Visible planets and night sky guide for November and December",
+          "summary": "Visible planets and night sky guide: Tomorrow morning, the waning gibbous moon gleams near Mars, Jupiter, and the star Regulus, Heart of Leo the Lion. The post Visible planets and night sky guide for November and…",
+          "url": "https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/",
+          "source": "EarthSky",
+          "date": "2026-11-28"
         }
       ]
     },
@@ -99,25 +99,25 @@
           "date": "2026-11-27"
         },
         {
-          "title": "Study shows path to more resilient future for Canada's forests",
-          "summary": "Mountain pine beetles have killed millions of lodgepole pines across western North America since the 1990s, but some trees have proved more resilient than others. New research suggests part of the difference is genetic…",
-          "url": "https://phys.org/news/2026-11-path-resilient-future-canada-forests.html",
-          "source": "Phys.org",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "How mammals zigzagged their way to modern posture",
-          "summary": "This is the story of how mammals came to dominate the Earth—and the crooked evolutionary path they trod en route. Early mammals and their ancestors left behind fossilized bones, footprints and lots of questions about…",
-          "url": "https://phys.org/news/2026-11-mammals-zigzagged-modern-posture.html",
-          "source": "Phys.org",
-          "date": "2026-11-27"
-        },
-        {
           "title": "Seeking Refuge on Resolution Island",
           "summary": "New Zealanders have long envisioned the island as a predator-free zone for native birds, but swimming stoats have shown a resolve of their own.",
           "url": "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/",
           "source": "NASA",
           "date": "2026-11-26"
+        },
+        {
+          "title": "This 345-million-year-old fossil had scientists fooled for decades",
+          "summary": "A famous 345-million-year-old fossil has turned out to be something entirely different from what scientists believed for decades. Advanced X-ray imaging revealed hidden gills and thousands of tiny teeth, exposing a…",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261125045307.htm",
+          "source": "Science Daily",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "New technologies help Natural History Museum uncover 92 species in its transformed gardens",
+          "summary": "The Natural History Museum's transformed gardens in South Kensington are revealing new insights into London's urban wildlife. Among the 92 species recorded at the site for the first time between its reopening in July…",
+          "url": "https://phys.org/news/2026-11-technologies-natural-history-museum-uncover.html",
+          "source": "Phys.org",
+          "date": "2026-11-28"
         }
       ]
     },
@@ -132,32 +132,32 @@
           "date": "2026-11-27"
         },
         {
-          "title": "Melting Barents Sea ice gives Eastern Europe's farmers a spring boost",
-          "summary": "For decades, sea ice in the Barents Sea, a part of the Arctic Ocean north of Norway and Russia, has been shrinking as the Arctic warms. The loss of so much ice can alter weather patterns well beyond the polar region…",
-          "url": "https://phys.org/news/2026-11-barents-sea-ice-eastern-europe.html",
-          "source": "Phys.org",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Carbon storage wells linked to earthquakes near Canadian city",
-          "summary": "People across Edmonton, Canada, felt the ground shake on April 1 and again on May 9, 2026. After the May quake, the Alberta Energy Regulator said it had received no reports of damage or injuries. Researchers have now…",
-          "url": "https://phys.org/news/2026-11-carbon-storage-wells-linked-earthquakes.html",
-          "source": "Phys.org",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Fine particle pollution may weaken spring greening by clogging leaf pores",
-          "summary": "Each spring, warmer temperatures can bring earlier leaf-out, while rising atmospheric carbon dioxide can stimulate plant growth, allowing land ecosystems to absorb more carbon. Yet a study published in Nature Plants on…",
-          "url": "https://phys.org/news/2026-11-fine-particle-pollution-weaken-greening.html",
-          "source": "Phys.org",
-          "date": "2026-11-27"
-        },
-        {
           "title": "Scientists discover mysterious lakes more than a mile beneath the Red Sea",
           "summary": "More than a mile beneath the surface of the Red Sea, scientists have discovered rare underwater lakes that could reveal secrets about Earth's ancient oceans and the possibility of alien life. Known as brine pools, these…",
           "url": "https://www.sciencedaily.com/releases/2026/11/261125045259.htm",
           "source": "Science Daily",
           "date": "2026-11-26"
+        },
+        {
+          "title": "Fiber-optic sensing unearths surprising complexity in small California earthquake",
+          "summary": "More than 20,000 earthquakes are located worldwide each year, but the vast majority of those are small—many too small to be felt by humans. Scientists have historically assumed most of these small earthquakes break as…",
+          "url": "https://phys.org/news/2026-11-fiber-optic-unearths-complexity-small.html",
+          "source": "Phys.org",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "Why a warmer atmosphere doesn't guarantee more water in rivers",
+          "summary": "Austria experienced an exceptional drought in 2026. From the start of the year until the end of October, rainfall was around a third lower than the long-term average. The consequences are low river flows and groundwater…",
+          "url": "https://phys.org/news/2026-11-warmer-atmosphere-doesnt-rivers.html",
+          "source": "Phys.org",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "12 grains of dust found high in Earth's atmosphere reveal secrets of water at the edge of the solar system",
+          "summary": "Grains of dust found floating in Earth's stratosphere hold the secrets of a special kind of 'heavy' water that seems to be abundant in the outer solar system.",
+          "url": "https://www.space.com/astronomy/solar-system/12-grains-of-dust-found-high-in-earths-atmosphere-reveal-secrets-of-water-at-the-edge-of-the-solar-system",
+          "source": "Space.com",
+          "date": "2026-11-28"
         }
       ]
     },
@@ -186,24 +186,38 @@
           "date": "2026-11-26"
         },
         {
-          "title": "IBM quantum computer solves problem classical computers can’t in just 15 minutes",
-          "summary": "IBM and University of Chicago researchers have demonstrated that a quantum computer can complete an extraordinarily complex calculation in just 15 minutes, beyond the practical reach of leading classical computing…",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261123231244.htm",
+          "title": "Scientists create stunning, non-fading paint without a single pigment",
+          "summary": "Researchers have developed a pigment-free coating that delivers the rich, glossy appearance of automotive paint without the problem of fading. Inspired by nature, the technology uses microscopic silicon spheres to…",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
           "source": "Science Daily",
-          "date": "2026-11-24"
+          "date": "2026-11-28"
         },
         {
-          "title": "Is AI‑assisted thinking devaluing business degrees?",
-          "summary": "As AI models improve, high-quality knowledge is becoming easier to access. A degree therefore has to certify something more durable than the ability to retrieve knowledge or produce a plausible answer. It must show that…",
-          "url": "https://phys.org/news/2026-11-aiassisted-devaluing-business-degrees.html",
-          "source": "Phys.org",
-          "date": "2026-11-27"
+          "title": "A serious drone shortage is brewing. These are the six Black Friday drone deals you'll want to grab now",
+          "summary": "Black Friday may be over but you can still snap up major drone savings before Cyber Monday hits. And with the U.S. drone import ban impacting stock levels, you'll want to grab these drone deals before they're gone.",
+          "url": "https://www.space.com/technology/drones/a-serious-drone-shortage-is-brewing-these-are-the-six-black-friday-drone-deals-youll-want-to-grab-now",
+          "source": "Space.com",
+          "date": "2026-11-28"
         }
       ]
     },
     "Physics": {
       "emoji": "⚡",
       "articles": [
+        {
+          "title": "Lab experiment shows how electrons gain energy during magnetic reconnection",
+          "summary": "Within a plasma, magnetic field lines can break apart and join up again in a new arrangement, releasing huge amounts of stored magnetic energy in the process. Named magnetic reconnection, this phenomenon is known to…",
+          "url": "https://phys.org/news/2026-11-lab-electrons-gain-energy-magnetic.html",
+          "source": "Phys.org",
+          "date": "2026-11-28"
+        },
+        {
+          "title": "Battery-free implant harvests ultrasound energy and glows to reveal its condition",
+          "summary": "Implantable bioelectronics enable health care professionals to continuously monitor patients' physiological conditions, deliver targeted treatments and support recovery. However, once implanted, these devices are…",
+          "url": "https://phys.org/news/2026-11-battery-free-implant-harvests-ultrasound.html",
+          "source": "Phys.org",
+          "date": "2026-11-27"
+        },
         {
           "title": "Particles not seen before have been observed in a quantum simulator",
           "summary": "Physicists long held that all particles fall under categories of bosons or fermions, but a new experiment offers evidence that a third and long-debated class is possible after all",
@@ -212,18 +226,11 @@
           "date": "2026-11-27"
         },
         {
-          "title": "Peppermint oil significantly lowers blood pressure in just 20 days",
-          "summary": "Peppermint oil may have a surprisingly powerful effect on blood pressure. In a randomized study of 40 adults, researchers found that taking small doses twice daily for 20 days lowered systolic blood pressure by an…",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261123231553.htm",
+          "title": "Scientists may have discovered the hidden root cause of allergies",
+          "summary": "Scientists are challenging decades of medical thinking with a surprising hypothesis that allergies may begin with an energy failure inside the body's protective barrier cells rather than an overactive immune system…",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261128014255.htm",
           "source": "Science Daily",
-          "date": "2026-11-25"
-        },
-        {
-          "title": "European oil and gas firms likely downplayed energy crisis profits, study finds",
-          "summary": "Following the Russian attack on Ukraine in February 2022, energy costs rose sharply and many households and businesses felt the financial burden immediately. Oil and gas companies, however, were making extraordinary…",
-          "url": "https://phys.org/news/2026-11-european-oil-gas-firms-downplayed.html",
-          "source": "Phys.org",
-          "date": "2026-11-27"
+          "date": "2026-11-28"
         },
         {
           "title": "The lowest price ever on the Canon EOS R6 II tops some of the best Black Friday camera deals we've seen today",
