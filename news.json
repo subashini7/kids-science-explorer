@@ -1,22 +1,22 @@
 {
-  "updated": "2026-11-29T21:09:36Z",
+  "updated": "2026-12-01T03:34:51Z",
   "topics": {
     "Chemistry": {
       "emoji": "🧪",
       "articles": [
         {
-          "title": "AI simulates electron hops over far longer times than conventional quantum calculations",
-          "summary": "To predict how a material will behave, we need to know which atoms are located where. This allows us, for example, to explain whether a material is suitable as a catalyst for certain chemical reactions. But often, that…",
-          "url": "https://phys.org/news/2026-11-ai-simulates-electron-longer-conventional.html",
+          "title": "A new portable technology for faster detection of respiratory viruses",
+          "summary": "Rapid, reliable detection of respiratory viruses is essential for controlling infectious diseases and responding to future outbreaks. Polymerase chain reaction (PCR) is widely recognized as a reliable method for…",
+          "url": "https://phys.org/news/2026-11-portable-technology-faster-respiratory-viruses.html",
           "source": "Phys.org",
-          "date": "2026-11-27"
+          "date": "2026-12-01"
         },
         {
-          "title": "Targeted conversion of carbon dioxide into chemical feedstocks: CO₂ helps shape its own catalyst",
-          "summary": "Electrochemists at the University of Duisburg-Essen have discovered through computer simulations that carbon dioxide (CO₂) helps shape the surface of its own catalyst when the catalyst is restructured using voltage…",
-          "url": "https://phys.org/news/2026-11-conversion-carbon-dioxide-chemical-feedstocks.html",
-          "source": "Phys.org",
-          "date": "2026-11-27"
+          "title": "A single injection could help stop osteoarthritis in its tracks",
+          "summary": "Researchers have identified a powerful natural defender of cartilage that could open the door to new treatments for osteoarthritis. The protein, called SHP, prevents the activity of enzymes responsible for cartilage…",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130004230.htm",
+          "source": "Science Daily",
+          "date": "2026-11-30"
         },
         {
           "title": "Why damaged nerves struggle to heal may come down to a single protein",
@@ -33,10 +33,10 @@
           "date": "2026-11-28"
         },
         {
-          "title": "Symmetry shortcut narrows the search for hidden magnetic patterns",
-          "summary": "In some magnetic materials, the spins of individual atoms line up in highly ordered patterns but point in directions that almost completely cancel out, leaving the material unmagnetized. The exact arrangement of these…",
-          "url": "https://phys.org/news/2026-11-symmetry-shortcut-narrows-hidden-magnetic.html",
-          "source": "Phys.org",
+          "title": "CRISPR is now being used to control genes, not just edit them",
+          "summary": "CRISPR-based treatments that work by turning genes on or off are being tested in trials, and could be even more powerful than conventional gene editing",
+          "url": "https://www.newscientist.com/article/2601111-crispr-is-now-being-used-to-control-genes-instead-of-editing-them/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist",
           "date": "2026-11-28"
         }
       ]
@@ -45,18 +45,32 @@
       "emoji": "🚀",
       "articles": [
         {
-          "title": "Artemis III Astronaut Andre Douglas Visits VAB",
-          "summary": "NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17…",
-          "url": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
+          "title": "Hubble Studies Galaxy Similar to Milky Way",
+          "summary": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394…",
+          "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
           "source": "NASA",
-          "date": "2026-11-27"
+          "date": "2026-11-30"
         },
         {
-          "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
-          "summary": "NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency…",
-          "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
+          "title": "Nuclear pathfinder mission to Ceres could usher in era of interplanetary transport",
+          "summary": "The dwarf planet Ceres has long captivated astrobiologists with the possibility that its rich chemistry could have given rise to ancient microbial life. NASA's Dawn mission, which orbited this main-belt asteroid in…",
+          "url": "https://phys.org/news/2026-11-nuclear-pathfinder-mission-ceres-usher.html",
+          "source": "Phys.org",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Ripples in space-time detected by NASA spacecraft could reveal alien worlds",
+          "summary": "LISA space observatory could detect a hidden population of planets orbiting dead stars using gravitational waves.",
+          "url": "https://www.space.com/astronomy/exoplanets/ripples-in-space-time-detected-by-nasa-spacecraft-could-reveal-alien-worlds",
+          "source": "Space.com",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
+          "summary": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or…",
+          "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
           "source": "NASA",
-          "date": "2026-11-27"
+          "date": "2026-11-30"
         },
         {
           "title": "On this day in space! Nov. 29, 1969: Australia launches its 1st spacecraft, the Weapons Research Establishment Satellite, on a Redstone rocket",
@@ -64,40 +78,12 @@
           "url": "https://www.space.com/space-exploration/on-this-day-in-space-november-29-2026",
           "source": "Space.com",
           "date": "2026-11-29"
-        },
-        {
-          "title": "Dropping missiles from orbit? 2 European companies sign agreement to study the idea",
-          "summary": "Atmos Space Cargo will fly its first Phoenix cargo-return capsule on SpaceX's Bandwagon 3 rideshare mission, which is scheduled to launch this spring.",
-          "url": "https://www.space.com/technology/dropping-missiles-from-orbit-2-european-companies-sign-agreement-to-study-the-idea",
-          "source": "Space.com",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "APOD: 2026 November 27 – The Moon Watchers",
-          "summary": "APOD Science APOD APOD: 2026 November 27 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or…",
-          "url": "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/",
-          "source": "NASA",
-          "date": "2026-11-27"
         }
       ]
     },
     "Animals & Nature": {
       "emoji": "🐾",
       "articles": [
-        {
-          "title": "Seeking Refuge on Resolution Island",
-          "summary": "New Zealanders have long envisioned the island as a predator-free zone for native birds, but swimming stoats have shown a resolve of their own.",
-          "url": "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/",
-          "source": "NASA",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "New technologies help Natural History Museum uncover 92 species in its transformed gardens",
-          "summary": "The Natural History Museum's transformed gardens in South Kensington are revealing new insights into London's urban wildlife. Among the 92 species recorded at the site for the first time between its reopening in July…",
-          "url": "https://phys.org/news/2026-11-technologies-natural-history-museum-uncover.html",
-          "source": "Phys.org",
-          "date": "2026-11-28"
-        },
         {
           "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
           "summary": "Prehistoric humans may have collected colorful stones, fossils, and ancient tools as personal keepsakes as far back as 500,000 years ago. Scientists propose that this seemingly ordinary behavior helped shape the…",
@@ -111,13 +97,6 @@
           "url": "https://www.sciencedaily.com/releases/2026/11/261127203635.htm",
           "source": "Science Daily",
           "date": "2026-11-29"
-        },
-        {
-          "title": "Blackbirds may recognize venomous snakes without ever encountering them",
-          "summary": "Red-winged blackbirds may possess a remarkable ability to distinguish dangerous snakes from relatively harmless ones, even without previous experience encountering them. Researchers at Oregon State University discovered…",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
-          "source": "Science Daily",
-          "date": "2026-11-29"
         }
       ]
     },
@@ -125,24 +104,24 @@
       "emoji": "🌍",
       "articles": [
         {
-          "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
-          "summary": "An earthquake with a preliminary magnitude of 5 rattled a swath of Southern California on Saturday morning, but there were no immediate reports of injuries or significant damage.",
-          "url": "https://phys.org/news/2026-11-magnitude-earthquake-california-usgs-injuries.html",
+          "title": "Ancient geological structures may have shaped hidden valleys on the Antarctic seafloor",
+          "summary": "What lies beneath the ocean in front of Antarctic glaciers may hold clues to both the continent's ancient geological history and its changing ice environment. New seafloor observations from Lützow-Holm Bay, East…",
+          "url": "https://phys.org/news/2026-11-ancient-geological-hidden-valleys-antarctic.html",
           "source": "Phys.org",
-          "date": "2026-11-29"
+          "date": "2026-11-30"
         },
         {
-          "title": "Fiber-optic sensing unearths surprising complexity in small California earthquake",
-          "summary": "More than 20,000 earthquakes are located worldwide each year, but the vast majority of those are small—many too small to be felt by humans. Scientists have historically assumed most of these small earthquakes break as…",
-          "url": "https://phys.org/news/2026-11-fiber-optic-unearths-complexity-small.html",
+          "title": "New landslide model tracks debris beyond slope collapse to better predict hazards",
+          "summary": "With the Golden State's mix of wildfires and El Niño storms, Californians are all too aware of the hazards posed by landslides. But in truth, more lives, livelihoods and infrastructure are vulnerable than most risk…",
+          "url": "https://phys.org/news/2026-11-landslide-tracks-debris-slope-collapse.html",
           "source": "Phys.org",
-          "date": "2026-11-27"
+          "date": "2026-12-01"
         },
         {
-          "title": "12 grains of dust found high in Earth's atmosphere reveal secrets of water at the edge of the solar system",
-          "summary": "Grains of dust found floating in Earth's stratosphere hold the secrets of a special kind of 'heavy' water that seems to be abundant in the outer solar system.",
-          "url": "https://www.space.com/astronomy/solar-system/12-grains-of-dust-found-high-in-earths-atmosphere-reveal-secrets-of-water-at-the-edge-of-the-solar-system",
-          "source": "Space.com",
+          "title": "Venus brightest before dawn this week",
+          "summary": "Check out Venus at its brightest in the morning sky this week. It'll reach greatest brilliancy on November 29, 2026. Look east before sunrise. The post Venus brightest before dawn this week first appeared on EarthSky .",
+          "url": "https://earthsky.org/astronomy-essentials/venus-brightest-greatest-brilliancy-greatest-illuminated-extent-2/",
+          "source": "EarthSky",
           "date": "2026-11-28"
         },
         {
@@ -151,13 +130,6 @@
           "url": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/",
           "source": "NASA",
           "date": "2026-11-27"
-        },
-        {
-          "title": "Venus brightest before dawn this week",
-          "summary": "Check out Venus at its brightest in the morning sky this week. It'll reach greatest brilliancy on November 29, 2026. Look east before sunrise. The post Venus brightest before dawn this week first appeared on EarthSky .",
-          "url": "https://earthsky.org/astronomy-essentials/venus-brightest-greatest-brilliancy-greatest-illuminated-extent-2/",
-          "source": "EarthSky",
-          "date": "2026-11-28"
         }
       ]
     },
@@ -165,18 +137,25 @@
       "emoji": "🤖",
       "articles": [
         {
-          "title": "Harvard’s tiny UV light chip could help shrink quantum computers",
-          "summary": "Harvard-led researchers have developed a microscopic device that generates 120 times more ultraviolet light than previous comparable approaches by efficiently converting red light into UV. The breakthrough could unlock…",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
+          "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+          "summary": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish…",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
           "source": "Science Daily",
-          "date": "2026-11-27"
+          "date": "2026-12-01"
         },
         {
-          "title": "The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret",
-          "summary": "The narwhal’s iconic spiral tusk, once prized in Europe as the horn of a mythical unicorn, conceals an extraordinary feat of natural engineering. Using advanced X-ray technology, an international team of scientists…",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
-          "source": "Science Daily",
-          "date": "2026-11-27"
+          "title": "Flashing hologram demonstrates a new type of optical meta-atom",
+          "summary": "Researchers have demonstrated a new type of optical meta-atom for visible light that can be switched on and off electrically. The technology was demonstrated with a hologram of a flashing star. According to the…",
+          "url": "https://phys.org/news/2026-11-hologram-optical-meta-atom.html",
+          "source": "Phys.org",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "AI tutor kept students working on difficult math—but real teachers made it feel easier",
+          "summary": "An AI tutor pushed students to put more effort into solving difficult math problems but failed to match the wider benefits of human teaching in a study published in the British Journal of Educational Technology…",
+          "url": "https://phys.org/news/2026-11-ai-students-difficult-math-real.html",
+          "source": "Phys.org",
+          "date": "2026-11-30"
         },
         {
           "title": "Exploring a giant Mars canyon with a swarm of robots",
@@ -191,13 +170,6 @@
           "url": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
           "source": "Science Daily",
           "date": "2026-11-28"
-        },
-        {
-          "title": "Two experiments extend qubit lifetime without repeated error syndrome measurements",
-          "summary": "Quantum technologies, systems that process, store or collect data leveraging quantum mechanical effects, may outperform their classical counterparts in some tasks. However, the delicate quantum states they use to encode…",
-          "url": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html",
-          "source": "Phys.org",
-          "date": "2026-11-29"
         }
       ]
     },
@@ -205,32 +177,32 @@
       "emoji": "⚡",
       "articles": [
         {
-          "title": "Proposed experiment with ultracold atoms could settle a decades-old debate about quantum particle arrival times",
-          "summary": "Despite its success in explaining phenomena such as the wavelike behavior of particles, quantum theory has no universally accepted answer to what seems like a very basic question: How long does it take a particle to…",
-          "url": "https://phys.org/news/2026-11-ultracold-atoms-decades-debate-quantum.html",
-          "source": "Phys.org",
-          "date": "2026-11-29"
+          "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
+          "summary": "New research challenges a Nobel Prize-winning understanding of hearing, revealing that low-frequency sounds trigger synchronized vibrations across distant regions of the inner ear. The discovery could transform…",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
+          "source": "Science Daily",
+          "date": "2026-11-30"
         },
         {
-          "title": "Lab experiment shows how electrons gain energy during magnetic reconnection",
-          "summary": "Within a plasma, magnetic field lines can break apart and join up again in a new arrangement, releasing huge amounts of stored magnetic energy in the process. Named magnetic reconnection, this phenomenon is known to…",
-          "url": "https://phys.org/news/2026-11-lab-electrons-gain-energy-magnetic.html",
+          "title": "No smooth fluid with one pressure holds open the classic wormhole in the simplest gravity coupling curvature to matter",
+          "summary": "Can a wormhole be held open by the simplest kind of matter, a fluid with the same pressure in every direction, if gravity is modified? My colleague Davide Batic, our doctoral student Mark Essa Sukaiti and I tested this…",
+          "url": "https://phys.org/news/2026-11-smooth-fluid-pressure-classic-wormhole.html",
           "source": "Phys.org",
-          "date": "2026-11-28"
+          "date": "2026-11-30"
         },
         {
-          "title": "Battery-free implant harvests ultrasound energy and glows to reveal its condition",
-          "summary": "Implantable bioelectronics enable health care professionals to continuously monitor patients' physiological conditions, deliver targeted treatments and support recovery. However, once implanted, these devices are…",
-          "url": "https://phys.org/news/2026-11-battery-free-implant-harvests-ultrasound.html",
-          "source": "Phys.org",
-          "date": "2026-11-27"
+          "title": "Alpenglow Bathes Himalayas in Gold",
+          "summary": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
+          "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
+          "source": "NASA",
+          "date": "2026-11-30"
         },
         {
-          "title": "Particles not seen before have been observed in a quantum simulator",
-          "summary": "Physicists long held that all particles fall under categories of bosons or fermions, but a new experiment offers evidence that a third and long-debated class is possible after all",
-          "url": "https://www.newscientist.com/article/2600979-particles-not-seen-before-have-been-observed-in-a-quantum-simulator/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist",
-          "date": "2026-11-27"
+          "title": "Night owls face a 70% higher risk of early retirement due to poor health",
+          "summary": "Night owls may face a significantly higher risk of being forced into early retirement due to poor health. A 12-year Finnish study found that people who naturally preferred staying up late were 70% more likely to receive…",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261128014308.htm",
+          "source": "Science Daily",
+          "date": "2026-11-30"
         },
         {
           "title": "Scientists may have discovered the hidden root cause of allergies",
