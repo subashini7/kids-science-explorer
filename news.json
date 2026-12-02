@@ -1,15 +1,22 @@
 {
-  "updated": "2026-12-01T03:34:51Z",
+  "updated": "2026-12-02T11:35:53Z",
   "topics": {
     "Chemistry": {
       "emoji": "🧪",
       "articles": [
         {
-          "title": "A new portable technology for faster detection of respiratory viruses",
-          "summary": "Rapid, reliable detection of respiratory viruses is essential for controlling infectious diseases and responding to future outbreaks. Polymerase chain reaction (PCR) is widely recognized as a reliable method for…",
-          "url": "https://phys.org/news/2026-11-portable-technology-faster-respiratory-viruses.html",
-          "source": "Phys.org",
+          "title": "A forgotten World War II invention inspires “super ice” that rivals concrete in strength",
+          "summary": "Researchers have transformed ordinary ice into a remarkably tough material that rivals concrete in compressive strength. By combining tiny plant-based crystals with a specially designed protein, scientists created a…",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
+          "source": "Science Daily",
           "date": "2026-12-01"
+        },
+        {
+          "title": "Popular artificial sweetener contains a chemical that can break apart human DNA",
+          "summary": "A chemical found in the popular artificial sweetener sucralose and produced during its digestion can damage DNA in human cells, laboratory experiments reveal. Researchers also uncovered concerning effects on gut health…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202040211.htm",
+          "source": "Science Daily",
+          "date": "2026-12-02"
         },
         {
           "title": "A single injection could help stop osteoarthritis in its tracks",
@@ -19,31 +26,31 @@
           "date": "2026-11-30"
         },
         {
-          "title": "Why damaged nerves struggle to heal may come down to a single protein",
-          "summary": "Mount Sinai scientists have discovered a hidden molecular brake that restricts the regeneration of damaged nerve fibers. Releasing this brake improved movement and sensory recovery in injured mice, raising hopes for new…",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
+          "title": "A tiny electronic device that learns like the brain could transform AI",
+          "summary": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity. The technology uses special oxide materials to mimic fundamental…",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
           "source": "Science Daily",
-          "date": "2026-11-29"
+          "date": "2026-12-01"
         },
         {
-          "title": "Two overlooked “forever chemicals” linked to up to 2.5 times the odds of liver cancer",
-          "summary": "Scientists have linked two lesser-known “forever chemicals” to up to 2.5 times the odds of developing liver cancer. The findings reveal a potentially dangerous interaction between chemical exposure and a genetic…",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261127203625.htm",
-          "source": "Science Daily",
-          "date": "2026-11-28"
-        },
-        {
-          "title": "CRISPR is now being used to control genes, not just edit them",
-          "summary": "CRISPR-based treatments that work by turning genes on or off are being tested in trials, and could be even more powerful than conventional gene editing",
-          "url": "https://www.newscientist.com/article/2601111-crispr-is-now-being-used-to-control-genes-instead-of-editing-them/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist",
-          "date": "2026-11-28"
+          "title": "Fluorinated semiconductor tackles air instability in organic electronics",
+          "summary": "Organic semiconductors are attracting growing interest as alternatives to conventional inorganic semiconductors such as silicon. Made from carbon-based molecules, they can be lightweight, flexible and potentially less…",
+          "url": "https://phys.org/news/2026-12-fluorinated-semiconductor-tackles-air-instability.html",
+          "source": "Phys.org",
+          "date": "2026-12-02"
         }
       ]
     },
     "Space & Astronomy": {
       "emoji": "🚀",
       "articles": [
+        {
+          "title": "The Gaia space telescope has made an extraordinary map of our galaxy",
+          "summary": "The European Space Agency’s Gaia space telescope has released the first half of its 11-year trove of data, shining a light on billions of stars, black holes and exoplanets in the Milky Way and beyond",
+          "url": "https://www.newscientist.com/article/2601819-the-gaia-space-telescope-has-made-an-extraordinary-map-of-our-galaxy/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist",
+          "date": "2026-12-02"
+        },
         {
           "title": "Hubble Studies Galaxy Similar to Milky Way",
           "summary": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394…",
@@ -52,10 +59,10 @@
           "date": "2026-11-30"
         },
         {
-          "title": "Nuclear pathfinder mission to Ceres could usher in era of interplanetary transport",
-          "summary": "The dwarf planet Ceres has long captivated astrobiologists with the possibility that its rich chemistry could have given rise to ancient microbial life. NASA's Dawn mission, which orbited this main-belt asteroid in…",
-          "url": "https://phys.org/news/2026-11-nuclear-pathfinder-mission-ceres-usher.html",
-          "source": "Phys.org",
+          "title": "A vision of the future: SpaceX goes a full month without a Falcon 9 Starlink launch",
+          "summary": "SpaceX didn't launch a single Starlink mission with its Falcon 9 rocket in November, the first time such a drought had occurred since November 2022.",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/a-vision-of-the-future-spacex-goes-a-full-month-without-a-falcon-9-starlink-launch",
+          "source": "Space.com",
           "date": "2026-12-01"
         },
         {
@@ -66,18 +73,11 @@
           "date": "2026-11-30"
         },
         {
-          "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
-          "summary": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or…",
-          "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
+          "title": "Hubble Spots Sea of Stars",
+          "summary": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA&#8217;s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely…",
+          "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
           "source": "NASA",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "On this day in space! Nov. 29, 1969: Australia launches its 1st spacecraft, the Weapons Research Establishment Satellite, on a Redstone rocket",
-          "summary": "On Nov. 29, 1969, the first Australian satellite launched. It was called the Weapons Research Establishment Satellite. Here's why it mattered.",
-          "url": "https://www.space.com/space-exploration/on-this-day-in-space-november-29-2026",
-          "source": "Space.com",
-          "date": "2026-11-29"
+          "date": "2026-12-01"
         }
       ]
     },
@@ -85,18 +85,25 @@
       "emoji": "🐾",
       "articles": [
         {
-          "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
-          "summary": "Prehistoric humans may have collected colorful stones, fossils, and ancient tools as personal keepsakes as far back as 500,000 years ago. Scientists propose that this seemingly ordinary behavior helped shape the…",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+          "title": "Scientists create an “invisibility cloak” that could transform diabetes treatment",
+          "summary": "Scientists have developed an ultrathin “invisibility cloak” inspired by human egg cells that protects transplanted insulin-producing cells from immune attacks. The technology kept most treated diabetic mice…",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261128014310.htm",
           "source": "Science Daily",
-          "date": "2026-11-29"
+          "date": "2026-12-02"
         },
         {
-          "title": "Memory loss may not be the first warning sign of Alzheimer’s",
-          "summary": "Alzheimer’s disease may begin undermining the brain’s ability to adapt long before it affects memory. Researchers discovered that animal models struggled with changing rules months before showing signs of memory…",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261127203635.htm",
-          "source": "Science Daily",
-          "date": "2026-11-29"
+          "title": "New research suggests student phone bans are improving school performance. But there's more to the story",
+          "summary": "Mobile phones have been banned in all Australian public schools since 2024. Many private schools have also banned phones to improve behavior and learning.",
+          "url": "https://phys.org/news/2026-12-student-school-story.html",
+          "source": "Phys.org",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "The best new popular science books of December 2026",
+          "summary": "From a year spent exploring how animals mate to the neuroscience of our last moments, there are rich pickings among the best popular science books published in December, says Liz Else",
+          "url": "https://www.newscientist.com/article/2601770-the-best-new-popular-science-books-of-december-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist",
+          "date": "2026-12-01"
         }
       ]
     },
@@ -104,32 +111,39 @@
       "emoji": "🌍",
       "articles": [
         {
-          "title": "Ancient geological structures may have shaped hidden valleys on the Antarctic seafloor",
-          "summary": "What lies beneath the ocean in front of Antarctic glaciers may hold clues to both the continent's ancient geological history and its changing ice environment. New seafloor observations from Lützow-Holm Bay, East…",
-          "url": "https://phys.org/news/2026-11-ancient-geological-hidden-valleys-antarctic.html",
+          "title": "Extreme rainfall slams Southern California with flooding, mudslides",
+          "summary": "A powerful El Niño–charged storm doused Los Angeles and the surrounding areas Tuesday, transforming roads into fast-moving rivers and submerging cars as emergency crews carried out daring rescues.",
+          "url": "https://phys.org/news/2026-12-extreme-rainfall-slams-southern-california.html",
           "source": "Phys.org",
-          "date": "2026-11-30"
+          "date": "2026-12-02"
         },
         {
-          "title": "New landslide model tracks debris beyond slope collapse to better predict hazards",
-          "summary": "With the Golden State's mix of wildfires and El Niño storms, Californians are all too aware of the hazards posed by landslides. But in truth, more lives, livelihoods and infrastructure are vulnerable than most risk…",
-          "url": "https://phys.org/news/2026-11-landslide-tracks-debris-slope-collapse.html",
+          "title": "Climate change and irrigation are 'supercharging' flood hazards in one of the world's largest river basins",
+          "summary": "A combination of climate change and expansion of irrigated agriculture has preconditioned the Indus Basin for more frequent and extreme flooding, new research shows.",
+          "url": "https://phys.org/news/2026-12-climate-irrigation-supercharging-hazards-world.html",
+          "source": "Phys.org",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Wild monkeys adjust their body clocks to changes in weather and food supply",
+          "summary": "Wild monkeys adjust the timing of their daily body temperature rhythms in response to changing weather, daylight and seasonal food supplies, according to new research that reveals how biological clocks operate in the…",
+          "url": "https://phys.org/news/2026-12-wild-monkeys-adjust-body-clocks.html",
+          "source": "Phys.org",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "New research improves understanding of earthquake hazard beneath Adelaide",
+          "summary": "New research has uncovered fresh insights into the Para Fault beneath metropolitan Adelaide, revealing evidence of a large prehistoric earthquake and a more complex network of fault strands beneath the city than…",
+          "url": "https://phys.org/news/2026-12-earthquake-hazard-beneath-adelaide.html",
           "source": "Phys.org",
           "date": "2026-12-01"
         },
         {
-          "title": "Venus brightest before dawn this week",
-          "summary": "Check out Venus at its brightest in the morning sky this week. It'll reach greatest brilliancy on November 29, 2026. Look east before sunrise. The post Venus brightest before dawn this week first appeared on EarthSky .",
-          "url": "https://earthsky.org/astronomy-essentials/venus-brightest-greatest-brilliancy-greatest-illuminated-extent-2/",
-          "source": "EarthSky",
-          "date": "2026-11-28"
-        },
-        {
-          "title": "Shivelyuch Socked In",
-          "summary": "A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view.",
-          "url": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/",
-          "source": "NASA",
-          "date": "2026-11-27"
+          "title": "November was the first-ever month to breach 2°C warming benchmark",
+          "summary": "The global average surface temperature for November has smashed records thanks to the combined effects of greenhouse gases and El Niño, reaching 2°C above pre-industrial levels for the first time",
+          "url": "https://www.newscientist.com/article/2601517-november-was-the-first-ever-month-to-breach-2c-warming-benchmark/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist",
+          "date": "2026-12-01"
         }
       ]
     },
@@ -144,32 +158,18 @@
           "date": "2026-12-01"
         },
         {
-          "title": "Flashing hologram demonstrates a new type of optical meta-atom",
-          "summary": "Researchers have demonstrated a new type of optical meta-atom for visible light that can be switched on and off electrically. The technology was demonstrated with a hologram of a flashing star. According to the…",
-          "url": "https://phys.org/news/2026-11-hologram-optical-meta-atom.html",
-          "source": "Phys.org",
+          "title": "Fly high for less with the lowest DJI drone deal we’ve seen this Cyber Monday",
+          "summary": "Whether you're a first-time flyer or looking for a Christmas gift that won't break the bank, this expert-approved DJI Neo Fly More Combo bundle is the cheapest DJI drone deal out there.",
+          "url": "https://www.space.com/technology/drones/fly-high-for-less-with-the-lowest-dji-drone-deal-weve-seen-this-cyber-monday",
+          "source": "Space.com",
           "date": "2026-11-30"
         },
         {
-          "title": "AI tutor kept students working on difficult math—but real teachers made it feel easier",
-          "summary": "An AI tutor pushed students to put more effort into solving difficult math problems but failed to match the wider benefits of human teaching in a study published in the British Journal of Educational Technology…",
-          "url": "https://phys.org/news/2026-11-ai-students-difficult-math-real.html",
-          "source": "Phys.org",
+          "title": "Hannah Fry: AI has solved the Riemann hypothesis. Is maths going to die?",
+          "summary": "After AI solved mathematics’ hardest problem, the Riemann hypothesis, columnist Hannah Fry wonders if pure maths has a future as a human pursuit",
+          "url": "https://www.newscientist.com/article/2601414-hannah-fry-ai-has-solved-the-riemann-hypothesis-is-maths-going-to-die/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist",
           "date": "2026-11-30"
-        },
-        {
-          "title": "Exploring a giant Mars canyon with a swarm of robots",
-          "summary": "A swarm of autonomous robots could be exploring a giant Mars canyon, Valles Marineris, in the not-too-distant future. They could drive, walk and fly. The post Exploring a giant Mars canyon with a swarm of robots first…",
-          "url": "https://earthsky.org/space/exploring-a-giant-mars-canyon-autonomous-robots-vamex/",
-          "source": "EarthSky",
-          "date": "2026-11-29"
-        },
-        {
-          "title": "Scientists create stunning, non-fading paint without a single pigment",
-          "summary": "Researchers have developed a pigment-free coating that delivers the rich, glossy appearance of automotive paint without the problem of fading. Inspired by nature, the technology uses microscopic silicon spheres to…",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
-          "source": "Science Daily",
-          "date": "2026-11-28"
         }
       ]
     },
@@ -184,11 +184,25 @@
           "date": "2026-11-30"
         },
         {
-          "title": "No smooth fluid with one pressure holds open the classic wormhole in the simplest gravity coupling curvature to matter",
-          "summary": "Can a wormhole be held open by the simplest kind of matter, a fluid with the same pressure in every direction, if gravity is modified? My colleague Davide Batic, our doctoral student Mark Essa Sukaiti and I tested this…",
-          "url": "https://phys.org/news/2026-11-smooth-fluid-pressure-classic-wormhole.html",
+          "title": "Chandra uncovers dust-shrouded details in a high-mass X-ray binary",
+          "summary": "We can thank visible light for showing us the beauty of distant nebulae and other objects. But astronomers are more concerned with what they call diagnostic light. This is light across the electromagnetic spectrum that…",
+          "url": "https://phys.org/news/2026-12-chandra-uncovers-shrouded-high-mass.html",
           "source": "Phys.org",
-          "date": "2026-11-30"
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Does dark matter leave 'fingerprints' that could reveal the universe's hidden physics?",
+          "summary": "Scientists are reconstructing a cosmic crime scene to detect the fingerprints of a very unusual suspect: dark matter, the universe's most ubiquitous.",
+          "url": "https://www.space.com/astronomy/dark-universe/does-dark-matter-leave-fingerprints-that-could-reveal-the-universes-hidden-physics",
+          "source": "Space.com",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Galaxies collide in a heart-shaped meet cute | Space photo of the day for Dec. 1, 2026",
+          "summary": "The \"Antennae Galaxies,\" as seen by the NSF's Dark Energy Camera.",
+          "url": "https://www.space.com/astronomy/galaxies/galaxies-collide-in-a-heart-shaped-meet-cute-space-photo-of-the-day-for-dec-1-2026",
+          "source": "Space.com",
+          "date": "2026-12-01"
         },
         {
           "title": "Alpenglow Bathes Himalayas in Gold",
@@ -196,20 +210,6 @@
           "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
           "source": "NASA",
           "date": "2026-11-30"
-        },
-        {
-          "title": "Night owls face a 70% higher risk of early retirement due to poor health",
-          "summary": "Night owls may face a significantly higher risk of being forced into early retirement due to poor health. A 12-year Finnish study found that people who naturally preferred staying up late were 70% more likely to receive…",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261128014308.htm",
-          "source": "Science Daily",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "Scientists may have discovered the hidden root cause of allergies",
-          "summary": "Scientists are challenging decades of medical thinking with a surprising hypothesis that allergies may begin with an energy failure inside the body's protective barrier cells rather than an overactive immune system…",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261128014255.htm",
-          "source": "Science Daily",
-          "date": "2026-11-28"
         }
       ]
     }
