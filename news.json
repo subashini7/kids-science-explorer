@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T11:35:53Z",
+  "updated": "2026-12-03T15:38:55Z",
   "topics": {
     "Chemistry": {
       "emoji": "🧪",
@@ -10,6 +10,13 @@
           "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
           "source": "Science Daily",
           "date": "2026-12-01"
+        },
+        {
+          "title": "Copper and oxygen damage a protein that normally keeps amyloid linked to Alzheimer's from clumping",
+          "summary": "Copper, an essential metal ion in the human body, can trigger chemical reactions that alter protein structure and function. A collaborative research team led by KAIST has uncovered how reactions involving copper and…",
+          "url": "https://phys.org/news/2026-12-copper-oxygen-protein-amyloid-linked.html",
+          "source": "Phys.org",
+          "date": "2026-12-03"
         },
         {
           "title": "Popular artificial sweetener contains a chemical that can break apart human DNA",
@@ -26,18 +33,11 @@
           "date": "2026-11-30"
         },
         {
-          "title": "A tiny electronic device that learns like the brain could transform AI",
-          "summary": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity. The technology uses special oxide materials to mimic fundamental…",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+          "title": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
+          "summary": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on…",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
           "source": "Science Daily",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "Fluorinated semiconductor tackles air instability in organic electronics",
-          "summary": "Organic semiconductors are attracting growing interest as alternatives to conventional inorganic semiconductors such as silicon. Made from carbon-based molecules, they can be lightweight, flexible and potentially less…",
-          "url": "https://phys.org/news/2026-12-fluorinated-semiconductor-tackles-air-instability.html",
-          "source": "Phys.org",
-          "date": "2026-12-02"
+          "date": "2026-12-03"
         }
       ]
     },
@@ -45,18 +45,18 @@
       "emoji": "🚀",
       "articles": [
         {
-          "title": "The Gaia space telescope has made an extraordinary map of our galaxy",
-          "summary": "The European Space Agency’s Gaia space telescope has released the first half of its 11-year trove of data, shining a light on billions of stars, black holes and exoplanets in the Milky Way and beyond",
-          "url": "https://www.newscientist.com/article/2601819-the-gaia-space-telescope-has-made-an-extraordinary-map-of-our-galaxy/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist",
+          "title": "On this day in space! Dec. 2, 1995: NASA launches SOHO satellite to watch the sun like never before",
+          "summary": "On Dec. 2, 1995, NASA launched the Solar and Heliospheric Observatory, also known as SOHO, on an ongoing mission to study the sun. Here's why it still matters.",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-2-2026",
+          "source": "Space.com",
           "date": "2026-12-02"
         },
         {
-          "title": "Hubble Studies Galaxy Similar to Milky Way",
-          "summary": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394…",
-          "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
-          "source": "NASA",
-          "date": "2026-11-30"
+          "title": "Here's what 2.8 billion stars look like: Inside Gaia spacecraft's massive new map of the universe (video)",
+          "summary": "The latest data release from the now-retired spacecraft Gaia contains billions of stars, thousands of exoplanets, a \"desert\" of failed stars, and a multitude of dormant black holes.",
+          "url": "https://www.space.com/astronomy/heres-what-2-8-billion-stars-look-like-inside-gaia-spacecrafts-massive-new-map-of-the-universe-video",
+          "source": "Space.com",
+          "date": "2026-12-02"
         },
         {
           "title": "A vision of the future: SpaceX goes a full month without a Falcon 9 Starlink launch",
@@ -66,18 +66,18 @@
           "date": "2026-12-01"
         },
         {
-          "title": "Ripples in space-time detected by NASA spacecraft could reveal alien worlds",
-          "summary": "LISA space observatory could detect a hidden population of planets orbiting dead stars using gravitational waves.",
-          "url": "https://www.space.com/astronomy/exoplanets/ripples-in-space-time-detected-by-nasa-spacecraft-could-reveal-alien-worlds",
-          "source": "Space.com",
-          "date": "2026-11-30"
+          "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+          "summary": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International…",
+          "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
+          "source": "NASA",
+          "date": "2026-12-02"
         },
         {
-          "title": "Hubble Spots Sea of Stars",
-          "summary": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA&#8217;s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely…",
-          "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
-          "source": "NASA",
-          "date": "2026-12-01"
+          "title": "Watch live: Europe unveils Gaia space telescope's largest 'goldmine of cosmic data' today",
+          "summary": "While the European Space Agency's Gaia star-mapping mission ceased in 2025, science continues with its largest-ever science release on Dec. 2.",
+          "url": "https://www.space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today",
+          "source": "Space.com",
+          "date": "2026-12-02"
         }
       ]
     },
@@ -85,25 +85,32 @@
       "emoji": "🐾",
       "articles": [
         {
-          "title": "Scientists create an “invisibility cloak” that could transform diabetes treatment",
-          "summary": "Scientists have developed an ultrathin “invisibility cloak” inspired by human egg cells that protects transplanted insulin-producing cells from immune attacks. The technology kept most treated diabetic mice…",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261128014310.htm",
-          "source": "Science Daily",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "New research suggests student phone bans are improving school performance. But there's more to the story",
-          "summary": "Mobile phones have been banned in all Australian public schools since 2024. Many private schools have also banned phones to improve behavior and learning.",
-          "url": "https://phys.org/news/2026-12-student-school-story.html",
+          "title": "Enormous wildlife crossing opens in Los Angeles",
+          "summary": "The mountain lions that roam the hills surrounding Los Angeles are meant to do exactly that—roam.",
+          "url": "https://phys.org/news/2026-12-enormous-wildlife-los-angeles.html",
           "source": "Phys.org",
-          "date": "2026-12-02"
+          "date": "2026-12-03"
         },
         {
-          "title": "The best new popular science books of December 2026",
-          "summary": "From a year spent exploring how animals mate to the neuroscience of our last moments, there are rich pickings among the best popular science books published in December, says Liz Else",
-          "url": "https://www.newscientist.com/article/2601770-the-best-new-popular-science-books-of-december-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist",
-          "date": "2026-12-01"
+          "title": "Just 20 minutes of exercise triggers a burst of brain waves linked to memory",
+          "summary": "A single 20-minute workout can trigger a surge of activity in brain networks involved in learning and memory. Using implanted electrodes, scientists directly observed exercise-induced bursts of brain waves traveling…",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261129061037.htm",
+          "source": "Science Daily",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "New study confirms first manta ray nursery in the Maldives",
+          "summary": "A new study has identified Maamunagau Lagoon in the Maldives as a manta ray nursery habitat—the first officially confirmed manta nursery in the country and the sixth to be recognized globally. The research is published…",
+          "url": "https://phys.org/news/2026-12-manta-ray-nursery-maldives.html",
+          "source": "Phys.org",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Dog-faced bat proposed as a subspecies in 1987 finally gets species status",
+          "summary": "A bat that for decades was classified as part of a widely distributed species now has its own identity. Named Molossops olrogi, the species belongs to the group popularly known as dog-faced bats and is described in an…",
+          "url": "https://phys.org/news/2026-12-dog-subspecies-species-status.html",
+          "source": "Phys.org",
+          "date": "2026-12-03"
         }
       ]
     },
@@ -111,39 +118,32 @@
       "emoji": "🌍",
       "articles": [
         {
-          "title": "Extreme rainfall slams Southern California with flooding, mudslides",
-          "summary": "A powerful El Niño–charged storm doused Los Angeles and the surrounding areas Tuesday, transforming roads into fast-moving rivers and submerging cars as emergency crews carried out daring rescues.",
-          "url": "https://phys.org/news/2026-12-extreme-rainfall-slams-southern-california.html",
+          "title": "UV LIDAR for continuous wind and temperature measurements in the middle atmosphere",
+          "summary": "Weather forecasts and climate simulations place different demands on measurement data. Weather models need current data to capture the state of the atmosphere as accurately as possible. Climate models, by contrast…",
+          "url": "https://phys.org/news/2026-12-uv-lidar-temperature-middle-atmosphere.html",
           "source": "Phys.org",
-          "date": "2026-12-02"
+          "date": "2026-12-03"
         },
         {
-          "title": "Climate change and irrigation are 'supercharging' flood hazards in one of the world's largest river basins",
-          "summary": "A combination of climate change and expansion of irrigated agriculture has preconditioned the Indus Basin for more frequent and extreme flooding, new research shows.",
-          "url": "https://phys.org/news/2026-12-climate-irrigation-supercharging-hazards-world.html",
+          "title": "'Crazy' November record heat was so far above normal that it hit levels not expected until the 2030s",
+          "summary": "Earth's average temperature for November spiked so far above normal that it not only shattered a record—it soared to a level of warmth many climate models didn't expect for seven or eight more years, according to data…",
+          "url": "https://phys.org/news/2026-12-crazy-november-2030s.html",
           "source": "Phys.org",
-          "date": "2026-12-02"
+          "date": "2026-12-03"
         },
         {
-          "title": "Wild monkeys adjust their body clocks to changes in weather and food supply",
-          "summary": "Wild monkeys adjust the timing of their daily body temperature rhythms in response to changing weather, daylight and seasonal food supplies, according to new research that reveals how biological clocks operate in the…",
-          "url": "https://phys.org/news/2026-12-wild-monkeys-adjust-body-clocks.html",
+          "title": "Vanishing sea ice threatens Southern Ocean isopod species diversity",
+          "summary": "An international team led by Senckenberg researchers Dr. Angelika Brandt and Dr. Davide Di Franco has investigated how the decline in Antarctic sea ice could affect the extraordinary diversity of rare deep-sea isopods…",
+          "url": "https://phys.org/news/2026-12-sea-ice-threatens-southern-ocean.html",
           "source": "Phys.org",
-          "date": "2026-12-02"
+          "date": "2026-12-03"
         },
         {
-          "title": "New research improves understanding of earthquake hazard beneath Adelaide",
-          "summary": "New research has uncovered fresh insights into the Para Fault beneath metropolitan Adelaide, revealing evidence of a large prehistoric earthquake and a more complex network of fault strands beneath the city than…",
-          "url": "https://phys.org/news/2026-12-earthquake-hazard-beneath-adelaide.html",
-          "source": "Phys.org",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "November was the first-ever month to breach 2°C warming benchmark",
-          "summary": "The global average surface temperature for November has smashed records thanks to the combined effects of greenhouse gases and El Niño, reaching 2°C above pre-industrial levels for the first time",
-          "url": "https://www.newscientist.com/article/2601517-november-was-the-first-ever-month-to-breach-2c-warming-benchmark/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist",
-          "date": "2026-12-01"
+          "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
+          "summary": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our…",
+          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
+          "source": "NASA",
+          "date": "2026-12-03"
         }
       ]
     },
@@ -151,25 +151,11 @@
       "emoji": "🤖",
       "articles": [
         {
-          "title": "Princeton scientists build a computer with living brain cells that could transform AI",
-          "summary": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish…",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
-          "source": "Science Daily",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "Fly high for less with the lowest DJI drone deal we’ve seen this Cyber Monday",
-          "summary": "Whether you're a first-time flyer or looking for a Christmas gift that won't break the bank, this expert-approved DJI Neo Fly More Combo bundle is the cheapest DJI drone deal out there.",
-          "url": "https://www.space.com/technology/drones/fly-high-for-less-with-the-lowest-dji-drone-deal-weve-seen-this-cyber-monday",
-          "source": "Space.com",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "Hannah Fry: AI has solved the Riemann hypothesis. Is maths going to die?",
-          "summary": "After AI solved mathematics’ hardest problem, the Riemann hypothesis, columnist Hannah Fry wonders if pure maths has a future as a human pursuit",
-          "url": "https://www.newscientist.com/article/2601414-hannah-fry-ai-has-solved-the-riemann-hypothesis-is-maths-going-to-die/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "title": "What is post-quantum cryptography and why does it matter?",
+          "summary": "Announcements from the US National Security Agency and tech companies have raised new fears that encryption is being threatened by an AI discovery, but the details are limited. Here is what you need to know",
+          "url": "https://www.newscientist.com/article/2602229-what-is-post-quantum-cryptography-and-why-does-it-matter/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
           "source": "New Scientist",
-          "date": "2026-11-30"
+          "date": "2026-12-03"
         }
       ]
     },
@@ -177,18 +163,25 @@
       "emoji": "⚡",
       "articles": [
         {
+          "title": "Physicists transfer the angular momentum of light to a superconductor",
+          "summary": "Beams of light with a twisting wave pattern can carry orbital angular momentum, a property linked to a physical system's rotational motion. This property could potentially influence matter and alter its underlying…",
+          "url": "https://phys.org/news/2026-12-physicists-angular-momentum-superconductor.html",
+          "source": "Phys.org",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Dark energy may emerge from the same force that holds the universe together",
+          "summary": "For decades, scientists have hunted new physics to explain dark energy, the mysterious force driving the universe's accelerated expansion, but the answer could have been under their noses the whole time.",
+          "url": "https://www.space.com/astronomy/dark-universe/dark-energy-may-emerge-from-the-same-force-that-holds-the-universe-together",
+          "source": "Space.com",
+          "date": "2026-12-02"
+        },
+        {
           "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
           "summary": "New research challenges a Nobel Prize-winning understanding of hearing, revealing that low-frequency sounds trigger synchronized vibrations across distant regions of the inner ear. The discovery could transform…",
           "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
           "source": "Science Daily",
           "date": "2026-11-30"
-        },
-        {
-          "title": "Chandra uncovers dust-shrouded details in a high-mass X-ray binary",
-          "summary": "We can thank visible light for showing us the beauty of distant nebulae and other objects. But astronomers are more concerned with what they call diagnostic light. This is light across the electromagnetic spectrum that…",
-          "url": "https://phys.org/news/2026-12-chandra-uncovers-shrouded-high-mass.html",
-          "source": "Phys.org",
-          "date": "2026-12-02"
         },
         {
           "title": "Does dark matter leave 'fingerprints' that could reveal the universe's hidden physics?",
@@ -203,13 +196,6 @@
           "url": "https://www.space.com/astronomy/galaxies/galaxies-collide-in-a-heart-shaped-meet-cute-space-photo-of-the-day-for-dec-1-2026",
           "source": "Space.com",
           "date": "2026-12-01"
-        },
-        {
-          "title": "Alpenglow Bathes Himalayas in Gold",
-          "summary": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
-          "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
-          "source": "NASA",
-          "date": "2026-11-30"
         }
       ]
     }
