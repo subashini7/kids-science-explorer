@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-03T15:38:55Z",
+  "updated": "2026-12-04T21:23:00Z",
   "topics": {
     "Chemistry": {
       "emoji": "🧪",
       "articles": [
-        {
-          "title": "A forgotten World War II invention inspires “super ice” that rivals concrete in strength",
-          "summary": "Researchers have transformed ordinary ice into a remarkably tough material that rivals concrete in compressive strength. By combining tiny plant-based crystals with a specially designed protein, scientists created a…",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
-          "source": "Science Daily",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "Copper and oxygen damage a protein that normally keeps amyloid linked to Alzheimer's from clumping",
-          "summary": "Copper, an essential metal ion in the human body, can trigger chemical reactions that alter protein structure and function. A collaborative research team led by KAIST has uncovered how reactions involving copper and…",
-          "url": "https://phys.org/news/2026-12-copper-oxygen-protein-amyloid-linked.html",
-          "source": "Phys.org",
-          "date": "2026-12-03"
-        },
         {
           "title": "Popular artificial sweetener contains a chemical that can break apart human DNA",
           "summary": "A chemical found in the popular artificial sweetener sucralose and produced during its digestion can damage DNA in human cells, laboratory experiments reveal. Researchers also uncovered concerning effects on gut health…",
@@ -26,18 +12,32 @@
           "date": "2026-12-02"
         },
         {
-          "title": "A single injection could help stop osteoarthritis in its tracks",
-          "summary": "Researchers have identified a powerful natural defender of cartilage that could open the door to new treatments for osteoarthritis. The protein, called SHP, prevents the activity of enzymes responsible for cartilage…",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261130004230.htm",
-          "source": "Science Daily",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
-          "summary": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on…",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
+          "title": "Massive study of 1.1 million people reveals how DNA helps shape your personality",
+          "summary": "A massive genetic study involving up to 1.1 million people has uncovered more than 1,000 genetic variants linked to human personality. Researchers found that these genetic influences are reflected not only in how people…",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm",
           "source": "Science Daily",
           "date": "2026-12-03"
+        },
+        {
+          "title": "Record-length nanopores hold molecules longer for improved detection",
+          "summary": "Oxford University chemists have built record-length protein nanopores that retain molecules for longer, which makes single-molecule sensing more precise.",
+          "url": "https://phys.org/news/2026-12-length-nanopores-molecules-longer.html",
+          "source": "Phys.org",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Nanocrystal vibrations help turn near-infrared light into visible light at record efficiency",
+          "summary": "A research team led by Professor Lu Haipeng, associate professor of the Department of Chemistry at The Hong Kong University of Science and Technology (HKUST), has developed a lead-free system that uses vibrations within…",
+          "url": "https://phys.org/news/2026-12-nanocrystal-vibrations-infrared-visible-efficiency.html",
+          "source": "Phys.org",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Flexible motion of bacteriophage tail fibers modulates infection",
+          "summary": "Bacteriophages, which selectively infect bacteria, are attracting increasing interest as a promising therapeutic approach to overcome multidrug-resistant bacterial pathogens. As part of an international collaboration, a…",
+          "url": "https://phys.org/news/2026-12-flexible-motion-bacteriophage-tail-fibers.html",
+          "source": "Phys.org",
+          "date": "2026-12-04"
         }
       ]
     },
@@ -59,25 +59,25 @@
           "date": "2026-12-02"
         },
         {
-          "title": "A vision of the future: SpaceX goes a full month without a Falcon 9 Starlink launch",
-          "summary": "SpaceX didn't launch a single Starlink mission with its Falcon 9 rocket in November, the first time such a drought had occurred since November 2022.",
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/a-vision-of-the-future-spacex-goes-a-full-month-without-a-falcon-9-starlink-launch",
-          "source": "Space.com",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
-          "summary": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International…",
-          "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
+          "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+          "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data…",
+          "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
           "source": "NASA",
-          "date": "2026-12-02"
+          "date": "2026-12-04"
         },
         {
-          "title": "Watch live: Europe unveils Gaia space telescope's largest 'goldmine of cosmic data' today",
-          "summary": "While the European Space Agency's Gaia star-mapping mission ceased in 2025, science continues with its largest-ever science release on Dec. 2.",
-          "url": "https://www.space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today",
+          "title": "NASA volunteers tracked Artemis II, could help future missions",
+          "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data…",
+          "url": "https://phys.org/news/2026-12-nasa-volunteers-tracked-artemis-ii.html",
+          "source": "Phys.org",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth",
+          "summary": "On Dec. 3, 2014, Japan launched the Hayabusa2 spacecraft on a mission to fetch a sample from an asteroid. Here's why it mattered.",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-3-2026",
           "source": "Space.com",
-          "date": "2026-12-02"
+          "date": "2026-12-03"
         }
       ]
     },
@@ -85,32 +85,39 @@
       "emoji": "🐾",
       "articles": [
         {
-          "title": "Enormous wildlife crossing opens in Los Angeles",
-          "summary": "The mountain lions that roam the hills surrounding Los Angeles are meant to do exactly that—roam.",
-          "url": "https://phys.org/news/2026-12-enormous-wildlife-los-angeles.html",
+          "title": "Scientists help member of 500-million-year-old group join the IUCN Red List",
+          "summary": "Crinoids—distant relatives of sea urchins, sea cucumbers and starfish—have been a constant feature of our planet for almost 500 million years.",
+          "url": "https://phys.org/news/2026-12-scientists-member-million-year-group.html",
           "source": "Phys.org",
-          "date": "2026-12-03"
+          "date": "2026-12-04"
         },
         {
-          "title": "Just 20 minutes of exercise triggers a burst of brain waves linked to memory",
-          "summary": "A single 20-minute workout can trigger a surge of activity in brain networks involved in learning and memory. Using implanted electrodes, scientists directly observed exercise-induced bursts of brain waves traveling…",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261129061037.htm",
+          "title": "Rare polar bear triplets born in Danish zoo",
+          "summary": "Polar bear triplets have been born at a wildlife park in Denmark, the zoo said on Friday, calling it a \"sensation\" for the animals, which are under threat from climate change.",
+          "url": "https://phys.org/news/2026-12-rare-polar-triplets-born-danish.html",
+          "source": "Phys.org",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+          "summary": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators. The findings suggest that deadly threats…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
           "source": "Science Daily",
           "date": "2026-12-03"
         },
         {
-          "title": "New study confirms first manta ray nursery in the Maldives",
-          "summary": "A new study has identified Maamunagau Lagoon in the Maldives as a manta ray nursery habitat—the first officially confirmed manta nursery in the country and the sixth to be recognized globally. The research is published…",
-          "url": "https://phys.org/news/2026-12-manta-ray-nursery-maldives.html",
+          "title": "First known recording of a deep-sea anglerfish feeding reveals how it devours its prey",
+          "summary": "Deep-sea anglerfish are canny creatures. Females are ambush predators that use a glowing lure to draw unsuspecting prey within reach of their jaws. But much of what we know about how they catch and swallow their meals…",
+          "url": "https://phys.org/news/2026-12-deep-sea-anglerfish-reveals-devours.html",
           "source": "Phys.org",
-          "date": "2026-12-03"
+          "date": "2026-12-04"
         },
         {
-          "title": "Dog-faced bat proposed as a subspecies in 1987 finally gets species status",
-          "summary": "A bat that for decades was classified as part of a widely distributed species now has its own identity. Named Molossops olrogi, the species belongs to the group popularly known as dog-faced bats and is described in an…",
-          "url": "https://phys.org/news/2026-12-dog-subspecies-species-status.html",
-          "source": "Phys.org",
-          "date": "2026-12-03"
+          "title": "Why saving nature takes more than conservation",
+          "summary": "Wildlife continues to decline, habitats remain fragmented, and the impacts of climate change are becoming increasingly visible. These shared challenges demand a shared response.",
+          "url": "https://www.newscientist.com/article/2602597-why-saving-nature-takes-more-than-conservation/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist",
+          "date": "2026-12-04"
         }
       ]
     },
@@ -118,32 +125,25 @@
       "emoji": "🌍",
       "articles": [
         {
-          "title": "UV LIDAR for continuous wind and temperature measurements in the middle atmosphere",
-          "summary": "Weather forecasts and climate simulations place different demands on measurement data. Weather models need current data to capture the state of the atmosphere as accurately as possible. Climate models, by contrast…",
-          "url": "https://phys.org/news/2026-12-uv-lidar-temperature-middle-atmosphere.html",
-          "source": "Phys.org",
-          "date": "2026-12-03"
+          "title": "What are waterspouts and how do they form?",
+          "summary": "Waterspouts are tornadoes over water. They are typically weaker than most tornadoes, but can cause serious damage. See more pics here. The post What are waterspouts and how do they form? first appeared on EarthSky .",
+          "url": "https://earthsky.org/earth/all-about-waterspouts/",
+          "source": "EarthSky",
+          "date": "2026-12-04"
         },
         {
-          "title": "'Crazy' November record heat was so far above normal that it hit levels not expected until the 2030s",
-          "summary": "Earth's average temperature for November spiked so far above normal that it not only shattered a record—it soared to a level of warmth many climate models didn't expect for seven or eight more years, according to data…",
-          "url": "https://phys.org/news/2026-12-crazy-november-2030s.html",
+          "title": "A bluebottle sting can ruin an ocean swim. This new AI tool can forecast where bluebottles will be",
+          "summary": "A day at the beach in many parts of Australia can come with an unwelcome surprise: bluebottles.",
+          "url": "https://phys.org/news/2026-12-bluebottle-ocean-ai-tool-bluebottles.html",
           "source": "Phys.org",
-          "date": "2026-12-03"
+          "date": "2026-12-04"
         },
         {
-          "title": "Vanishing sea ice threatens Southern Ocean isopod species diversity",
-          "summary": "An international team led by Senckenberg researchers Dr. Angelika Brandt and Dr. Davide Di Franco has investigated how the decline in Antarctic sea ice could affect the extraordinary diversity of rare deep-sea isopods…",
-          "url": "https://phys.org/news/2026-12-sea-ice-threatens-southern-ocean.html",
+          "title": "Hidden ocean influence on atmospheric waves linked to deadly winter cold snaps",
+          "summary": "Scientists have uncovered the mechanism that contributed to a much-studied atmospheric phenomenon linked to a deadly bout of winter cold outbreaks.",
+          "url": "https://phys.org/news/2026-12-hidden-ocean-atmospheric-linked-deadly.html",
           "source": "Phys.org",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
-          "summary": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our…",
-          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
-          "source": "NASA",
-          "date": "2026-12-03"
+          "date": "2026-12-04"
         }
       ]
     },
@@ -151,24 +151,24 @@
       "emoji": "🤖",
       "articles": [
         {
-          "title": "What is post-quantum cryptography and why does it matter?",
-          "summary": "Announcements from the US National Security Agency and tech companies have raised new fears that encryption is being threatened by an AI discovery, but the details are limited. Here is what you need to know",
-          "url": "https://www.newscientist.com/article/2602229-what-is-post-quantum-cryptography-and-why-does-it-matter/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist",
-          "date": "2026-12-03"
+          "title": "Magnetic dopants help hot electrons go the distance in quantum dot solids",
+          "summary": "Scientists at Los Alamos National Laboratory have demonstrated a new way to move energetic \"hot\" electrons over remarkably long distances through films of semiconductor quantum dots. By incorporating magnetic manganese…",
+          "url": "https://phys.org/news/2026-12-magnetic-dopants-hot-electrons-distance.html",
+          "source": "Phys.org",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "AI literacy alone may not prepare UK workers for coming job market shifts",
+          "summary": "U.K. employers expect artificial intelligence (AI) to transform the job market, but new research suggests AI training alone will not be enough to prepare workers for the future.",
+          "url": "https://phys.org/news/2026-12-ai-literacy-uk-workers-job.html",
+          "source": "Phys.org",
+          "date": "2026-12-04"
         }
       ]
     },
     "Physics": {
       "emoji": "⚡",
       "articles": [
-        {
-          "title": "Physicists transfer the angular momentum of light to a superconductor",
-          "summary": "Beams of light with a twisting wave pattern can carry orbital angular momentum, a property linked to a physical system's rotational motion. This property could potentially influence matter and alter its underlying…",
-          "url": "https://phys.org/news/2026-12-physicists-angular-momentum-superconductor.html",
-          "source": "Phys.org",
-          "date": "2026-12-03"
-        },
         {
           "title": "Dark energy may emerge from the same force that holds the universe together",
           "summary": "For decades, scientists have hunted new physics to explain dark energy, the mysterious force driving the universe's accelerated expansion, but the answer could have been under their noses the whole time.",
@@ -177,25 +177,32 @@
           "date": "2026-12-02"
         },
         {
+          "title": "I Am Artemis: Patricia Ortiz",
+          "summary": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during…",
+          "url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
+          "source": "NASA",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Review finds AI models for crop breeding are promising but not yet validated in breeding programs",
+          "summary": "Developing a new crop variety typically takes 10 to 15 years of crossing, selection and field testing. As heat waves and droughts intensify, breeders are under pressure to move faster, and artificial intelligence (AI)…",
+          "url": "https://phys.org/news/2026-12-ai-crop-validated.html",
+          "source": "Phys.org",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Physicists observe the 'time reflection' of optical light for the first time in the lab",
+          "summary": "Most people are familiar with reflections that occur at a surface, such as a mirror. But under very specific conditions, the reflection of a wave can also happen in time—without ever hitting a surface. Scientists have…",
+          "url": "https://phys.org/news/2026-12-physicists-optical-lab.html",
+          "source": "Phys.org",
+          "date": "2026-12-04"
+        },
+        {
           "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
           "summary": "New research challenges a Nobel Prize-winning understanding of hearing, revealing that low-frequency sounds trigger synchronized vibrations across distant regions of the inner ear. The discovery could transform…",
           "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
           "source": "Science Daily",
           "date": "2026-11-30"
-        },
-        {
-          "title": "Does dark matter leave 'fingerprints' that could reveal the universe's hidden physics?",
-          "summary": "Scientists are reconstructing a cosmic crime scene to detect the fingerprints of a very unusual suspect: dark matter, the universe's most ubiquitous.",
-          "url": "https://www.space.com/astronomy/dark-universe/does-dark-matter-leave-fingerprints-that-could-reveal-the-universes-hidden-physics",
-          "source": "Space.com",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "Galaxies collide in a heart-shaped meet cute | Space photo of the day for Dec. 1, 2026",
-          "summary": "The \"Antennae Galaxies,\" as seen by the NSF's Dark Energy Camera.",
-          "url": "https://www.space.com/astronomy/galaxies/galaxies-collide-in-a-heart-shaped-meet-cute-space-photo-of-the-day-for-dec-1-2026",
-          "source": "Space.com",
-          "date": "2026-12-01"
         }
       ]
     }
