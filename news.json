@@ -1,9 +1,30 @@
 {
-  "updated": "2026-12-04T21:23:00Z",
+  "updated": "2026-12-05T21:08:59Z",
   "topics": {
     "Chemistry": {
       "emoji": "🧪",
       "articles": [
+        {
+          "title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
+          "summary": "Scientists have uncovered a hidden chemical principle that explains why pairs of atoms can outperform individual atoms in critical energy conversion reactions. The discovery, combined with AI-powered material design…",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+          "source": "Science Daily",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Working two jobs: One ceramic catalyst switches between converting carbon dioxide and splitting water for hydrogen",
+          "summary": "What if carbon dioxide emitted by factories could be converted into valuable raw materials for chemical products rather than released into the atmosphere, and water could be split to produce hydrogen fuel when needed? A…",
+          "url": "https://phys.org/news/2026-12-jobs-ceramic-catalyst-carbon-dioxide.html",
+          "source": "Phys.org",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "High-speed atomic force microscopy reveals how proteins reshape DNA for healthy cell division",
+          "summary": "Researchers at the Nano Life Science Institute (WPI-NanoLSI) at Kanazawa University have captured real-time images showing how proteins help fold and organize DNA. Using a powerful imaging technique that can follow…",
+          "url": "https://phys.org/news/2026-12-high-atomic-microscopy-reveals-proteins.html",
+          "source": "Phys.org",
+          "date": "2026-12-04"
+        },
         {
           "title": "Popular artificial sweetener contains a chemical that can break apart human DNA",
           "summary": "A chemical found in the popular artificial sweetener sucralose and produced during its digestion can damage DNA in human cells, laboratory experiments reveal. Researchers also uncovered concerning effects on gut health…",
@@ -12,31 +33,10 @@
           "date": "2026-12-02"
         },
         {
-          "title": "Massive study of 1.1 million people reveals how DNA helps shape your personality",
-          "summary": "A massive genetic study involving up to 1.1 million people has uncovered more than 1,000 genetic variants linked to human personality. Researchers found that these genetic influences are reflected not only in how people…",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm",
+          "title": "Light reveals the invisible flaws in next-generation semiconductors",
+          "summary": "A new analytical technique reveals hidden imperfections in ultra-thin semiconductors by decoding subtle patterns in the light they emit. The discovery could help scientists engineer more reliable materials for advanced…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201010141.htm",
           "source": "Science Daily",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Record-length nanopores hold molecules longer for improved detection",
-          "summary": "Oxford University chemists have built record-length protein nanopores that retain molecules for longer, which makes single-molecule sensing more precise.",
-          "url": "https://phys.org/news/2026-12-length-nanopores-molecules-longer.html",
-          "source": "Phys.org",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Nanocrystal vibrations help turn near-infrared light into visible light at record efficiency",
-          "summary": "A research team led by Professor Lu Haipeng, associate professor of the Department of Chemistry at The Hong Kong University of Science and Technology (HKUST), has developed a lead-free system that uses vibrations within…",
-          "url": "https://phys.org/news/2026-12-nanocrystal-vibrations-infrared-visible-efficiency.html",
-          "source": "Phys.org",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Flexible motion of bacteriophage tail fibers modulates infection",
-          "summary": "Bacteriophages, which selectively infect bacteria, are attracting increasing interest as a promising therapeutic approach to overcome multidrug-resistant bacterial pathogens. As part of an international collaboration, a…",
-          "url": "https://phys.org/news/2026-12-flexible-motion-bacteriophage-tail-fibers.html",
-          "source": "Phys.org",
           "date": "2026-12-04"
         }
       ]
@@ -66,11 +66,11 @@
           "date": "2026-12-04"
         },
         {
-          "title": "NASA volunteers tracked Artemis II, could help future missions",
-          "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data…",
-          "url": "https://phys.org/news/2026-12-nasa-volunteers-tracked-artemis-ii.html",
-          "source": "Phys.org",
-          "date": "2026-12-04"
+          "title": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight",
+          "summary": "On Dec. 5, 2014, NASA's Orion space capsule launched for the first time. Here's why the Orion test flight mattered, even without its main rocket.",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026",
+          "source": "Space.com",
+          "date": "2026-12-05"
         },
         {
           "title": "On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth",
@@ -85,18 +85,18 @@
       "emoji": "🐾",
       "articles": [
         {
-          "title": "Scientists help member of 500-million-year-old group join the IUCN Red List",
-          "summary": "Crinoids—distant relatives of sea urchins, sea cucumbers and starfish—have been a constant feature of our planet for almost 500 million years.",
-          "url": "https://phys.org/news/2026-12-scientists-member-million-year-group.html",
-          "source": "Phys.org",
+          "title": "An extinct human species survived where scientists thought it couldn’t",
+          "summary": "Ancient fossilized teeth reveal that Homo erectus survived in dense tropical rainforests hundreds of thousands of years ago, challenging longstanding assumptions about early human evolution. The discovery suggests that…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
+          "source": "Science Daily",
           "date": "2026-12-04"
         },
         {
-          "title": "Rare polar bear triplets born in Danish zoo",
-          "summary": "Polar bear triplets have been born at a wildlife park in Denmark, the zoo said on Friday, calling it a \"sensation\" for the animals, which are under threat from climate change.",
-          "url": "https://phys.org/news/2026-12-rare-polar-triplets-born-danish.html",
+          "title": "4 shark myths Hollywood keeps swimming back to",
+          "summary": "Sharks have been swimming in our oceans for more than 400 million years. They survived mass extinctions and ice ages, but in recent decades sharks have had to deal with Hollywood.",
+          "url": "https://phys.org/news/2026-12-shark-myths-hollywood.html",
           "source": "Phys.org",
-          "date": "2026-12-04"
+          "date": "2026-12-05"
         },
         {
           "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
@@ -106,24 +106,45 @@
           "date": "2026-12-03"
         },
         {
-          "title": "First known recording of a deep-sea anglerfish feeding reveals how it devours its prey",
-          "summary": "Deep-sea anglerfish are canny creatures. Females are ambush predators that use a glowing lure to draw unsuspecting prey within reach of their jaws. But much of what we know about how they catch and swallow their meals…",
-          "url": "https://phys.org/news/2026-12-deep-sea-anglerfish-reveals-devours.html",
-          "source": "Phys.org",
+          "title": "Scientists discover fish from the 1800s still swimming in an American river",
+          "summary": "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates. Remarkably, some of these fish have been…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+          "source": "Science Daily",
           "date": "2026-12-04"
         },
         {
-          "title": "Why saving nature takes more than conservation",
-          "summary": "Wildlife continues to decline, habitats remain fragmented, and the impacts of climate change are becoming increasingly visible. These shared challenges demand a shared response.",
-          "url": "https://www.newscientist.com/article/2602597-why-saving-nature-takes-more-than-conservation/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist",
-          "date": "2026-12-04"
+          "title": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”",
+          "summary": "Two astonishingly detailed, 40,000-year-old bird sculptures carved from mammoth ivory have been discovered in a German cave. Measuring just two centimeters long, the figurines capture remarkably lifelike features and…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
+          "source": "Science Daily",
+          "date": "2026-12-05"
         }
       ]
     },
     "Earth & Climate": {
       "emoji": "🌍",
       "articles": [
+        {
+          "title": "Icebreaker sails for Antarctica, where climate mysteries abound",
+          "summary": "People often get sick on the way to Antarctica, as the formidable swells of the Southern Ocean make for a grueling weeklong crossing to the remote Dumont d'Urville scientific research station.",
+          "url": "https://phys.org/news/2026-12-icebreaker-antarctica-climate-mysteries-abound.html",
+          "source": "Phys.org",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Hidden glaciers inside Martian craters end in towering walls of ice and rock",
+          "summary": "Mars is a geologist's dream, with its giant volcanoes, vast canyons and landscape pockmarked with impact craters. Inside some of these, scientists have identified an unusual group of glaciers that could reveal more…",
+          "url": "https://phys.org/news/2026-12-hidden-glaciers-martian-craters-towering.html",
+          "source": "Phys.org",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Cyborg insects selected for earthquake rescue field trials",
+          "summary": "Remote-controlled \"cyborg\" insects developed at The University of Queensland will be put through simulated search and rescue scenarios as part of a new research agreement with Fire and Rescue NSW (FRNSW).",
+          "url": "https://phys.org/news/2026-12-cyborg-insects-earthquake-field-trials.html",
+          "source": "Phys.org",
+          "date": "2026-12-05"
+        },
         {
           "title": "What are waterspouts and how do they form?",
           "summary": "Waterspouts are tornadoes over water. They are typically weaker than most tornadoes, but can cause serious damage. See more pics here. The post What are waterspouts and how do they form? first appeared on EarthSky .",
@@ -132,39 +153,17 @@
           "date": "2026-12-04"
         },
         {
-          "title": "A bluebottle sting can ruin an ocean swim. This new AI tool can forecast where bluebottles will be",
-          "summary": "A day at the beach in many parts of Australia can come with an unwelcome surprise: bluebottles.",
-          "url": "https://phys.org/news/2026-12-bluebottle-ocean-ai-tool-bluebottles.html",
-          "source": "Phys.org",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Hidden ocean influence on atmospheric waves linked to deadly winter cold snaps",
-          "summary": "Scientists have uncovered the mechanism that contributed to a much-studied atmospheric phenomenon linked to a deadly bout of winter cold outbreaks.",
-          "url": "https://phys.org/news/2026-12-hidden-ocean-atmospheric-linked-deadly.html",
-          "source": "Phys.org",
-          "date": "2026-12-04"
+          "title": "Sols 5091-5096: The Little Camera That Could",
+          "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover…",
+          "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+          "source": "NASA",
+          "date": "2026-12-05"
         }
       ]
     },
     "Technology & Inventions": {
       "emoji": "🤖",
-      "articles": [
-        {
-          "title": "Magnetic dopants help hot electrons go the distance in quantum dot solids",
-          "summary": "Scientists at Los Alamos National Laboratory have demonstrated a new way to move energetic \"hot\" electrons over remarkably long distances through films of semiconductor quantum dots. By incorporating magnetic manganese…",
-          "url": "https://phys.org/news/2026-12-magnetic-dopants-hot-electrons-distance.html",
-          "source": "Phys.org",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "AI literacy alone may not prepare UK workers for coming job market shifts",
-          "summary": "U.K. employers expect artificial intelligence (AI) to transform the job market, but new research suggests AI training alone will not be enough to prepare workers for the future.",
-          "url": "https://phys.org/news/2026-12-ai-literacy-uk-workers-job.html",
-          "source": "Phys.org",
-          "date": "2026-12-04"
-        }
-      ]
+      "articles": []
     },
     "Physics": {
       "emoji": "⚡",
@@ -177,32 +176,25 @@
           "date": "2026-12-02"
         },
         {
-          "title": "I Am Artemis: Patricia Ortiz",
-          "summary": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during…",
-          "url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
-          "source": "NASA",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Review finds AI models for crop breeding are promising but not yet validated in breeding programs",
-          "summary": "Developing a new crop variety typically takes 10 to 15 years of crossing, selection and field testing. As heat waves and droughts intensify, breeders are under pressure to move faster, and artificial intelligence (AI)…",
-          "url": "https://phys.org/news/2026-12-ai-crop-validated.html",
-          "source": "Phys.org",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Physicists observe the 'time reflection' of optical light for the first time in the lab",
-          "summary": "Most people are familiar with reflections that occur at a surface, such as a mirror. But under very specific conditions, the reflection of a wave can also happen in time—without ever hitting a surface. Scientists have…",
-          "url": "https://phys.org/news/2026-12-physicists-optical-lab.html",
-          "source": "Phys.org",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
-          "summary": "New research challenges a Nobel Prize-winning understanding of hearing, revealing that low-frequency sounds trigger synchronized vibrations across distant regions of the inner ear. The discovery could transform…",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
+          "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
+          "summary": "Scientists have discovered that the brain closely tracks the unique shape of every breath, with subtle changes in breathing reflected in brainwaves associated with memory, emotion, and thinking. The findings reveal a…",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
           "source": "Science Daily",
-          "date": "2026-11-30"
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Traffic is heating up your city, new maps show",
+          "summary": "Curious which human activities cause the most heat? A new Northern Arizona University dataset maps where the heat from fuel and electricity use is released, with traffic as the largest single contributor—nearly 30% of…",
+          "url": "https://phys.org/news/2026-12-traffic-city.html",
+          "source": "Phys.org",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Scientists discover a hidden backup power system inside the heart",
+          "summary": "Researchers have discovered a hidden energy backup system that helps protect the heart from failure during periods of stress. The heart can simultaneously burn glucose and lactate, an unusual ability that keeps its…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201005907.htm",
+          "source": "Science Daily",
+          "date": "2026-12-05"
         }
       ]
     }
