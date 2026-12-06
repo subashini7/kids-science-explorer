@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T21:08:59Z",
+  "updated": "2026-12-06T21:05:52Z",
   "topics": {
     "Chemistry": {
       "emoji": "🧪",
@@ -19,18 +19,11 @@
           "date": "2026-12-05"
         },
         {
-          "title": "High-speed atomic force microscopy reveals how proteins reshape DNA for healthy cell division",
-          "summary": "Researchers at the Nano Life Science Institute (WPI-NanoLSI) at Kanazawa University have captured real-time images showing how proteins help fold and organize DNA. Using a powerful imaging technique that can follow…",
-          "url": "https://phys.org/news/2026-12-high-atomic-microscopy-reveals-proteins.html",
-          "source": "Phys.org",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Popular artificial sweetener contains a chemical that can break apart human DNA",
-          "summary": "A chemical found in the popular artificial sweetener sucralose and produced during its digestion can damage DNA in human cells, laboratory experiments reveal. Researchers also uncovered concerning effects on gut health…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261202040211.htm",
+          "title": "One in five cancers may share the same hidden weakness",
+          "summary": "Researchers have uncovered a previously hidden mechanism behind genetic mutations found in roughly one in five human cancers. These mutations allow a protein to reorganize the physical structure of DNA, altering gene…",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
           "source": "Science Daily",
-          "date": "2026-12-02"
+          "date": "2026-12-06"
         },
         {
           "title": "Light reveals the invisible flaws in next-generation semiconductors",
@@ -38,26 +31,19 @@
           "url": "https://www.sciencedaily.com/releases/2026/12/261201010141.htm",
           "source": "Science Daily",
           "date": "2026-12-04"
+        },
+        {
+          "title": "People who live to 100 share a surprising gut bacteria trait",
+          "summary": "Scientists have uncovered a potentially protective function of gut bacteria associated with exceptional human longevity. Enhancing this activity with engineered bacteria improved metabolic health in aged mice, pointing…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202080902.htm",
+          "source": "Science Daily",
+          "date": "2026-12-05"
         }
       ]
     },
     "Space & Astronomy": {
       "emoji": "🚀",
       "articles": [
-        {
-          "title": "On this day in space! Dec. 2, 1995: NASA launches SOHO satellite to watch the sun like never before",
-          "summary": "On Dec. 2, 1995, NASA launched the Solar and Heliospheric Observatory, also known as SOHO, on an ongoing mission to study the sun. Here's why it still matters.",
-          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-2-2026",
-          "source": "Space.com",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Here's what 2.8 billion stars look like: Inside Gaia spacecraft's massive new map of the universe (video)",
-          "summary": "The latest data release from the now-retired spacecraft Gaia contains billions of stars, thousands of exoplanets, a \"desert\" of failed stars, and a multitude of dormant black holes.",
-          "url": "https://www.space.com/astronomy/heres-what-2-8-billion-stars-look-like-inside-gaia-spacecrafts-massive-new-map-of-the-universe-video",
-          "source": "Space.com",
-          "date": "2026-12-02"
-        },
         {
           "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
           "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data…",
@@ -78,6 +64,20 @@
           "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-3-2026",
           "source": "Space.com",
           "date": "2026-12-03"
+        },
+        {
+          "title": "Gaia unveils 2-billion-star map of our galaxy and beyond",
+          "summary": "The European Space Agency's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission's 11-year lifetime. It reveals thousands of new possible…",
+          "url": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html",
+          "source": "Phys.org",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
+          "summary": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-4-2026",
+          "source": "Space.com",
+          "date": "2026-12-04"
         }
       ]
     },
@@ -163,17 +163,32 @@
     },
     "Technology & Inventions": {
       "emoji": "🤖",
-      "articles": []
+      "articles": [
+        {
+          "title": "AI can be new beginning for science, say Nobel medicine laureates",
+          "summary": "Artificial intelligence can represent a new beginning for science and unlock discoveries, provided researchers use it as a tool rather than relying on it entirely, two winners of the 2026 Nobel Prize in medicine said…",
+          "url": "https://phys.org/news/2026-12-ai-science-nobel-medicine-laureates.html",
+          "source": "Phys.org",
+          "date": "2026-12-06"
+        }
+      ]
     },
     "Physics": {
       "emoji": "⚡",
       "articles": [
         {
-          "title": "Dark energy may emerge from the same force that holds the universe together",
-          "summary": "For decades, scientists have hunted new physics to explain dark energy, the mysterious force driving the universe's accelerated expansion, but the answer could have been under their noses the whole time.",
-          "url": "https://www.space.com/astronomy/dark-universe/dark-energy-may-emerge-from-the-same-force-that-holds-the-universe-together",
-          "source": "Space.com",
-          "date": "2026-12-02"
+          "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+          "summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+          "source": "Science Daily",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "The same physics that holds matter together could be driving the universe apart",
+          "summary": "One of the greatest mysteries in modern physics may have an unexpectedly familiar explanation. Researchers at the University of British Columbia and the University of Sheffield propose that dark energy, the mysterious…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+          "source": "Science Daily",
+          "date": "2026-12-06"
         },
         {
           "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
@@ -183,18 +198,18 @@
           "date": "2026-12-04"
         },
         {
-          "title": "Traffic is heating up your city, new maps show",
-          "summary": "Curious which human activities cause the most heat? A new Northern Arizona University dataset maps where the heat from fuel and electricity use is released, with traffic as the largest single contributor—nearly 30% of…",
-          "url": "https://phys.org/news/2026-12-traffic-city.html",
+          "title": "Simulations reveal what governs particle motion as a liquid approaches the glass transition",
+          "summary": "Computer simulations by Dr. Shubham Kumar and professor Shinji Saito at the Institute for Molecular Science show that the local structure that controls when particles escape their \"cage\" of neighbors changes as a model…",
+          "url": "https://phys.org/news/2026-12-simulations-reveal-particle-motion-liquid.html",
           "source": "Phys.org",
-          "date": "2026-12-04"
+          "date": "2026-12-06"
         },
         {
-          "title": "Scientists discover a hidden backup power system inside the heart",
-          "summary": "Researchers have discovered a hidden energy backup system that helps protect the heart from failure during periods of stress. The heart can simultaneously burn glucose and lactate, an unusual ability that keeps its…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261201005907.htm",
-          "source": "Science Daily",
-          "date": "2026-12-05"
+          "title": "Dark energy may emerge from the same force that holds the universe together",
+          "summary": "For decades, scientists have hunted new physics to explain dark energy, the mysterious force driving the universe's accelerated expansion, but the answer could have been under their noses the whole time.",
+          "url": "https://www.space.com/astronomy/dark-universe/dark-energy-may-emerge-from-the-same-force-that-holds-the-universe-together",
+          "source": "Space.com",
+          "date": "2026-12-02"
         }
       ]
     }
