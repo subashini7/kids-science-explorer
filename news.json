@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-06T21:05:52Z",
+  "updated": "2026-12-08T02:47:58Z",
   "topics": {
     "Chemistry": {
       "emoji": "🧪",
       "articles": [
         {
-          "title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
-          "summary": "Scientists have uncovered a hidden chemical principle that explains why pairs of atoms can outperform individual atoms in critical energy conversion reactions. The discovery, combined with AI-powered material design…",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
-          "source": "Science Daily",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Working two jobs: One ceramic catalyst switches between converting carbon dioxide and splitting water for hydrogen",
-          "summary": "What if carbon dioxide emitted by factories could be converted into valuable raw materials for chemical products rather than released into the atmosphere, and water could be split to produce hydrogen fuel when needed? A…",
-          "url": "https://phys.org/news/2026-12-jobs-ceramic-catalyst-carbon-dioxide.html",
+          "title": "Three water molecules may form the core of a hydrated proton",
+          "summary": "Proton transport in water is among the most essential basic chemical reactions that support life processes on Earth. It drives cellular metabolism, powers enzymatic processes in human blood and dictates the efficiency…",
+          "url": "https://phys.org/news/2026-12-molecules-core-hydrated-proton.html",
           "source": "Phys.org",
-          "date": "2026-12-05"
+          "date": "2026-12-08"
         },
         {
-          "title": "One in five cancers may share the same hidden weakness",
-          "summary": "Researchers have uncovered a previously hidden mechanism behind genetic mutations found in roughly one in five human cancers. These mutations allow a protein to reorganize the physical structure of DNA, altering gene…",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
-          "source": "Science Daily",
-          "date": "2026-12-06"
+          "title": "An octopus-like enzyme uses 'tentacles' to capture hard-to-reach proteins",
+          "summary": "The targeted destruction of molecules plays an essential role in the proper functioning of our bodies. At the University of Lausanne (Unil), a research group from the Department of Immunobiology has uncovered a…",
+          "url": "https://phys.org/news/2026-12-octopus-enzyme-tentacles-capture-hard.html",
+          "source": "Phys.org",
+          "date": "2026-12-07"
         },
         {
-          "title": "Light reveals the invisible flaws in next-generation semiconductors",
-          "summary": "A new analytical technique reveals hidden imperfections in ultra-thin semiconductors by decoding subtle patterns in the light they emit. The discovery could help scientists engineer more reliable materials for advanced…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261201010141.htm",
+          "title": "Keto diets may trigger weight loss for all the wrong reasons",
+          "summary": "The weight-loss effects of ketogenic diets may depend on two overlooked factors: protein intake and genetics. Researchers discovered that an extremely low-protein keto diet triggered liver stress and inflammation in…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201200718.htm",
           "source": "Science Daily",
-          "date": "2026-12-04"
+          "date": "2026-12-07"
         },
         {
-          "title": "People who live to 100 share a surprising gut bacteria trait",
-          "summary": "Scientists have uncovered a potentially protective function of gut bacteria associated with exceptional human longevity. Enhancing this activity with engineered bacteria improved metabolic health in aged mice, pointing…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261202080902.htm",
+          "title": "Pollen tubes use a protein anchor to deliver building materials right where they grow",
+          "summary": "Pollen tubes play a vital role in plant reproduction and are true growth experts. Consisting of only a single cell, they can grow several centimeters in length. They are the only way for male gametes to reach and…",
+          "url": "https://phys.org/news/2026-12-pollen-tubes-protein-anchor-materials.html",
+          "source": "Phys.org",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Stretching diamonds unlocks a hidden quantum power",
+          "summary": "Tiny imperfections in diamonds could become the foundation for a new generation of ultra-sensitive quantum sensors. Researchers discovered that stretching or compressing diamond predictably alters the light emitted by…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
           "source": "Science Daily",
-          "date": "2026-12-05"
+          "date": "2026-12-07"
         }
       ]
     },
@@ -45,11 +45,18 @@
       "emoji": "🚀",
       "articles": [
         {
-          "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-          "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data…",
-          "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+          "title": "On this day in space! Dec. 7, 1972: NASA launches Apollo 17 astronauts on the last crewed flight to the moon of the 20th century",
+          "summary": "On Dec. 7, 1972, NASA launched the last crew to land on the moon with the Apollo 17 mission. Here's why it mattered.",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-7-2026",
+          "source": "Space.com",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
+          "summary": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation…",
+          "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
           "source": "NASA",
-          "date": "2026-12-04"
+          "date": "2026-12-07"
         },
         {
           "title": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight",
@@ -59,25 +66,18 @@
           "date": "2026-12-05"
         },
         {
-          "title": "On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth",
-          "summary": "On Dec. 3, 2014, Japan launched the Hayabusa2 spacecraft on a mission to fetch a sample from an asteroid. Here's why it mattered.",
-          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-3-2026",
-          "source": "Space.com",
-          "date": "2026-12-03"
+          "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+          "summary": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets…",
+          "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+          "source": "NASA",
+          "date": "2026-12-07"
         },
         {
-          "title": "Gaia unveils 2-billion-star map of our galaxy and beyond",
-          "summary": "The European Space Agency's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission's 11-year lifetime. It reveals thousands of new possible…",
-          "url": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html",
-          "source": "Phys.org",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
-          "summary": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
-          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-4-2026",
-          "source": "Space.com",
-          "date": "2026-12-04"
+          "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+          "summary": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way…",
+          "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+          "source": "NASA",
+          "date": "2026-12-07"
         }
       ]
     },
@@ -85,30 +85,16 @@
       "emoji": "🐾",
       "articles": [
         {
+          "title": "Gobi Desert fossils reveal multiple velociraptor species",
+          "summary": "New research led by scientists at the American Museum of Natural History and Stony Brook University finds that there was more than one species of Velociraptor, the iconic meat-eating dinosaur known for its fearsome…",
+          "url": "https://phys.org/news/2026-12-gobi-fossils-reveal-multiple-velociraptor.html",
+          "source": "Phys.org",
+          "date": "2026-12-08"
+        },
+        {
           "title": "An extinct human species survived where scientists thought it couldn’t",
           "summary": "Ancient fossilized teeth reveal that Homo erectus survived in dense tropical rainforests hundreds of thousands of years ago, challenging longstanding assumptions about early human evolution. The discovery suggests that…",
           "url": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
-          "source": "Science Daily",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "4 shark myths Hollywood keeps swimming back to",
-          "summary": "Sharks have been swimming in our oceans for more than 400 million years. They survived mass extinctions and ice ages, but in recent decades sharks have had to deal with Hollywood.",
-          "url": "https://phys.org/news/2026-12-shark-myths-hollywood.html",
-          "source": "Phys.org",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
-          "summary": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators. The findings suggest that deadly threats…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
-          "source": "Science Daily",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Scientists discover fish from the 1800s still swimming in an American river",
-          "summary": "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates. Remarkably, some of these fish have been…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
           "source": "Science Daily",
           "date": "2026-12-04"
         },
@@ -118,6 +104,20 @@
           "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
           "source": "Science Daily",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Eruptions in what is now China may explain why life took millions of years to recover after a mass extinction",
+          "summary": "Explosive volcanic eruptions may have disrupted the climate and slowed the recovery of life after a mass extinction millions of years ago, scientists have discovered.",
+          "url": "https://phys.org/news/2026-12-eruptions-china-life-millions-years.html",
+          "source": "Phys.org",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+          "summary": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators. The findings suggest that deadly threats…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
+          "source": "Science Daily",
+          "date": "2026-12-03"
         }
       ]
     },
@@ -125,39 +125,11 @@
       "emoji": "🌍",
       "articles": [
         {
-          "title": "Icebreaker sails for Antarctica, where climate mysteries abound",
-          "summary": "People often get sick on the way to Antarctica, as the formidable swells of the Southern Ocean make for a grueling weeklong crossing to the remote Dumont d'Urville scientific research station.",
-          "url": "https://phys.org/news/2026-12-icebreaker-antarctica-climate-mysteries-abound.html",
-          "source": "Phys.org",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Hidden glaciers inside Martian craters end in towering walls of ice and rock",
-          "summary": "Mars is a geologist's dream, with its giant volcanoes, vast canyons and landscape pockmarked with impact craters. Inside some of these, scientists have identified an unusual group of glaciers that could reveal more…",
-          "url": "https://phys.org/news/2026-12-hidden-glaciers-martian-craters-towering.html",
-          "source": "Phys.org",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Cyborg insects selected for earthquake rescue field trials",
-          "summary": "Remote-controlled \"cyborg\" insects developed at The University of Queensland will be put through simulated search and rescue scenarios as part of a new research agreement with Fire and Rescue NSW (FRNSW).",
-          "url": "https://phys.org/news/2026-12-cyborg-insects-earthquake-field-trials.html",
-          "source": "Phys.org",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "What are waterspouts and how do they form?",
-          "summary": "Waterspouts are tornadoes over water. They are typically weaker than most tornadoes, but can cause serious damage. See more pics here. The post What are waterspouts and how do they form? first appeared on EarthSky .",
-          "url": "https://earthsky.org/earth/all-about-waterspouts/",
-          "source": "EarthSky",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Sols 5091-5096: The Little Camera That Could",
-          "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover…",
-          "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
-          "source": "NASA",
-          "date": "2026-12-05"
+          "title": "Super El Niño will reduce the rate at which the planet is warming",
+          "summary": "While surface temperatures are hitting record levels, the rate at which Earth is accumulating heat is falling and might even briefly reverse",
+          "url": "https://www.newscientist.com/article/2602586-super-el-nino-will-reduce-the-rate-at-which-the-planet-is-warming/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist",
+          "date": "2026-12-07"
         }
       ]
     },
@@ -165,11 +137,18 @@
       "emoji": "🤖",
       "articles": [
         {
-          "title": "AI can be new beginning for science, say Nobel medicine laureates",
-          "summary": "Artificial intelligence can represent a new beginning for science and unlock discoveries, provided researchers use it as a tool rather than relying on it entirely, two winners of the 2026 Nobel Prize in medicine said…",
-          "url": "https://phys.org/news/2026-12-ai-science-nobel-medicine-laureates.html",
+          "title": "Beyond breed: AI analysis finds behavior best distinguishes five dog personality types",
+          "summary": "Dogs have characters their owners know well. Now, an AI study led by the University of East London (UEL) has found further evidence for five previously identified canine personality types, showing that behavior remains…",
+          "url": "https://phys.org/news/2026-12-ai-analysis-behavior-distinguishes-dog.html",
           "source": "Phys.org",
-          "date": "2026-12-06"
+          "date": "2026-12-07"
+        },
+        {
+          "title": "New software estimates how much CO₂ crushed rock can remove on farmland",
+          "summary": "Nanyang Technological University, Singapore (NTU Singapore) scientist and assistant professor Feng Tao and Cornell University professor Benjamin Z. Houlton have developed software that could help scientists better…",
+          "url": "https://phys.org/news/2026-12-software-farmland.html",
+          "source": "Phys.org",
+          "date": "2026-12-07"
         }
       ]
     },
@@ -184,32 +163,25 @@
           "date": "2026-12-05"
         },
         {
-          "title": "The same physics that holds matter together could be driving the universe apart",
-          "summary": "One of the greatest mysteries in modern physics may have an unexpectedly familiar explanation. Researchers at the University of British Columbia and the University of Sheffield propose that dark energy, the mysterious…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+          "title": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
+          "summary": "Scientists at Columbia University have trapped electron waves inside a metal for the first time, confirming a nearly century-old quantum prediction. Despite having countless possible escape routes, the electrons remain…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
           "source": "Science Daily",
           "date": "2026-12-06"
         },
         {
-          "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
-          "summary": "Scientists have discovered that the brain closely tracks the unique shape of every breath, with subtle changes in breathing reflected in brainwaves associated with memory, emotion, and thinking. The findings reveal a…",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
+          "title": "Quantum and classical physics may not be that different, after all",
+          "summary": "The bizarre properties of quantum physics seem radically different from the classical world, but if you translate them into the same mathematical language, they are actually surprisingly alike",
+          "url": "https://www.newscientist.com/article/2602523-quantum-and-classical-physics-may-not-be-that-different-after-all/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Scientists discover a hidden backup power system inside the heart",
+          "summary": "Researchers have discovered a hidden energy backup system that helps protect the heart from failure during periods of stress. The heart can simultaneously burn glucose and lactate, an unusual ability that keeps its…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201005907.htm",
           "source": "Science Daily",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Simulations reveal what governs particle motion as a liquid approaches the glass transition",
-          "summary": "Computer simulations by Dr. Shubham Kumar and professor Shinji Saito at the Institute for Molecular Science show that the local structure that controls when particles escape their \"cage\" of neighbors changes as a model…",
-          "url": "https://phys.org/news/2026-12-simulations-reveal-particle-motion-liquid.html",
-          "source": "Phys.org",
-          "date": "2026-12-06"
-        },
-        {
-          "title": "Dark energy may emerge from the same force that holds the universe together",
-          "summary": "For decades, scientists have hunted new physics to explain dark energy, the mysterious force driving the universe's accelerated expansion, but the answer could have been under their noses the whole time.",
-          "url": "https://www.space.com/astronomy/dark-universe/dark-energy-may-emerge-from-the-same-force-that-holds-the-universe-together",
-          "source": "Space.com",
-          "date": "2026-12-02"
+          "date": "2026-12-05"
         }
       ]
     }
