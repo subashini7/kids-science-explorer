@@ -1,22 +1,15 @@
 {
-  "updated": "2026-12-08T23:55:25Z",
+  "updated": "2026-12-10T03:56:50Z",
   "topics": {
     "Chemistry": {
       "emoji": "🧪",
       "articles": [
         {
-          "title": "Anticancer drug's bacterial origins reveal an enzyme that rearranges atoms into a ring",
-          "summary": "The anticancer drug 5-azacytidine, used to treat certain blood cancers, was first chemically synthesized in 1964. Two years later, researchers discovered that it is also naturally produced by a strain of an…",
-          "url": "https://phys.org/news/2026-12-anticancer-drug-bacterial-reveal-enzyme.html",
+          "title": "How chemistry learns, competes and passes ideas on",
+          "summary": "Even before cells evolved, early chemical systems on Earth had a basic test to pass—keeping a beneficial chemical reaction going from one \"generation\" to the next without losing out to the chaos happening around them or…",
+          "url": "https://phys.org/news/2026-12-chemistry-ideas.html",
           "source": "Phys.org",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Scientists serve up uranium sandwiches that reveal how the metal bonds with carbon rings",
-          "summary": "For decades, chemists have been making uranium sandwiches, chemical compounds in which a uranium atom sits between carbon-based ring structures. These compounds help researchers study how the naturally occurring…",
-          "url": "https://phys.org/news/2026-12-scientists-uranium-sandwiches-reveal-metal.html",
-          "source": "Phys.org",
-          "date": "2026-12-08"
+          "date": "2026-12-09"
         },
         {
           "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
@@ -26,11 +19,11 @@
           "date": "2026-12-08"
         },
         {
-          "title": "Using AI to shrink the molecules behind modern medicine",
-          "summary": "In general, the smaller a drug molecule is, the easier it is to deliver. Yet many of the most promising molecules in medicine are enormous. Cas9, for instance, the protein at the heart of the CRISPR gene-editing system…",
-          "url": "https://phys.org/news/2026-12-ai-molecules-modern-medicine.html",
+          "title": "How ancient 'jumping genes' gave proteins new abilities",
+          "summary": "Nearly half of our genome consists of DNA from \"jumping genes\": genetic sequences that have, or once had, the ability to move or copy themselves into new locations in the genome. These are known as \"transposable…",
+          "url": "https://phys.org/news/2026-12-ancient-genes-gave-proteins-abilities.html",
           "source": "Phys.org",
-          "date": "2026-12-08"
+          "date": "2026-12-10"
         },
         {
           "title": "Popular sweeteners may have hidden effects that last for generations",
@@ -38,6 +31,13 @@
           "url": "https://www.sciencedaily.com/releases/2026/12/261203013104.htm",
           "source": "Science Daily",
           "date": "2026-12-08"
+        },
+        {
+          "title": "New absorber unlocks high-performance mid-infrared lasers",
+          "summary": "A newly developed vanadium dioxide (VO₂)-based dynamic saturable absorber enables the generation of high-energy, high-peak-power mid-infrared laser pulses at low pump power. The researchers also developed a…",
+          "url": "https://phys.org/news/2026-12-absorber-high-mid-infrared-lasers.html",
+          "source": "Phys.org",
+          "date": "2026-12-10"
         }
       ]
     },
@@ -52,6 +52,20 @@
           "date": "2026-12-08"
         },
         {
+          "title": "NASA's EXCITE balloon mission ready for Antarctic flight",
+          "summary": "NASA's EXCITE (EXoplanet Climate Infrared TElescope) scientific balloon mission has completed preparations for a multiday flight from Antarctica to study the atmospheres of exoplanets, or worlds beyond our solar system…",
+          "url": "https://phys.org/news/2026-12-nasa-balloon-mission-ready-antarctic.html",
+          "source": "Phys.org",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "The James Webb Space Telescope may have just discovered the 1st-known moons outside of our solar system",
+          "summary": "Using the James Webb Space Telescope, astronomers may have discovered three newborn exomoons around a Jupiter-sized world in the Orion Nebula.",
+          "url": "https://www.space.com/astronomy/exoplanets/the-james-webb-space-telescope-may-have-just-discovered-the-1st-known-moons-outside-of-our-solar-system",
+          "source": "Space.com",
+          "date": "2026-12-09"
+        },
+        {
           "title": "On this day in space! Dec. 7, 1972: NASA launches Apollo 17 astronauts on the last crewed flight to the moon of the 20th century",
           "summary": "On Dec. 7, 1972, NASA launched the last crew to land on the moon with the Apollo 17 mission. Here's why it mattered.",
           "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-7-2026",
@@ -59,25 +73,11 @@
           "date": "2026-12-07"
         },
         {
-          "title": "SpaceX gets fired up for its next Starship launch with full duration upper stage engine test (video)",
-          "summary": "SpaceX ignited all six engines on the Starship upper stage that will fly the giant rocket's next test mission, which could launch before Christmas.",
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-gets-fired-up-for-its-next-starship-launch-with-full-duration-upper-stage-engine-test-video",
-          "source": "Space.com",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight",
-          "summary": "On Dec. 5, 2014, NASA's Orion space capsule launched for the first time. Here's why the Orion test flight mattered, even without its main rocket.",
-          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026",
-          "source": "Space.com",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "NASA Selects First Vendors for Space Weather Constellation",
-          "summary": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take…",
-          "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+          "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
+          "summary": "NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec. 3, using our home planet’s gravity for a boost on its way to the Jupiter system. The spacecraft will conduct dozens of flybys of…",
+          "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
           "source": "NASA",
-          "date": "2026-12-08"
+          "date": "2026-12-09"
         }
       ]
     },
@@ -85,18 +85,32 @@
       "emoji": "🐾",
       "articles": [
         {
-          "title": "High-speed cameras can reveal how litter sinks, rises and drifts in rivers",
-          "summary": "Until now, it has been difficult to accurately determine how different types of litter move in rivers. Researchers from the Karlsruhe Institute of Technology (KIT) and Imperial College London have investigated the…",
-          "url": "https://phys.org/news/2026-12-high-cameras-reveal-litter-drifts.html",
+          "title": "Nationwide deer study could aid conservation, wildlife crime investigations and disease research",
+          "summary": "In the late 1800s, white-tailed deer were hunted to just 1% of their current population. Thanks to conservation efforts, including interstate translocations, the animals are once again widespread across the U.S. But…",
+          "url": "https://phys.org/news/2026-12-nationwide-deer-aid-wildlife-crime.html",
           "source": "Phys.org",
-          "date": "2026-12-08"
+          "date": "2026-12-10"
         },
         {
-          "title": "Changing molecular shape dramatically enhances the solubility of plant polyphenols",
-          "summary": "Resveratrol and piceatannol are plant-derived polyphenols with reported antioxidant, antitumor and anti-inflammatory activities. Their properties vary between cis and trans forms. Researchers from Meijo University…",
-          "url": "https://phys.org/news/2026-12-molecular-solubility-polyphenols.html",
-          "source": "Phys.org",
-          "date": "2026-12-08"
+          "title": "Popular salty snacks linked to 32% higher risk of chronic bowel disease",
+          "summary": "Teenagers who frequently eat salty snacks may face a substantially higher risk of developing inflammatory bowel disease in young adulthood. Meanwhile, diets rich in fruit and fish during certain stages of childhood and…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261208005144.htm",
+          "source": "Science Daily",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Meat-eating dinosaurs may have eaten very differently than we thought",
+          "summary": "Meat-eating dinosaurs may have used their razor-sharp teeth more like steak knives than daggers. Experiments revealed that pulling their curved, serrated teeth backward through flesh required about one-third less force…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261207182501.htm",
+          "source": "Science Daily",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Wisdom, the oldest-known bird, is back at Midway in 2026!",
+          "summary": "Wisdom, a beloved Laysan albatross, is the oldest known bird. At 75, she returned with a new mate to Midway Atoll in 2026 for another breeding season. The post Wisdom, the oldest-known bird, is back at Midway in 2026!…",
+          "url": "https://earthsky.org/earth/oldest-known-wild-bird-wisdom-albatross/",
+          "source": "EarthSky",
+          "date": "2026-12-09"
         },
         {
           "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
@@ -111,11 +125,39 @@
       "emoji": "🌍",
       "articles": [
         {
-          "title": "Five mysteries of the deep Earth – and how we’re digging up answers",
-          "summary": "There is a surprising amount we still don't know about the dark interior of our planet, from what lies beneath volcanoes to how far down life survives",
-          "url": "https://www.newscientist.com/article/2599968-five-mysteries-of-the-deep-earth-and-how-were-digging-up-answers/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+          "summary": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
+          "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
+          "source": "NASA",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
+          "summary": "Scientists have uncovered a potential explanation for how major earthquakes can trigger seismic activity thousands of miles away. Simulations suggest that passing seismic waves can increase fluid pressure inside…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
+          "source": "Science Daily",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "King penguin genome offers insights into wildlife adaptation to climate change",
+          "summary": "Scientists have created the most complete king penguin genome to date, opening new opportunities to study how wildlife adapts to climate change and other environmental pressures.",
+          "url": "https://phys.org/news/2026-12-king-penguin-genome-insights-wildlife.html",
+          "source": "Phys.org",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Satellite data reveals a 'somber milestone' about Earth's climate – is it too late? 'It's really the survival of humanity that's at stake'",
+          "summary": "Earth's climate has reached a somber milestone, but is it too late for humanity to turn things around?",
+          "url": "https://www.space.com/science/climate-change/satellite-data-reveals-a-somber-milestone-about-earths-climate-is-it-too-late-its-really-the-survival-of-humanity-thats-at-stake",
+          "source": "Space.com",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Is a cat-based warning system for earthquakes the future of seismology?",
+          "summary": "Feedback is intrigued, but unconvinced, by a new video of a Scottish Fold cat apparently waking up just before an earthquake alert reaches its humans",
+          "url": "https://www.newscientist.com/article/2602790-feedback-1045/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
           "source": "New Scientist",
-          "date": "2026-12-08"
+          "date": "2026-12-09"
         }
       ]
     },
@@ -123,11 +165,18 @@
       "emoji": "🤖",
       "articles": [
         {
-          "title": "AI doomerism has gone mainstream but often overlooks the real risks",
-          "summary": "Industry insiders warned that AI could escape our control within the year and kill us all, but the true threat is likely to be less dramatic and more insidious, say experts",
-          "url": "https://www.newscientist.com/article/2595449-ai-doomerism-has-gone-mainstream-but-often-overlooks-the-real-risks/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist",
-          "date": "2026-12-08"
+          "title": "When AI isn't sure: Mapping the uncertainty of electron microscopy AI in 3D",
+          "summary": "The Korea Research Institute of Standards and Science (KRISS) announced that it has developed a technology that uses a three-dimensional (3D) map to show not only the results of artificial intelligence (AI) analysis of…",
+          "url": "https://phys.org/news/2026-12-ai-isnt-uncertainty-electron-microscopy.html",
+          "source": "Phys.org",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "AI chatbots may just give political advice we want to hear, study finds",
+          "summary": "Before American forces captured Venezuelan President Nicolás Maduro, President Donald Trump reportedly sought advice from an unusual source: an AI chatbot.",
+          "url": "https://phys.org/news/2026-12-ai-chatbots-political-advice.html",
+          "source": "Phys.org",
+          "date": "2026-12-10"
         }
       ]
     },
@@ -135,11 +184,18 @@
       "emoji": "⚡",
       "articles": [
         {
-          "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
-          "summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+          "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+          "summary": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
           "source": "Science Daily",
-          "date": "2026-12-05"
+          "date": "2026-12-09"
+        },
+        {
+          "title": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
+          "summary": "Researchers have created a tiny chip that reliably transforms a single color of laser light into three entirely new colors. An ingenious arrangement of microscopic rings overcomes a longstanding engineering challenge…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
+          "source": "Science Daily",
+          "date": "2026-12-09"
         },
         {
           "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
@@ -149,25 +205,18 @@
           "date": "2026-12-08"
         },
         {
-          "title": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
-          "summary": "Scientists at Columbia University have trapped electron waves inside a metal for the first time, confirming a nearly century-old quantum prediction. Despite having countless possible escape routes, the electrons remain…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
+          "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+          "summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
           "source": "Science Daily",
-          "date": "2026-12-06"
+          "date": "2026-12-05"
         },
         {
-          "title": "Improved measurement of rare kaon decay at CERN",
-          "summary": "Kaons are particles made of a quark and an antiquark. They belong to a family called mesons and are produced in high-energy collisions, such as those at CERN. Because their behavior can be precisely predicted by the…",
-          "url": "https://phys.org/news/2026-12-rare-kaon-decay-cern.html",
-          "source": "Phys.org",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "People with dementia who carry extra weight may live longer",
-          "summary": "People who are overweight or obese when diagnosed with dementia may live longer than those of normal weight, with researchers finding up to a 27% lower risk of death. Extra energy reserves and muscle mass could help…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261202080925.htm",
+          "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
+          "summary": "Scientists have discovered that hidden sound waves may help explain why the Sun’s outer atmosphere becomes mysteriously hotter farther from its surface. These waves appear to work alongside magnetic waves like a…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
           "source": "Science Daily",
-          "date": "2026-12-08"
+          "date": "2026-12-09"
         }
       ]
     }
