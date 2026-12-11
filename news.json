@@ -1,16 +1,9 @@
 {
-  "updated": "2026-12-10T03:56:50Z",
+  "updated": "2026-12-11T06:25:14Z",
   "topics": {
     "Chemistry": {
       "emoji": "🧪",
       "articles": [
-        {
-          "title": "How chemistry learns, competes and passes ideas on",
-          "summary": "Even before cells evolved, early chemical systems on Earth had a basic test to pass—keeping a beneficial chemical reaction going from one \"generation\" to the next without losing out to the chaos happening around them or…",
-          "url": "https://phys.org/news/2026-12-chemistry-ideas.html",
-          "source": "Phys.org",
-          "date": "2026-12-09"
-        },
         {
           "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
           "summary": "Scientists have developed an innovative technology that uses hydrogen and palladium nanoparticles to break apart notoriously persistent forever chemicals. The system removed more than 90% of six tested PFAS compounds…",
@@ -19,10 +12,10 @@
           "date": "2026-12-08"
         },
         {
-          "title": "How ancient 'jumping genes' gave proteins new abilities",
-          "summary": "Nearly half of our genome consists of DNA from \"jumping genes\": genetic sequences that have, or once had, the ability to move or copy themselves into new locations in the genome. These are known as \"transposable…",
-          "url": "https://phys.org/news/2026-12-ancient-genes-gave-proteins-abilities.html",
-          "source": "Phys.org",
+          "title": "The next big weight-loss drug is already raising unexpected safety questions",
+          "summary": "Retatrutide, an experimental next-generation weight-loss drug, has yet to receive FDA approval, but thousands of people are already obtaining unapproved versions through the gray market. University of Pennsylvania…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
+          "source": "Science Daily",
           "date": "2026-12-10"
         },
         {
@@ -33,10 +26,17 @@
           "date": "2026-12-08"
         },
         {
-          "title": "New absorber unlocks high-performance mid-infrared lasers",
-          "summary": "A newly developed vanadium dioxide (VO₂)-based dynamic saturable absorber enables the generation of high-energy, high-peak-power mid-infrared laser pulses at low pump power. The researchers also developed a…",
-          "url": "https://phys.org/news/2026-12-absorber-high-mid-infrared-lasers.html",
+          "title": "Targeted changes between an enzyme's subunits can rewire its regulation",
+          "summary": "Yale chemists have discovered a way to reroute communication signals within an enzyme, altering both the efficiency and functionality of that enzyme, a finding that offers a new approach for customizing proteins with…",
+          "url": "https://phys.org/news/2026-12-enzyme-subunits-rewire.html",
           "source": "Phys.org",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Modern cars emit less pollution, but their exhaust holds a toxic surprise",
+          "summary": "Researchers have uncovered a hidden trade-off in cleaner vehicle technology: as overall emissions decline, potentially harmful chemicals can account for a growing share of exhaust. Surprisingly, one tested hybrid…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
+          "source": "Science Daily",
           "date": "2026-12-10"
         }
       ]
@@ -45,20 +45,6 @@
       "emoji": "🚀",
       "articles": [
         {
-          "title": "James Webb Space Telescope reveals how the universe's most hellish worlds are made",
-          "summary": "Hot Jupiters are giant planets that orbit extremely close to their host stars, creating hellish conditions. Quite how they get there has been something of a mystery, one which may now be solved.",
-          "url": "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-reveals-how-the-universes-most-hellish-worlds-are-made",
-          "source": "Space.com",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "NASA's EXCITE balloon mission ready for Antarctic flight",
-          "summary": "NASA's EXCITE (EXoplanet Climate Infrared TElescope) scientific balloon mission has completed preparations for a multiday flight from Antarctica to study the atmospheres of exoplanets, or worlds beyond our solar system…",
-          "url": "https://phys.org/news/2026-12-nasa-balloon-mission-ready-antarctic.html",
-          "source": "Phys.org",
-          "date": "2026-12-10"
-        },
-        {
           "title": "The James Webb Space Telescope may have just discovered the 1st-known moons outside of our solar system",
           "summary": "Using the James Webb Space Telescope, astronomers may have discovered three newborn exomoons around a Jupiter-sized world in the Orion Nebula.",
           "url": "https://www.space.com/astronomy/exoplanets/the-james-webb-space-telescope-may-have-just-discovered-the-1st-known-moons-outside-of-our-solar-system",
@@ -66,18 +52,32 @@
           "date": "2026-12-09"
         },
         {
-          "title": "On this day in space! Dec. 7, 1972: NASA launches Apollo 17 astronauts on the last crewed flight to the moon of the 20th century",
-          "summary": "On Dec. 7, 1972, NASA launched the last crew to land on the moon with the Apollo 17 mission. Here's why it mattered.",
-          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-7-2026",
+          "title": "NASA's Mars Odyssey orbiter ends its record-setting 25-year mission at the Red Planet",
+          "summary": "After more than 25 years in orbit around the Red Planet, NASA's Mars Odyssey orbiter has officially ended its mission due to hardware malfunctions.",
+          "url": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet",
           "source": "Space.com",
-          "date": "2026-12-07"
+          "date": "2026-12-09"
         },
         {
-          "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
-          "summary": "NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec. 3, using our home planet’s gravity for a boost on its way to the Jupiter system. The spacecraft will conduct dozens of flybys of…",
-          "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
+          "title": "SpaceX gets fired up for its next Starship launch with full duration upper stage engine test (video)",
+          "summary": "SpaceX ignited all six engines on the Starship upper stage that will fly the giant rocket's next test mission, which could launch before Christmas.",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-gets-fired-up-for-its-next-starship-launch-with-full-duration-upper-stage-engine-test-video",
+          "source": "Space.com",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+          "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial…",
+          "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
           "source": "NASA",
           "date": "2026-12-09"
+        },
+        {
+          "title": "NASA's IMAP takes its turn in the spotlight, reveals new structures in the heliosphere",
+          "summary": "The release of the first images from the Nancy Grace Roman Telescope, the Milky Way map from Gaia and new images from the ESA's Euclid space telescope has shoved news from other missions aside. One of those missions is…",
+          "url": "https://phys.org/news/2026-12-nasa-imap-spotlight-reveals-heliosphere.html",
+          "source": "Phys.org",
+          "date": "2026-12-11"
         }
       ]
     },
@@ -85,9 +85,23 @@
       "emoji": "🐾",
       "articles": [
         {
-          "title": "Nationwide deer study could aid conservation, wildlife crime investigations and disease research",
-          "summary": "In the late 1800s, white-tailed deer were hunted to just 1% of their current population. Thanks to conservation efforts, including interstate translocations, the animals are once again widespread across the U.S. But…",
-          "url": "https://phys.org/news/2026-12-nationwide-deer-aid-wildlife-crime.html",
+          "title": "Hope is the thing with hooves—Arabian oryx takes another step on the road to recovery",
+          "summary": "The Arabian oryx has been reclassified as Near Threatened on the IUCN Red List of Threatened Species. This latest downlisting is another landmark moment in the remarkable resurgence of an animal that was saved from…",
+          "url": "https://phys.org/news/2026-12-hooves-arabian-oryx-road-recovery.html",
+          "source": "Phys.org",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Humpback whales avoid overheating in Hawaiʻi thanks to colossal fin radiators",
+          "summary": "As a rule of thumb, smaller warm-blooded animals (endotherms) do better nearer the equator, where they lose heat easily to keep cool, but what about enormous humpback whales, which migrate from chilly Alaskan waters to…",
+          "url": "https://phys.org/news/2026-12-humpback-whales-overheating-hawaii-colossal.html",
+          "source": "Phys.org",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Malaria changed us more profoundly than we thought: The impact of malaria on early human populations",
+          "summary": "Malaria continues to be a major global health threat. It has been responsible for around 2.3 billion cases and 4 million deaths since the year 2000. Researchers have given significant attention to malaria, but…",
+          "url": "https://phys.org/news/2026-12-malaria-profoundly-thought-impact-early.html",
           "source": "Phys.org",
           "date": "2026-12-10"
         },
@@ -104,20 +118,6 @@
           "url": "https://www.sciencedaily.com/releases/2026/12/261207182501.htm",
           "source": "Science Daily",
           "date": "2026-12-09"
-        },
-        {
-          "title": "Wisdom, the oldest-known bird, is back at Midway in 2026!",
-          "summary": "Wisdom, a beloved Laysan albatross, is the oldest known bird. At 75, she returned with a new mate to Midway Atoll in 2026 for another breeding season. The post Wisdom, the oldest-known bird, is back at Midway in 2026!…",
-          "url": "https://earthsky.org/earth/oldest-known-wild-bird-wisdom-albatross/",
-          "source": "EarthSky",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
-          "summary": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators. The findings suggest that deadly threats…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
-          "source": "Science Daily",
-          "date": "2026-12-03"
         }
       ]
     },
@@ -125,11 +125,11 @@
       "emoji": "🌍",
       "articles": [
         {
-          "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
-          "summary": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
-          "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
-          "source": "NASA",
-          "date": "2026-12-09"
+          "title": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench",
+          "summary": "An expedition to the Mariana Trench has uncovered evidence of the deepest explosive underwater volcanic eruptions ever recorded. Scientists discovered volcanic rocks in an unexpected location where conditions are…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+          "source": "Science Daily",
+          "date": "2026-12-10"
         },
         {
           "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
@@ -139,13 +139,6 @@
           "date": "2026-12-09"
         },
         {
-          "title": "King penguin genome offers insights into wildlife adaptation to climate change",
-          "summary": "Scientists have created the most complete king penguin genome to date, opening new opportunities to study how wildlife adapts to climate change and other environmental pressures.",
-          "url": "https://phys.org/news/2026-12-king-penguin-genome-insights-wildlife.html",
-          "source": "Phys.org",
-          "date": "2026-12-10"
-        },
-        {
           "title": "Satellite data reveals a 'somber milestone' about Earth's climate – is it too late? 'It's really the survival of humanity that's at stake'",
           "summary": "Earth's climate has reached a somber milestone, but is it too late for humanity to turn things around?",
           "url": "https://www.space.com/science/climate-change/satellite-data-reveals-a-somber-milestone-about-earths-climate-is-it-too-late-its-really-the-survival-of-humanity-thats-at-stake",
@@ -153,32 +146,24 @@
           "date": "2026-12-09"
         },
         {
-          "title": "Is a cat-based warning system for earthquakes the future of seismology?",
-          "summary": "Feedback is intrigued, but unconvinced, by a new video of a Scottish Fold cat apparently waking up just before an earthquake alert reaches its humans",
-          "url": "https://www.newscientist.com/article/2602790-feedback-1045/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "title": "Humpback whales use their huge fins as radiators to avoid overheating",
+          "summary": "Humpbacks weather big swings in temperature as they migrate from Alaska to Hawaii, but their massive flukes and flippers could help shed huge amounts of heat",
+          "url": "https://www.newscientist.com/article/2603452-humpback-whales-use-their-huge-fins-as-radiators-to-avoid-overheating/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
           "source": "New Scientist",
-          "date": "2026-12-09"
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Twin Cyclones, Opposite Spin",
+          "summary": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images.",
+          "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
+          "source": "NASA",
+          "date": "2026-12-11"
         }
       ]
     },
     "Technology & Inventions": {
       "emoji": "🤖",
-      "articles": [
-        {
-          "title": "When AI isn't sure: Mapping the uncertainty of electron microscopy AI in 3D",
-          "summary": "The Korea Research Institute of Standards and Science (KRISS) announced that it has developed a technology that uses a three-dimensional (3D) map to show not only the results of artificial intelligence (AI) analysis of…",
-          "url": "https://phys.org/news/2026-12-ai-isnt-uncertainty-electron-microscopy.html",
-          "source": "Phys.org",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "AI chatbots may just give political advice we want to hear, study finds",
-          "summary": "Before American forces captured Venezuelan President Nicolás Maduro, President Donald Trump reportedly sought advice from an unusual source: an AI chatbot.",
-          "url": "https://phys.org/news/2026-12-ai-chatbots-political-advice.html",
-          "source": "Phys.org",
-          "date": "2026-12-10"
-        }
-      ]
+      "articles": []
     },
     "Physics": {
       "emoji": "⚡",
@@ -203,13 +188,6 @@
           "url": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
           "source": "Science Daily",
           "date": "2026-12-08"
-        },
-        {
-          "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
-          "summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
-          "source": "Science Daily",
-          "date": "2026-12-05"
         },
         {
           "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
