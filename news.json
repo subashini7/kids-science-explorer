@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-11T06:25:14Z",
+  "updated": "2026-12-12T06:22:33Z",
   "topics": {
     "Chemistry": {
       "emoji": "🧪",
       "articles": [
         {
-          "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
-          "summary": "Scientists have developed an innovative technology that uses hydrogen and palladium nanoparticles to break apart notoriously persistent forever chemicals. The system removed more than 90% of six tested PFAS compounds…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
-          "source": "Science Daily",
-          "date": "2026-12-08"
+          "title": "Early soil tests suggest pH alone may miss some metal contamination risks",
+          "summary": "Farmers and regulators generally treat acidic soil as the risky kind. A pair of experiments presented this week at AGU's 2026 Annual Meeting points the other way: in the presence of salicylic acid, a natural compound…",
+          "url": "https://phys.org/news/2026-12-early-soil-ph-metal-contamination.html",
+          "source": "Phys.org",
+          "date": "2026-12-12"
         },
         {
           "title": "The next big weight-loss drug is already raising unexpected safety questions",
@@ -19,25 +19,25 @@
           "date": "2026-12-10"
         },
         {
-          "title": "Popular sweeteners may have hidden effects that last for generations",
-          "summary": "Scientists discovered that sucralose and stevia can disrupt gut bacteria and alter metabolic health markers in mice, with some effects persisting for two generations. Sucralose produced particularly lasting changes…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261203013104.htm",
-          "source": "Science Daily",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Targeted changes between an enzyme's subunits can rewire its regulation",
-          "summary": "Yale chemists have discovered a way to reroute communication signals within an enzyme, altering both the efficiency and functionality of that enzyme, a finding that offers a new approach for customizing proteins with…",
-          "url": "https://phys.org/news/2026-12-enzyme-subunits-rewire.html",
-          "source": "Phys.org",
-          "date": "2026-12-10"
-        },
-        {
           "title": "Modern cars emit less pollution, but their exhaust holds a toxic surprise",
           "summary": "Researchers have uncovered a hidden trade-off in cleaner vehicle technology: as overall emissions decline, potentially harmful chemicals can account for a growing share of exhaust. Surprisingly, one tested hybrid…",
           "url": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
           "source": "Science Daily",
           "date": "2026-12-10"
+        },
+        {
+          "title": "Scientists discover a hidden switch that could shut down arthritis pain",
+          "summary": "Scientists have discovered that a protein responsible for sensing harmless warmth also acts as a powerful switch for chronic pain. Blocking this protein with a single injection completely reversed arthritis pain in mice…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209060255.htm",
+          "source": "Science Daily",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Next-generation ALMA Band 6 receiver achieves first light",
+          "summary": "The state-of-the-art Band 6 Version 2 receiver for the Atacama Large Millimeter/submillimeter Array (ALMA) has achieved first light. For the first time, the prototype detected radio signals from the sky on an ALMA…",
+          "url": "https://phys.org/news/2026-12-generation-alma-band.html",
+          "source": "Phys.org",
+          "date": "2026-12-11"
         }
       ]
     },
@@ -45,38 +45,38 @@
       "emoji": "🚀",
       "articles": [
         {
-          "title": "The James Webb Space Telescope may have just discovered the 1st-known moons outside of our solar system",
-          "summary": "Using the James Webb Space Telescope, astronomers may have discovered three newborn exomoons around a Jupiter-sized world in the Orion Nebula.",
-          "url": "https://www.space.com/astronomy/exoplanets/the-james-webb-space-telescope-may-have-just-discovered-the-1st-known-moons-outside-of-our-solar-system",
-          "source": "Space.com",
-          "date": "2026-12-09"
+          "title": "After eight years in space, two spacecraft make history at Mercury",
+          "summary": "BepiColombo has made history after an eight-year journey, successfully deploying two independent spacecraft into orbit around Mercury. The groundbreaking mission will investigate the planet in unprecedented detail…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
+          "source": "Science Daily",
+          "date": "2026-12-11"
         },
         {
-          "title": "NASA's Mars Odyssey orbiter ends its record-setting 25-year mission at the Red Planet",
-          "summary": "After more than 25 years in orbit around the Red Planet, NASA's Mars Odyssey orbiter has officially ended its mission due to hardware malfunctions.",
-          "url": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet",
-          "source": "Space.com",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "SpaceX gets fired up for its next Starship launch with full duration upper stage engine test (video)",
-          "summary": "SpaceX ignited all six engines on the Starship upper stage that will fly the giant rocket's next test mission, which could launch before Christmas.",
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-gets-fired-up-for-its-next-starship-launch-with-full-duration-upper-stage-engine-test-video",
-          "source": "Space.com",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
-          "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial…",
-          "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
-          "source": "NASA",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "NASA's IMAP takes its turn in the spotlight, reveals new structures in the heliosphere",
-          "summary": "The release of the first images from the Nancy Grace Roman Telescope, the Milky Way map from Gaia and new images from the ESA's Euclid space telescope has shoved news from other missions aside. One of those missions is…",
-          "url": "https://phys.org/news/2026-12-nasa-imap-spotlight-reveals-heliosphere.html",
+          "title": "Hera's asteroids glimpsed in alignment",
+          "summary": "Two asteroids seem to become one in these latest images from the European Space Agency's Hera mission for planetary defense. The 151-m-diameter (495-foot-diameter) Dimorphos moonlet appears like a mound on the surface…",
+          "url": "https://phys.org/news/2026-12-hera-asteroids-glimpsed-alignment.html",
           "source": "Phys.org",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century",
+          "summary": "On Dec. 11, 1972, Apollo 17 became the last mission to land humans on the moon in the 20th century. Here's why it mattered.",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026",
+          "source": "Space.com",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "This next-gen ‘holographic’ 3D star projector took me on a journey to the far reaches of the universe, my full review",
+          "summary": "The Rossetta 3D Galaxy Star Projector trades laser stars and static images for spinning planets, colliding asteroids and swirling trips through space",
+          "url": "https://www.space.com/stargazing/skywatching-kit/this-next-gen-holographic-3d-star-projector-took-me-on-a-journey-to-the-far-reaches-of-the-universe-my-full-review",
+          "source": "Space.com",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "SpaceX launches mysterious US spy satellite to orbit from California",
+          "summary": "SpaceX sent a classified mission for the U.S. National Reconnaissance Office to orbit today (Dec. 11), continuing a string of national security launches for the company.",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-classified-spy-satellite-nrol-53",
+          "source": "Space.com",
           "date": "2026-12-11"
         }
       ]
@@ -85,25 +85,25 @@
       "emoji": "🐾",
       "articles": [
         {
-          "title": "Hope is the thing with hooves—Arabian oryx takes another step on the road to recovery",
-          "summary": "The Arabian oryx has been reclassified as Near Threatened on the IUCN Red List of Threatened Species. This latest downlisting is another landmark moment in the remarkable resurgence of an animal that was saved from…",
-          "url": "https://phys.org/news/2026-12-hooves-arabian-oryx-road-recovery.html",
+          "title": "Trophy hunting is legal in at least 129 countries and territories—here's what we know about its impact on wildlife",
+          "summary": "Mention trophy hunting, and most people probably picture a wealthy overseas hunter standing beside a dead lion or elephant in Africa. Yet trophy hunting happens across a far wider range of landscapes and involves a much…",
+          "url": "https://phys.org/news/2026-12-trophy-legal-countries-territories-impact.html",
           "source": "Phys.org",
           "date": "2026-12-11"
         },
         {
-          "title": "Humpback whales avoid overheating in Hawaiʻi thanks to colossal fin radiators",
-          "summary": "As a rule of thumb, smaller warm-blooded animals (endotherms) do better nearer the equator, where they lose heat easily to keep cool, but what about enormous humpback whales, which migrate from chilly Alaskan waters to…",
-          "url": "https://phys.org/news/2026-12-humpback-whales-overheating-hawaii-colossal.html",
+          "title": "Newly identified Zanzibar tree hyrax already at risk of extinction",
+          "summary": "A new study published in Annales Zoologici Fennici suggests that the Zanzibar tree hyrax is a distinct species rather than a subspecies of the eastern tree hyrax. This small relative of elephants is threatened with…",
+          "url": "https://phys.org/news/2026-12-newly-zanzibar-tree-hyrax-extinction.html",
           "source": "Phys.org",
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "title": "Malaria changed us more profoundly than we thought: The impact of malaria on early human populations",
-          "summary": "Malaria continues to be a major global health threat. It has been responsible for around 2.3 billion cases and 4 million deaths since the year 2000. Researchers have given significant attention to malaria, but…",
-          "url": "https://phys.org/news/2026-12-malaria-profoundly-thought-impact-early.html",
+          "title": "Individuals make the difference: How animal behavior shapes nature",
+          "summary": "A new article led by Senckenberg researchers and the Swiss Ornithological Institute shows how individual behavioral differences among animals of the same species influence ecological processes.",
+          "url": "https://phys.org/news/2026-12-individuals-difference-animal-behavior-nature.html",
           "source": "Phys.org",
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
           "title": "Popular salty snacks linked to 32% higher risk of chronic bowel disease",
@@ -113,11 +113,11 @@
           "date": "2026-12-09"
         },
         {
-          "title": "Meat-eating dinosaurs may have eaten very differently than we thought",
-          "summary": "Meat-eating dinosaurs may have used their razor-sharp teeth more like steak knives than daggers. Experiments revealed that pulling their curved, serrated teeth backward through flesh required about one-third less force…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261207182501.htm",
-          "source": "Science Daily",
-          "date": "2026-12-09"
+          "title": "Biodiversity as Europe's strategic asset toward 2050: 127 research priorities for a resilient future",
+          "summary": "Europe's food, water, health, security and economy all depend on nature. As the EU works to strengthen its resilience, competitiveness and strategic autonomy while simultaneously delivering on the EU Strategy for…",
+          "url": "https://phys.org/news/2026-12-biodiversity-europe-strategic-asset-priorities.html",
+          "source": "Phys.org",
+          "date": "2026-12-12"
         }
       ]
     },
@@ -139,13 +139,6 @@
           "date": "2026-12-09"
         },
         {
-          "title": "Satellite data reveals a 'somber milestone' about Earth's climate – is it too late? 'It's really the survival of humanity that's at stake'",
-          "summary": "Earth's climate has reached a somber milestone, but is it too late for humanity to turn things around?",
-          "url": "https://www.space.com/science/climate-change/satellite-data-reveals-a-somber-milestone-about-earths-climate-is-it-too-late-its-really-the-survival-of-humanity-thats-at-stake",
-          "source": "Space.com",
-          "date": "2026-12-09"
-        },
-        {
           "title": "Humpback whales use their huge fins as radiators to avoid overheating",
           "summary": "Humpbacks weather big swings in temperature as they migrate from Alaska to Hawaii, but their massive flukes and flippers could help shed huge amounts of heat",
           "url": "https://www.newscientist.com/article/2603452-humpback-whales-use-their-huge-fins-as-radiators-to-avoid-overheating/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
@@ -153,10 +146,10 @@
           "date": "2026-12-10"
         },
         {
-          "title": "Twin Cyclones, Opposite Spin",
-          "summary": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images.",
-          "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
-          "source": "NASA",
+          "title": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
+          "summary": "Researchers accidentally discovered that a tiny diamond tip can restructure an extremely heat-resistant metal at room temperature, accomplishing what normally requires intense heat. The breakthrough could unlock new…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
+          "source": "Science Daily",
           "date": "2026-12-11"
         }
       ]
@@ -169,13 +162,6 @@
       "emoji": "⚡",
       "articles": [
         {
-          "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
-          "summary": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
-          "source": "Science Daily",
-          "date": "2026-12-09"
-        },
-        {
           "title": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
           "summary": "Researchers have created a tiny chip that reliably transforms a single color of laser light into three entirely new colors. An ingenious arrangement of microscopic rings overcomes a longstanding engineering challenge…",
           "url": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
@@ -183,18 +169,32 @@
           "date": "2026-12-09"
         },
         {
-          "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
-          "summary": "MIT physicists have brought a surprisingly large object to the brink of the quantum world simply by measuring its movements. Using laser light and sophisticated data filtering, the researchers stripped away much of the…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
-          "source": "Science Daily",
-          "date": "2026-12-08"
+          "title": "Fusion reactor in China smashes duration power record",
+          "summary": "Energy Singularity says it has achieved a record-breaking plasma reaction that lasted for over 3 hours",
+          "url": "https://www.newscientist.com/article/2603880-fusion-reactor-in-china-smashes-duration-power-record/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist",
+          "date": "2026-12-11"
         },
         {
-          "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
-          "summary": "Scientists have discovered that hidden sound waves may help explain why the Sun’s outer atmosphere becomes mysteriously hotter farther from its surface. These waves appear to work alongside magnetic waves like a…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
-          "source": "Science Daily",
-          "date": "2026-12-09"
+          "title": "Motion of Free Falling Object",
+          "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external&#160;force,&#160;the gravitational force, expressed as…",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+          "source": "NASA",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Chaotic quantum systems could make the most precise stopwatches",
+          "summary": "When many particles in a quantum system are interacting with one another, information that starts out in one area can spread through the rest of the system. Before long, it becomes extremely difficult to recover the…",
+          "url": "https://phys.org/news/2026-12-chaotic-quantum-precise-stopwatches.html",
+          "source": "Phys.org",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Dark matter may have finally been detected this year",
+          "summary": "Dark matter is one of the universe’s most puzzling and enduring mysteries, and in 2026 researchers at the LUX-ZEPLIN detector may have finally found a particle of it",
+          "url": "https://www.newscientist.com/article/2593996-dark-matter-may-have-finally-been-detected-this-year/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist",
+          "date": "2026-12-11"
         }
       ]
     }
