@@ -1,16 +1,9 @@
 {
-  "updated": "2026-12-13T05:03:57Z",
+  "updated": "2026-12-14T04:08:11Z",
   "topics": {
     "Chemistry": {
       "emoji": "🧪",
       "articles": [
-        {
-          "title": "Early soil tests suggest pH alone may miss some metal contamination risks",
-          "summary": "Farmers and regulators generally treat acidic soil as the risky kind. A pair of experiments presented this week at AGU's 2026 Annual Meeting points the other way: in the presence of salicylic acid, a natural compound…",
-          "url": "https://phys.org/news/2026-12-early-soil-ph-metal-contamination.html",
-          "source": "Phys.org",
-          "date": "2026-12-12"
-        },
         {
           "title": "New plastic uses atomic chaos to block heat without sacrificing strength",
           "summary": "Researchers have discovered a way to slow the movement of heat through plastics by disrupting vibrations at the atomic level, creating a flame-retardant material without sacrificing desirable mechanical properties. The…",
@@ -26,17 +19,24 @@
           "date": "2026-12-12"
         },
         {
-          "title": "The next big weight-loss drug is already raising unexpected safety questions",
-          "summary": "Retatrutide, an experimental next-generation weight-loss drug, has yet to receive FDA approval, but thousands of people are already obtaining unapproved versions through the gray market. University of Pennsylvania…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
-          "source": "Science Daily",
-          "date": "2026-12-10"
-        },
-        {
           "title": "How cells use protein levels to control genes",
           "summary": "Gene regulation is essential to life. It determines when and where genes are activated, guiding cells as they develop and take on specialized functions.",
           "url": "https://phys.org/news/2026-12-cells-protein-genes.html",
           "source": "Phys.org",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "Popular weight-loss drug Mounjaro linked to a stunning 60% lower risk of death from infections",
+          "summary": "Tirzepatide (Mounjaro) may deliver remarkable health benefits beyond weight loss, with a large study linking the drug to substantially lower risks of cardiovascular complications and serious infections. Patients taking…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
+          "source": "Science Daily",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "A vitamin B2 compound could unlock a hidden immune defense against cancer",
+          "summary": "Scientists have discovered that a compound derived from vitamin B2 can work with bacteria inside lung tumors to awaken a powerful but overlooked branch of the immune system. The discovery could pave the way for a new…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209235649.htm",
+          "source": "Science Daily",
           "date": "2026-12-12"
         }
       ]
@@ -113,11 +113,11 @@
           "date": "2026-12-12"
         },
         {
-          "title": "Trophy hunting is legal in at least 129 countries and territories—here's what we know about its impact on wildlife",
-          "summary": "Mention trophy hunting, and most people probably picture a wealthy overseas hunter standing beside a dead lion or elephant in Africa. Yet trophy hunting happens across a far wider range of landscapes and involves a much…",
-          "url": "https://phys.org/news/2026-12-trophy-legal-countries-territories-impact.html",
+          "title": "Doppelgänger frogs reveal separate evolutionary origins",
+          "summary": "Researchers at the University of Hawaiʻi at Mānoa School of Life Sciences have discovered a new genus (a taxonomic group of closely related species) of tree-dwelling frogs. The finding reveals a previously unrecognized…",
+          "url": "https://phys.org/news/2026-12-doppelgnger-frogs-reveal-evolutionary.html",
           "source": "Phys.org",
-          "date": "2026-12-11"
+          "date": "2026-12-13"
         }
       ]
     },
@@ -125,18 +125,39 @@
       "emoji": "🌍",
       "articles": [
         {
-          "title": "Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?",
-          "summary": "Cloud cover and bitterly cold temperatures could hamper Geminid meteor shower viewing this weekend. Here's where the best conditions are expected across the U.S.",
-          "url": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14",
-          "source": "Space.com",
-          "date": "2026-12-12"
+          "title": "Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin",
+          "summary": "The pace of Earth's warming has increased in recent years, and there's no mystery about the cause. People burning vast amounts of fossil fuels have increased the amount of heat-trapping greenhouse gas pollution in the…",
+          "url": "https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html",
+          "source": "Phys.org",
+          "date": "2026-12-13"
         },
         {
-          "title": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
-          "summary": "Researchers accidentally discovered that a tiny diamond tip can restructure an extremely heat-resistant metal at room temperature, accomplishing what normally requires intense heat. The breakthrough could unlock new…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
-          "source": "Science Daily",
-          "date": "2026-12-11"
+          "title": "Why climate impact research systematically underestimates the role of chance",
+          "summary": "How reliably can future floods, droughts and other climate impacts be assessed? Researchers at Hamburg University of Technology (TU Hamburg) show that a major source of uncertainty has so far received too little…",
+          "url": "https://phys.org/news/2026-12-climate-impact-systematically-underestimates-role.html",
+          "source": "Phys.org",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "Data center burdens disproportionately fall on communities of color",
+          "summary": "Data centers have received lots of attention for their impact on the environment. That includes how much water and energy they consume, the amount of pollution or greenhouse gases they generate, and the kinds of land…",
+          "url": "https://phys.org/news/2026-12-center-burdens-disproportionately-fall-communities.html",
+          "source": "Phys.org",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "Climate management practices—why financial markets practically never reward them",
+          "summary": "Ever since the climate emergency became a reality—and even more so since the signing of the Paris Agreement in 2015—businesses have been stepping up their climate commitments: targets for reducing greenhouse gas (GHG)…",
+          "url": "https://phys.org/news/2026-12-climate-financial-reward.html",
+          "source": "Phys.org",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "El Niño's heavy, wet snow can trigger dangerous avalanches—a snow scientist explains why, with safety tips for skiers",
+          "summary": "This snow season, El Niño's warmer weather and powerful storms are bringing lots of fresh snow for skiers, snowmobilers and snowboarders across the western U.S., but they're also amplifying the risk of avalanches.",
+          "url": "https://phys.org/news/2026-12-el-nio-heavy-trigger-dangerous.html",
+          "source": "Phys.org",
+          "date": "2026-12-13"
         }
       ]
     },
@@ -155,6 +176,20 @@
           "date": "2026-12-12"
         },
         {
+          "title": "Scientists capture the first moments of electron motion in liquids",
+          "summary": "Water is central to chemistry and life, yet how electrons move through it in the first moments after being released by light remains a fundamental scientific challenge. Now, an international research team has found a…",
+          "url": "https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html",
+          "source": "Phys.org",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "Marine heat waves that threaten some coral reefs can be forecast years in advance",
+          "summary": "A study published in Nature Communications by an international team of scientists from Pusan National University and the IBS Center for Climate Physics (ICCP) in South Korea shows that marine heat waves threatening…",
+          "url": "https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html",
+          "source": "Phys.org",
+          "date": "2026-12-13"
+        },
+        {
           "title": "Fusion reactor in China smashes duration power record",
           "summary": "Energy Singularity says it has achieved a record-breaking plasma reaction that lasted for over 3 hours",
           "url": "https://www.newscientist.com/article/2603880-fusion-reactor-in-china-smashes-duration-power-record/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
@@ -167,20 +202,6 @@
           "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
           "source": "NASA",
           "date": "2026-12-11"
-        },
-        {
-          "title": "Dark matter may have finally been detected this year",
-          "summary": "Dark matter is one of the universe’s most puzzling and enduring mysteries, and in 2026 researchers at the LUX-ZEPLIN detector may have finally found a particle of it",
-          "url": "https://www.newscientist.com/article/2593996-dark-matter-may-have-finally-been-detected-this-year/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "Light can be tied into bright, complex knots",
-          "summary": "When light passes through a rippling pool of water, it can form bright patterns called \"caustics,\" where many light rays converge. Caustics can also be arranged into tied loops—but until now, these \"optical knots\" have…",
-          "url": "https://phys.org/news/2026-12-bright-complex.html",
-          "source": "Phys.org",
-          "date": "2026-12-12"
         }
       ]
     }
