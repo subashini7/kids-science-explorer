@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-14T04:08:11Z",
+  "updated": "2026-12-15T10:35:08Z",
   "topics": {
     "Chemistry": {
       "emoji": "🧪",
       "articles": [
         {
-          "title": "New plastic uses atomic chaos to block heat without sacrificing strength",
-          "summary": "Researchers have discovered a way to slow the movement of heat through plastics by disrupting vibrations at the atomic level, creating a flame-retardant material without sacrificing desirable mechanical properties. The…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
-          "source": "Science Daily",
-          "date": "2026-12-12"
-        },
-        {
-          "title": "Scientists discover a way to rebuild aging bones and slow bone loss",
-          "summary": "A promising experimental compound helped rebuild and strengthen aging bones in elderly mice while simultaneously slowing bone loss and reversing some signs of cellular aging. The discovery could lead to a new generation…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261209235639.htm",
-          "source": "Science Daily",
-          "date": "2026-12-12"
-        },
-        {
-          "title": "How cells use protein levels to control genes",
-          "summary": "Gene regulation is essential to life. It determines when and where genes are activated, guiding cells as they develop and take on specialized functions.",
-          "url": "https://phys.org/news/2026-12-cells-protein-genes.html",
+          "title": "Molecular cages control the pace of enzyme reactions without shutting enzymes down",
+          "summary": "Life is characterized by extraordinary molecular complexity. A study recently published in the Journal of the American Chemical Society demonstrates how molecular \"cages\" can serve as useful tools for understanding how…",
+          "url": "https://phys.org/news/2026-12-molecular-cages-pace-enzyme-reactions.html",
           "source": "Phys.org",
-          "date": "2026-12-12"
+          "date": "2026-12-14"
         },
         {
-          "title": "Popular weight-loss drug Mounjaro linked to a stunning 60% lower risk of death from infections",
-          "summary": "Tirzepatide (Mounjaro) may deliver remarkable health benefits beyond weight loss, with a large study linking the drug to substantially lower risks of cardiovascular complications and serious infections. Patients taking…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
-          "source": "Science Daily",
-          "date": "2026-12-12"
+          "title": "Reordered reactions help explain how a light-driven protein pumps protons in reverse",
+          "summary": "How can just three amino acid substitutions make a protein work in the opposite direction? Researchers from the University of Osaka, the University of Tokyo and RIKEN have uncovered a change in the sequence of molecular…",
+          "url": "https://phys.org/news/2026-12-reordered-reactions-driven-protein-protons.html",
+          "source": "Phys.org",
+          "date": "2026-12-14"
         },
         {
-          "title": "A vitamin B2 compound could unlock a hidden immune defense against cancer",
-          "summary": "Scientists have discovered that a compound derived from vitamin B2 can work with bacteria inside lung tumors to awaken a powerful but overlooked branch of the immune system. The discovery could pave the way for a new…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261209235649.htm",
+          "title": "DNA tetrahedra carry controlled numbers of atomically precise gold nanoclusters",
+          "summary": "Imagine trying to place a handful of tiny lights exactly where you want them in three-dimensional space—not approximately but with atomic precision. That is the challenge our team at CEA-Grenoble and the Institute for…",
+          "url": "https://phys.org/news/2026-12-dna-tetrahedra-atomically-precise-gold.html",
+          "source": "Phys.org",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "Beyond distance: What else shapes energy transfer between fluorescent proteins?",
+          "summary": "When two people talk, proximity helps, but facing each other can make communication even easier. The same may be true for molecules. A new study led by Osaka Metropolitan University has found that how two fluorescent…",
+          "url": "https://phys.org/news/2026-12-distance-energy-fluorescent-proteins.html",
+          "source": "Phys.org",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+          "summary": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditional explanation of…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
           "source": "Science Daily",
-          "date": "2026-12-12"
+          "date": "2026-12-15"
         }
       ]
     },
@@ -45,18 +45,25 @@
       "emoji": "🚀",
       "articles": [
         {
+          "title": "NASA Invites Media to Boeing’s Starliner Launch",
+          "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January…",
+          "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+          "source": "NASA",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "SpaceX is bringing 1,000 of its Starlink satellites back down to Earth",
+          "summary": "SpaceX didn't launch a single Starlink mission with its Falcon 9 rocket in November, the first time such a drought had occurred since November 2022.",
+          "url": "https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth",
+          "source": "Space.com",
+          "date": "2026-12-14"
+        },
+        {
           "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
           "summary": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. Captured in just…",
           "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
           "source": "Science Daily",
           "date": "2026-12-12"
-        },
-        {
-          "title": "After eight years in space, two spacecraft make history at Mercury",
-          "summary": "BepiColombo has made history after an eight-year journey, successfully deploying two independent spacecraft into orbit around Mercury. The groundbreaking mission will investigate the planet in unprecedented detail…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
-          "source": "Science Daily",
-          "date": "2026-12-11"
         },
         {
           "title": "On this day in space! Dec. 12, 1967: NASA preps Pioneer 8 spacecraft to launch on a mission to study the sun",
@@ -66,18 +73,11 @@
           "date": "2026-12-12"
         },
         {
-          "title": "On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century",
-          "summary": "On Dec. 11, 1972, Apollo 17 became the last mission to land humans on the moon in the 20th century. Here's why it mattered.",
-          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026",
-          "source": "Space.com",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "This next-gen ‘holographic’ 3D star projector took me on a journey to the far reaches of the universe, my full review",
-          "summary": "The Rossetta 3D Galaxy Star Projector trades laser stars and static images for spinning planets, colliding asteroids and swirling trips through space",
-          "url": "https://www.space.com/stargazing/skywatching-kit/this-next-gen-holographic-3d-star-projector-took-me-on-a-journey-to-the-far-reaches-of-the-universe-my-full-review",
-          "source": "Space.com",
-          "date": "2026-12-11"
+          "title": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
+          "summary": "NASA’s Roman Space Telescope has captured an unprecedented view of more than 10 million stars in a neighboring galaxy, revealing a dynamic landscape of stellar activity. By tracking stars that rhythmically brighten and…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
+          "source": "Science Daily",
+          "date": "2026-12-13"
         }
       ]
     },
@@ -85,11 +85,11 @@
       "emoji": "🐾",
       "articles": [
         {
-          "title": "Major freshwater fish lineages emerged near the extinction of nonavian dinosaurs, study suggests",
-          "summary": "Although rivers and lakes make up only a small proportion of Earth's aquatic ecosystems, they host a remarkable variety of fish species. Retracing the evolution of freshwater fish could help to shed light on the factors…",
-          "url": "https://phys.org/news/2026-12-major-freshwater-fish-lineages-emerged.html",
-          "source": "Phys.org",
-          "date": "2026-12-12"
+          "title": "Ancient predator with tiny arms tears up the rules of dinosaur evolution",
+          "summary": "A new species of dinosaur named Vividavenatrix pandonyx, found in Mongolia, challenges established views about how limb length evolved in dinosaurs closely related to birds",
+          "url": "https://www.newscientist.com/article/2604190-ancient-predator-with-tiny-arms-tears-up-the-rules-of-dinosaur-evolution/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist",
+          "date": "2026-12-14"
         },
         {
           "title": "Shark-mounted cameras reveal the secret lives of the world’s largest fish",
@@ -99,25 +99,25 @@
           "date": "2026-12-12"
         },
         {
-          "title": "New biosensor could save millions of birds and halt the animal-to-human spread of avian influenza",
-          "summary": "Zoonotic pathogens, which can spread from animals to humans, are a constant threat to public health. This spring, the ongoing risk of such pathogens filled headlines worldwide as a deadly hantavirus hopped from rodent…",
-          "url": "https://phys.org/news/2026-12-biosensor-millions-birds-halt-animal.html",
+          "title": "Newly discovered trick for controlling light in fish could inspire smart materials",
+          "summary": "From the shifting colors of a chameleon's camouflage to the blue stripes of zebrafish turning yellow under stress, color changes in nature have long been known to rely on the movement of light-absorbing or…",
+          "url": "https://phys.org/news/2026-12-newly-fish-smart-materials.html",
           "source": "Phys.org",
-          "date": "2026-12-12"
+          "date": "2026-12-15"
         },
         {
-          "title": "Ancient human relatives butchered a giant elephant 2.6 million years ago, providing snapshot of hominin behavior",
-          "summary": "The air must have been laden with flies and the odor of rotting flesh. Here along the drying lakeshore, there was food, but also danger.",
-          "url": "https://phys.org/news/2026-12-ancient-human-butchered-giant-elephant.html",
+          "title": "Hiding in plain sight: The most effective octopus camouflage tactics, revealed",
+          "summary": "The sun was just cracking the horizon as Roger Hanlon, a senior scientist at the Marine Biological Laboratory, waited patiently in the shallows of the Caribbean Sea for an octopus to emerge from its den. With a career…",
+          "url": "https://phys.org/news/2026-12-plain-sight-effective-octopus-camouflage.html",
           "source": "Phys.org",
-          "date": "2026-12-12"
+          "date": "2026-12-14"
         },
         {
-          "title": "Doppelgänger frogs reveal separate evolutionary origins",
-          "summary": "Researchers at the University of Hawaiʻi at Mānoa School of Life Sciences have discovered a new genus (a taxonomic group of closely related species) of tree-dwelling frogs. The finding reveals a previously unrecognized…",
-          "url": "https://phys.org/news/2026-12-doppelgnger-frogs-reveal-evolutionary.html",
+          "title": "How do jellyfish, mosquitoes and hummingbirds taste food?",
+          "summary": "Brainless jellyfish can pretty much spot their dinner in an instant; mosquitoes can taste your skin even before they bite you, ready to turn around in a fraction of a second; and last but not least, hummingbirds detect…",
+          "url": "https://phys.org/news/2026-12-jellyfish-mosquitoes-hummingbirds-food.html",
           "source": "Phys.org",
-          "date": "2026-12-13"
+          "date": "2026-12-14"
         }
       ]
     },
@@ -125,49 +125,78 @@
       "emoji": "🌍",
       "articles": [
         {
-          "title": "Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin",
-          "summary": "The pace of Earth's warming has increased in recent years, and there's no mystery about the cause. People burning vast amounts of fossil fuels have increased the amount of heat-trapping greenhouse gas pollution in the…",
-          "url": "https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html",
+          "title": "From forests to grasslands, mostly undisturbed ecosystems keep absorbing carbon despite climate extremes",
+          "summary": "As carbon dioxide levels in Earth's atmosphere continue to rise, researchers are looking to land-based ecosystems for potent solutions. A new study by researchers from the University of Oklahoma and NASA's Ames Research…",
+          "url": "https://phys.org/news/2026-12-forests-grasslands-undisturbed-ecosystems-absorbing.html",
           "source": "Phys.org",
-          "date": "2026-12-13"
+          "date": "2026-12-14"
         },
         {
-          "title": "Why climate impact research systematically underestimates the role of chance",
-          "summary": "How reliably can future floods, droughts and other climate impacts be assessed? Researchers at Hamburg University of Technology (TU Hamburg) show that a major source of uncertainty has so far received too little…",
-          "url": "https://phys.org/news/2026-12-climate-impact-systematically-underestimates-role.html",
+          "title": "Researchers find evidence of explosive volcanic eruptions deep in the Pacific",
+          "summary": "The Pacific Ocean is known for the numerous volcanoes that make up its Ring of Fire. While volcanoes on land often feature explosive eruptions, high pressure makes these eruptions unlikely underwater.",
+          "url": "https://phys.org/news/2026-12-evidence-explosive-volcanic-eruptions-deep.html",
           "source": "Phys.org",
-          "date": "2026-12-13"
+          "date": "2026-12-14"
         },
         {
-          "title": "Data center burdens disproportionately fall on communities of color",
-          "summary": "Data centers have received lots of attention for their impact on the environment. That includes how much water and energy they consume, the amount of pollution or greenhouse gases they generate, and the kinds of land…",
-          "url": "https://phys.org/news/2026-12-center-burdens-disproportionately-fall-communities.html",
-          "source": "Phys.org",
-          "date": "2026-12-13"
+          "title": "Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?",
+          "summary": "Cloud cover and bitterly cold temperatures could hamper Geminid meteor shower viewing this weekend. Here's where the best conditions are expected across the U.S.",
+          "url": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14",
+          "source": "Space.com",
+          "date": "2026-12-12"
         },
         {
-          "title": "Climate management practices—why financial markets practically never reward them",
-          "summary": "Ever since the climate emergency became a reality—and even more so since the signing of the Paris Agreement in 2015—businesses have been stepping up their climate commitments: targets for reducing greenhouse gas (GHG)…",
-          "url": "https://phys.org/news/2026-12-climate-financial-reward.html",
-          "source": "Phys.org",
-          "date": "2026-12-13"
+          "title": "Kim Stanley Robinson imagines Antarctica in 2033",
+          "summary": "In this hopeful extract from Kim Stanley Robinson’s new book The Best Journey in the World, the science-fiction author imagines the scientific efforts being made to save the West Antarctic ice sheet in 2033 and beyond",
+          "url": "https://www.newscientist.com/article/2601200-kim-stanley-robinson-imagines-antarctica-in-2033/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist",
+          "date": "2026-12-14"
         },
         {
-          "title": "El Niño's heavy, wet snow can trigger dangerous avalanches—a snow scientist explains why, with safety tips for skiers",
-          "summary": "This snow season, El Niño's warmer weather and powerful storms are bringing lots of fresh snow for skiers, snowmobilers and snowboarders across the western U.S., but they're also amplifying the risk of avalanches.",
-          "url": "https://phys.org/news/2026-12-el-nio-heavy-trigger-dangerous.html",
-          "source": "Phys.org",
-          "date": "2026-12-13"
+          "title": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life",
+          "summary": "A newly discovered “fire amoeba” living in California’s volcanic hot springs can thrive at temperatures previously thought impossible for organisms with complex cells. The microscopic creature reproduces at 145°F and…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
+          "source": "Science Daily",
+          "date": "2026-12-15"
         }
       ]
     },
     "Technology & Inventions": {
       "emoji": "🤖",
-      "articles": []
+      "articles": [
+        {
+          "title": "Tiny wires that outperform copper could revolutionize computer chips",
+          "summary": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+          "source": "Science Daily",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "Quantum computers are now closer than ever to being useful – and dangerous",
+          "summary": "Driven by advances in error-correction methods and hardware improvements, 2026 has been an astonishing year for quantum computers",
+          "url": "https://www.newscientist.com/article/2595626-quantum-computers-are-now-closer-than-ever-to-being-useful-and-dangerous/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Sweater science: Teaching an old fiber new tricks",
+          "summary": "It's ugly sweater season, and Northwestern University engineers have wool on their minds. While wool is popular for its warmth, durability and natural ability to biodegrade, making it compatible with modern life often…",
+          "url": "https://phys.org/news/2026-12-sweater-science-fiber.html",
+          "source": "Phys.org",
+          "date": "2026-12-14"
+        }
+      ]
     },
     "Physics": {
       "emoji": "⚡",
       "articles": [
+        {
+          "title": "Reconfigurable photonic device uses light to reprogram its own optical state",
+          "summary": "Modern photonic chips manipulate light in much the same way that electronic circuits manipulate electricity. But once manufactured, many of their properties are fixed, and tuning them often requires a constant…",
+          "url": "https://phys.org/news/2026-12-reconfigurable-photonic-device-reprogram-optical.html",
+          "source": "Phys.org",
+          "date": "2026-12-14"
+        },
         {
           "title": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
           "summary": "Physicists have found their strongest evidence yet for an exceptionally rare Higgs boson decay that could help unlock the secrets of how fundamental particles acquire mass. The findings reinforce the Standard Model of…",
@@ -176,32 +205,25 @@
           "date": "2026-12-12"
         },
         {
-          "title": "Scientists capture the first moments of electron motion in liquids",
-          "summary": "Water is central to chemistry and life, yet how electrons move through it in the first moments after being released by light remains a fundamental scientific challenge. Now, an international research team has found a…",
-          "url": "https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html",
-          "source": "Phys.org",
-          "date": "2026-12-13"
-        },
-        {
-          "title": "Marine heat waves that threaten some coral reefs can be forecast years in advance",
-          "summary": "A study published in Nature Communications by an international team of scientists from Pusan National University and the IBS Center for Climate Physics (ICCP) in South Korea shows that marine heat waves threatening…",
-          "url": "https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html",
-          "source": "Phys.org",
-          "date": "2026-12-13"
-        },
-        {
-          "title": "Fusion reactor in China smashes duration power record",
-          "summary": "Energy Singularity says it has achieved a record-breaking plasma reaction that lasted for over 3 hours",
-          "url": "https://www.newscientist.com/article/2603880-fusion-reactor-in-china-smashes-duration-power-record/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "Motion of Free Falling Object",
-          "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external&#160;force,&#160;the gravitational force, expressed as…",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+          "title": "Record Heat in California’s Coastal Waters",
+          "summary": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+          "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
           "source": "NASA",
-          "date": "2026-12-11"
+          "date": "2026-12-14"
+        },
+        {
+          "title": "One of the biggest assumptions about dark matter may be wrong",
+          "summary": "A physicist has challenged a decades-old assumption about dark matter, revealing that some primordial black hole models are more natural than widely favored particle theories. The findings could reopen promising avenues…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
+          "source": "Science Daily",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "The secret to deeper, more restorative sleep may begin long before bedtime",
+          "summary": "Getting more bright light during the day could be a surprisingly simple way to improve sleep at night. Researchers found that people with brighter daytime light exposure tended to fall asleep earlier, while those with…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261211205623.htm",
+          "source": "Science Daily",
+          "date": "2026-12-14"
         }
       ]
     }
