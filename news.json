@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-16T06:20:19Z",
+  "updated": "2026-12-16T21:32:01Z",
   "topics": {
     "Chemistry": {
       "emoji": "🧪",
       "articles": [
         {
-          "title": "Grass carp with an edited cholesterol receptor gene better withstand reovirus infection",
-          "summary": "Scientists have uncovered a novel molecular mechanism by which grass carp reovirus (GCRV) reprograms host lipid metabolism. They found that a signaling cascade involving retinoic acid receptor-related orphan receptor γa…",
-          "url": "https://phys.org/news/2026-12-grass-carp-cholesterol-receptor-gene.html",
+          "title": "Determining why therapeutic RNA gets trapped inside cells offers new clues to improving treatments",
+          "summary": "RNA-based therapies have opened up new possibilities for treating a wide range of diseases, from cancer to rare genetic disorders. However, delivering RNA molecules to the interior of cells, where they need to act…",
+          "url": "https://phys.org/news/2026-12-therapeutic-rna-cells-clues-treatments.html",
           "source": "Phys.org",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "Fish, chicken, or beef? One is linked to a 17% lower risk of depression",
-          "summary": "Could the type of meat you eat influence your risk of depression and anxiety? A review of 22 studies found that fish consumption had the most consistent links to better mental health, while poultry generally showed…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
-          "source": "Science Daily",
           "date": "2026-12-16"
         },
         {
-          "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
-          "summary": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditional explanation of…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
-          "source": "Science Daily",
-          "date": "2026-12-15"
+          "title": "From cattle dung to industrial chemicals? A cobalt catalyst could help bridge the gap",
+          "summary": "What if the gas produced from cattle dung and agricultural waste could do more than fuel a cooking stove? Biogas (mainly methane and carbon dioxide) is commonly used for cooking and heating. Through a process called…",
+          "url": "https://phys.org/news/2026-12-cattle-dung-industrial-chemicals-cobalt.html",
+          "source": "Phys.org",
+          "date": "2026-12-16"
         },
         {
-          "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
-          "summary": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
-          "source": "Science Daily",
-          "date": "2026-12-15"
+          "title": "Researchers improve pea protein to expand plant-based food options",
+          "summary": "Nutritious, high in protein and low in allergens. Pea protein is currently trending among bodybuilders and fitness buffs. As plant-based proteins are gaining attention as alternatives to animal-derived ingredients…",
+          "url": "https://phys.org/news/2026-12-pea-protein-based-food-options.html",
+          "source": "Phys.org",
+          "date": "2026-12-16"
         },
         {
-          "title": "5 things Stanford scientists say you’re getting wrong about protein",
-          "summary": "From protein-packed potato chips to fortified bottled water, America’s obsession with protein has reached extraordinary levels. But Stanford Medicine experts say the science may not justify the hype, especially since…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261214013840.htm",
-          "source": "Science Daily",
-          "date": "2026-12-14"
+          "title": "Mapping RNA-mediated enhancer–promoter interactions links noncoding variants to gene regulation",
+          "summary": "Researchers mapped 678,868 RNA interactions associated with enhancer–promoter communication and found that approximately 76% connect enhancers to promoters that are not the nearest ones based on linear genomic distance…",
+          "url": "https://phys.org/news/2026-12-rna-enhancerpromoter-interactions-links-noncoding.html",
+          "source": "Phys.org",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Astronomers discover 'chemically unique' star that could help hunt for the building blocks of life",
+          "summary": "A carbon-based compound called benzonitrile has been discovered in a pre-stellar core, which is a collapsing clump of gas that will one day condense into a star.",
+          "url": "https://www.space.com/astronomy/exoplanets/astronomers-discover-chemically-unique-star-that-could-help-hunt-for-the-building-blocks-of-life",
+          "source": "Space.com",
+          "date": "2026-12-16"
         }
       ]
     },
@@ -45,11 +45,18 @@
       "emoji": "🚀",
       "articles": [
         {
-          "title": "NASA Invites Media to Boeing’s Starliner Launch",
-          "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January…",
-          "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
-          "source": "NASA",
-          "date": "2026-12-14"
+          "title": "NASA's Hubble catches an exploding star",
+          "summary": "This new image from NASA's Hubble Space Telescope builds on one of the mission's defining scientific legacies: measuring the expansion rate of the universe, or the Hubble constant.",
+          "url": "https://phys.org/news/2026-12-nasa-hubble-star.html",
+          "source": "Phys.org",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
+          "summary": "NASA’s Hubble Space Telescope has captured a glittering sea of stars near the heart of the Milky Way, preparing the way for Roman’s search for hidden planets and black holes. Combining data from both telescopes could…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
+          "source": "Science Daily",
+          "date": "2026-12-16"
         },
         {
           "title": "SpaceX is bringing 1,000 of its Starlink satellites back down to Earth",
@@ -59,24 +66,17 @@
           "date": "2026-12-14"
         },
         {
-          "title": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
-          "summary": "NASA’s Roman Space Telescope has pierced the dusty veil of the Orion Nebula, revealing newborn stars, planet-forming disks, and spectacular stellar jets across an unprecedented high-resolution panorama. Captured in just…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
-          "source": "Science Daily",
-          "date": "2026-12-15"
+          "title": "NASA’s Hubble Catches an Exploding Star",
+          "summary": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
+          "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+          "source": "NASA",
+          "date": "2026-12-16"
         },
         {
-          "title": "NASA's next-generation Roman Space Telescope arrives at its orbital parking spot to start unveiling the cosmos",
-          "summary": "Fresh off the rush of its incredible first images, NASA's latest space telescope has reached its deep-space destination.",
-          "url": "https://www.space.com/astronomy/nasas-next-generation-roman-space-telescope-arrives-at-its-orbital-parking-spot-to-start-unveiling-the-cosmos",
+          "title": "A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028",
+          "summary": "The startup Lore Space plans to establish a pipeline of scientific space exploration, beginning in 2028 with the launch of the Mars-1 orbiter.",
+          "url": "https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028",
           "source": "Space.com",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
-          "summary": "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph. The breakthrough lays the…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
-          "source": "Science Daily",
           "date": "2026-12-16"
         }
       ]
@@ -85,11 +85,11 @@
       "emoji": "🐾",
       "articles": [
         {
-          "title": "Ancient predator with tiny arms tears up the rules of dinosaur evolution",
-          "summary": "A new species of dinosaur named Vividavenatrix pandonyx, found in Mongolia, challenges established views about how limb length evolved in dinosaurs closely related to birds",
-          "url": "https://www.newscientist.com/article/2604190-ancient-predator-with-tiny-arms-tears-up-the-rules-of-dinosaur-evolution/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist",
-          "date": "2026-12-14"
+          "title": "Recategorizing a boomerang-headed amphibian from fast predator to prey on the run",
+          "summary": "The history of life is full of extraordinary evolutionary adaptations that have allowed species to survive through constant changes in ecosystems over millions of years. A paradigmatic example is the skull of…",
+          "url": "https://phys.org/news/2026-12-recategorizing-boomerang-amphibian-fast-predator.html",
+          "source": "Phys.org",
+          "date": "2026-12-16"
         },
         {
           "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
@@ -99,11 +99,18 @@
           "date": "2026-12-15"
         },
         {
-          "title": "Indonesia is rich in nature, but Indonesians aren't living well with it",
-          "summary": "Indonesia's forests, coral reefs and mangroves support livelihoods and economic activity and provide protection from environmental hazards. Yet natural wealth does not guarantee that people and nature thrive together.",
-          "url": "https://phys.org/news/2026-12-indonesia-rich-nature-indonesians.html",
+          "title": "'Living fossil' seaweed could warn of future climate-driven species loss",
+          "summary": "Scientists have discovered why a group of seaweeds has remained almost unchanged for more than half a billion years, making it one of nature's closest equivalents to a \"living fossil\"—and a potential early warning sign…",
+          "url": "https://phys.org/news/2026-12-fossil-seaweed-future-climate-driven.html",
           "source": "Phys.org",
-          "date": "2026-12-15"
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Taiwan discovery may be world's oldest known saltwater crocodile fossil",
+          "summary": "The saltwater crocodile (Crocodylus porosus) is the world's largest living reptile, a huge creature that can grow to more than 6 meters (20 feet) in length and weigh more than 1,000 kilograms (2,200 pounds). Despite…",
+          "url": "https://phys.org/news/2026-12-taiwan-discovery-world-oldest-saltwater.html",
+          "source": "Phys.org",
+          "date": "2026-12-16"
         },
         {
           "title": "Venus may have once been habitable — but for 10 times shorter than we thought",
@@ -111,13 +118,6 @@
           "url": "https://www.space.com/astronomy/venus/venus-may-have-once-been-habitable-but-for-10-times-shorter-than-we-thought",
           "source": "Space.com",
           "date": "2026-12-14"
-        },
-        {
-          "title": "World’s oldest saltwater crocodile fossil found in Taiwan",
-          "summary": "A fragment of jawbone matching modern saltwater crocodiles pushes back the known history of the species to more than 400,000 years ago and extends its range to the north",
-          "url": "https://www.newscientist.com/article/2604577-worlds-oldest-saltwater-crocodile-fossil-found-in-taiwan/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist",
-          "date": "2026-12-16"
         }
       ]
     },
@@ -125,37 +125,16 @@
       "emoji": "🌍",
       "articles": [
         {
-          "title": "Heat with reach: How, exactly, can an El Niño in the Pacific Ocean drive drought in Australia?",
-          "summary": "Right now, a powerful El Niño is in effect across the tropical Pacific Ocean. Extreme weather has followed across much of the world.",
-          "url": "https://phys.org/news/2026-12-el-nio-pacific-ocean-drought.html",
-          "source": "Phys.org",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "Why southern Alberta isn't warming like the rest of North America",
-          "summary": "Southeastern Alberta is one of the few places in North America where surface air temperatures are not warming. Colleagues and I recently conducted a study published in Atmosphere-Ocean that shows this region, roughly…",
-          "url": "https://phys.org/news/2026-12-southern-alberta-isnt-rest-north.html",
-          "source": "Phys.org",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "Intense heat and rolling catastrophes became increasingly normal in 2026",
-          "summary": "Earth's superheated climate was made even more extreme by the arrival of a monster El Niño this year, resulting in record temperatures, thousands of deaths and rising seas",
-          "url": "https://www.newscientist.com/article/2604095-intense-heat-and-rolling-catastrophes-became-increasingly-normal-in-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "Oceania's eternity glaciers are about to vanish. A recent project maps the remaining ice",
-          "summary": "A recent photogrammetry effort by Klaus Thymann—an explorer, scientist, photographer and the founder of Project Pressure—and his team maps the rapidly disappearing tropical glaciers atop Puncak Jaya. The tallest…",
-          "url": "https://phys.org/news/2026-12-oceania-eternity-glaciers-ice.html",
+          "title": "Agricultural insurance policies dissuade U.S. farmers from adapting to climate change, study finds",
+          "summary": "Risk management programs in the U.S. agricultural sector reward unsustainable behaviors rather than climate adaptation, leaving taxpayers—and the environment—more vulnerable in a warming world, according to a study by…",
+          "url": "https://phys.org/news/2026-12-agricultural-policies-dissuade-farmers-climate.html",
           "source": "Phys.org",
           "date": "2026-12-16"
         },
         {
-          "title": "Signs of a huge historic earthquake are disappearing on islands off the Chilean coast",
-          "summary": "The 1960 Chile earthquake is the largest earthquake ever recorded by instruments. The magnitude 9.5 megathrust event led to meter-scale deformation of the Earth's crust, in some cases raising offshore islands out of the…",
-          "url": "https://phys.org/news/2026-12-huge-historic-earthquake-islands-chilean.html",
+          "title": "Distinct Ordovician carbonate ramp discovered in China",
+          "summary": "Researchers have identified a distinct Ordovician carbonate ramp in Chuzhou, Anhui province. The finding challenges the long-held view that the area was part of the shallow-water Yangtze Platform. It also sheds new…",
+          "url": "https://phys.org/news/2026-12-distinct-ordovician-carbonate-ramp-china.html",
           "source": "Phys.org",
           "date": "2026-12-16"
         }
@@ -172,25 +151,11 @@
           "date": "2026-12-14"
         },
         {
-          "title": "Shoppers turn to AI for gift ideas, but keep the final decision personal",
-          "summary": "To streamline their holiday shopping, some consumers are turning to artificial intelligence for help, even for traditionally personal purchases such as gifts for loved ones.",
-          "url": "https://phys.org/news/2026-12-shoppers-ai-gift-ideas-decision.html",
-          "source": "Phys.org",
+          "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
+          "summary": "Ancient Roman scrolls buried nearly 2,000 years ago by the eruption of Mount Vesuvius may finally reveal their long-lost secrets thanks to a combination of X-ray technology, artificial intelligence, and a surprising…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
+          "source": "Science Daily",
           "date": "2026-12-16"
-        },
-        {
-          "title": "New Yorkers want AI guardrails, according to poll",
-          "summary": "A large majority of New Yorkers—86%—believe artificial intelligence (AI) should be \"carefully managed,\" and 55% think the government should regulate it, according to the 2026 Empire State Poll, conducted by the Center…",
-          "url": "https://phys.org/news/2026-12-yorkers-ai-guardrails-poll.html",
-          "source": "Phys.org",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "Quantum computers are now closer than ever to being useful – and dangerous",
-          "summary": "Driven by advances in error-correction methods and hardware improvements, 2026 has been an astonishing year for quantum computers",
-          "url": "https://www.newscientist.com/article/2595626-quantum-computers-are-now-closer-than-ever-to-being-useful-and-dangerous/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist",
-          "date": "2026-12-15"
         },
         {
           "title": "AI could help prevent rheumatoid arthritis before the pain begins",
@@ -198,6 +163,20 @@
           "url": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
           "source": "Science Daily",
           "date": "2026-12-15"
+        },
+        {
+          "title": "'Fallout' season 3 teaser trailer shows off the series' iconic giant robot, Liberty Prime (video)",
+          "summary": "“You still don't get it... You’re not the scariest thing out here anymore.\"",
+          "url": "https://www.space.com/entertainment/space-movies-shows/fallout-season-3-teaser-trailer-shows-off-the-series-iconic-giant-robot-liberty-prime-video",
+          "source": "Space.com",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Will these two arbitrary thresholds really determine the fate of humanity?",
+          "summary": "As we leave 2026 behind us, we are marching towards two tipping points – the advent of superintelligent AI and surpassing 1.5°C of global warming. But these hard lines are fuzzier than they appear",
+          "url": "https://www.newscientist.com/article/2604718-will-these-two-arbitrary-thresholds-really-determine-the-fate-of-humanity/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist",
+          "date": "2026-12-16"
         }
       ]
     },
@@ -205,11 +184,32 @@
       "emoji": "⚡",
       "articles": [
         {
-          "title": "Invisibility fields could make objects disappear without a cloak",
-          "summary": "Carefully engineered electromagnetic fields can manipulate light in such a way as to make objects completely vanish",
-          "url": "https://www.newscientist.com/article/2603048-invisibility-fields-could-make-objects-disappear-without-a-cloak/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist",
-          "date": "2026-12-15"
+          "title": "Frontier supercomputer shines new light on the secret to self-heating fusion plasma",
+          "summary": "In the quest to harness fusion energy, keeping a fusion reaction going is as central a challenge as creating one. But whether certain particles released by fusion actually help or hinder the process has been an open…",
+          "url": "https://phys.org/news/2026-12-frontier-supercomputer-secret-fusion-plasma.html",
+          "source": "Phys.org",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Heat waves and low river flows increasingly coincide across parts of Europe",
+          "summary": "Hot summers and low water levels in rivers are becoming increasingly common in Europe, as last summer also demonstrated. A study by researchers at the Climate Service Center Germany (GERICS), an institution of the…",
+          "url": "https://phys.org/news/2026-12-river-coincide-europe.html",
+          "source": "Phys.org",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Scientists clear up the twisted history of corkscrew light",
+          "summary": "When chemist Michael Zuerch agreed last year to be an external reviewer for a physics graduate student's qualifying exam—the final step before embarking on a Ph.D. project—he expected to hear a routine recitation of…",
+          "url": "https://phys.org/news/2026-12-scientists-history-corkscrew.html",
+          "source": "Phys.org",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Rapid, automated cooling system speeds neutron experiments",
+          "summary": "Scientists at the Department of Energy's (DOE) Oak Ridge National Laboratory (ORNL) and Georgia Tech, working in collaboration with Advanced Cooling Technologies (ACT), have demonstrated an automated cooling system at…",
+          "url": "https://phys.org/news/2026-12-rapid-automated-cooling-neutron.html",
+          "source": "Phys.org",
+          "date": "2026-12-16"
         },
         {
           "title": "A simple five-minute ultrasound could reveal hidden heart disease",
