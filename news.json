@@ -1,36 +1,15 @@
 {
-  "updated": "2026-12-16T21:32:01Z",
+  "updated": "2026-12-17T18:13:23Z",
   "topics": {
     "Chemistry": {
       "emoji": "🧪",
       "articles": [
         {
-          "title": "Determining why therapeutic RNA gets trapped inside cells offers new clues to improving treatments",
-          "summary": "RNA-based therapies have opened up new possibilities for treating a wide range of diseases, from cancer to rare genetic disorders. However, delivering RNA molecules to the interior of cells, where they need to act…",
-          "url": "https://phys.org/news/2026-12-therapeutic-rna-cells-clues-treatments.html",
-          "source": "Phys.org",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "From cattle dung to industrial chemicals? A cobalt catalyst could help bridge the gap",
-          "summary": "What if the gas produced from cattle dung and agricultural waste could do more than fuel a cooking stove? Biogas (mainly methane and carbon dioxide) is commonly used for cooking and heating. Through a process called…",
-          "url": "https://phys.org/news/2026-12-cattle-dung-industrial-chemicals-cobalt.html",
-          "source": "Phys.org",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "Researchers improve pea protein to expand plant-based food options",
-          "summary": "Nutritious, high in protein and low in allergens. Pea protein is currently trending among bodybuilders and fitness buffs. As plant-based proteins are gaining attention as alternatives to animal-derived ingredients…",
-          "url": "https://phys.org/news/2026-12-pea-protein-based-food-options.html",
-          "source": "Phys.org",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "Mapping RNA-mediated enhancer–promoter interactions links noncoding variants to gene regulation",
-          "summary": "Researchers mapped 678,868 RNA interactions associated with enhancer–promoter communication and found that approximately 76% connect enhancers to promoters that are not the nearest ones based on linear genomic distance…",
-          "url": "https://phys.org/news/2026-12-rna-enhancerpromoter-interactions-links-noncoding.html",
-          "source": "Phys.org",
-          "date": "2026-12-16"
+          "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+          "summary": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable. The breakthrough could unlock a new generation of sustainable…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+          "source": "Science Daily",
+          "date": "2026-12-17"
         },
         {
           "title": "Astronomers discover 'chemically unique' star that could help hunt for the building blocks of life",
@@ -38,19 +17,33 @@
           "url": "https://www.space.com/astronomy/exoplanets/astronomers-discover-chemically-unique-star-that-could-help-hunt-for-the-building-blocks-of-life",
           "source": "Space.com",
           "date": "2026-12-16"
+        },
+        {
+          "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+          "summary": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+          "source": "Science Daily",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+          "summary": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+          "source": "Science Daily",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
+          "summary": "Researchers have discovered that high-dose vitamin B3 may help children with a devastating genetic disorder survive potentially deadly complications triggered by common illnesses. The breakthrough offers new hope for…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
+          "source": "Science Daily",
+          "date": "2026-12-17"
         }
       ]
     },
     "Space & Astronomy": {
       "emoji": "🚀",
       "articles": [
-        {
-          "title": "NASA's Hubble catches an exploding star",
-          "summary": "This new image from NASA's Hubble Space Telescope builds on one of the mission's defining scientific legacies: measuring the expansion rate of the universe, or the Hubble constant.",
-          "url": "https://phys.org/news/2026-12-nasa-hubble-star.html",
-          "source": "Phys.org",
-          "date": "2026-12-16"
-        },
         {
           "title": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
           "summary": "NASA’s Hubble Space Telescope has captured a glittering sea of stars near the heart of the Milky Way, preparing the way for Roman’s search for hidden planets and black holes. Combining data from both telescopes could…",
@@ -59,18 +52,18 @@
           "date": "2026-12-16"
         },
         {
-          "title": "SpaceX is bringing 1,000 of its Starlink satellites back down to Earth",
-          "summary": "SpaceX didn't launch a single Starlink mission with its Falcon 9 rocket in November, the first time such a drought had occurred since November 2022.",
-          "url": "https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth",
-          "source": "Space.com",
-          "date": "2026-12-14"
+          "title": "Northern Coalsack Nebula",
+          "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the…",
+          "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+          "source": "NASA",
+          "date": "2026-12-17"
         },
         {
-          "title": "NASA’s Hubble Catches an Exploding Star",
-          "summary": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
-          "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
-          "source": "NASA",
-          "date": "2026-12-16"
+          "title": "ULA starts preparing Atlas V rocket for new Starliner mission to the ISS",
+          "summary": "The wheels are in motion for the next mission of Boeing's Starliner astronaut taxi, which could launch as soon as January.",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss",
+          "source": "Space.com",
+          "date": "2026-12-17"
         },
         {
           "title": "A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028",
@@ -78,6 +71,13 @@
           "url": "https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028",
           "source": "Space.com",
           "date": "2026-12-16"
+        },
+        {
+          "title": "NASA's next-generation Roman Space Telescope arrives at its orbital parking spot to start unveiling the cosmos",
+          "summary": "Fresh off the rush of its incredible first images, NASA's latest space telescope has reached its deep-space destination.",
+          "url": "https://www.space.com/astronomy/nasas-next-generation-roman-space-telescope-arrives-at-its-orbital-parking-spot-to-start-unveiling-the-cosmos",
+          "source": "Space.com",
+          "date": "2026-12-15"
         }
       ]
     },
@@ -85,11 +85,18 @@
       "emoji": "🐾",
       "articles": [
         {
-          "title": "Recategorizing a boomerang-headed amphibian from fast predator to prey on the run",
-          "summary": "The history of life is full of extraordinary evolutionary adaptations that have allowed species to survive through constant changes in ecosystems over millions of years. A paradigmatic example is the skull of…",
-          "url": "https://phys.org/news/2026-12-recategorizing-boomerang-amphibian-fast-predator.html",
+          "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+          "summary": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+          "source": "Science Daily",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "From dinosaurs to owls: The 170-million-year evolution of leg feathers",
+          "summary": "What do the feathered legs of an owl have in common with those of a dinosaur that lived millions of years ago? More than we might expect. Modern birds represent the only branch of dinosaurs to have survived the mass…",
+          "url": "https://phys.org/news/2026-12-dinosaurs-owls-million-year-evolution.html",
           "source": "Phys.org",
-          "date": "2026-12-16"
+          "date": "2026-12-17"
         },
         {
           "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
@@ -99,25 +106,18 @@
           "date": "2026-12-15"
         },
         {
-          "title": "'Living fossil' seaweed could warn of future climate-driven species loss",
-          "summary": "Scientists have discovered why a group of seaweeds has remained almost unchanged for more than half a billion years, making it one of nature's closest equivalents to a \"living fossil\"—and a potential early warning sign…",
-          "url": "https://phys.org/news/2026-12-fossil-seaweed-future-climate-driven.html",
+          "title": "Part of the pituitary gland originated as a paired organ in the mouth, fish fossils suggest",
+          "summary": "Uncovering fundamental new insights into the anatomy and evolutionary history of a key organ in vertebrates, including humans, is a rare feat in 21st-century biology. A Czech-led international research team has just…",
+          "url": "https://phys.org/news/2026-12-pituitary-gland-paired-mouth-fish.html",
           "source": "Phys.org",
-          "date": "2026-12-16"
+          "date": "2026-12-17"
         },
         {
-          "title": "Taiwan discovery may be world's oldest known saltwater crocodile fossil",
-          "summary": "The saltwater crocodile (Crocodylus porosus) is the world's largest living reptile, a huge creature that can grow to more than 6 meters (20 feet) in length and weigh more than 1,000 kilograms (2,200 pounds). Despite…",
-          "url": "https://phys.org/news/2026-12-taiwan-discovery-world-oldest-saltwater.html",
+          "title": "Rebuilt skull gives ancient Swiss sea predator Helveticosaurus a leopard seal profile",
+          "summary": "More than 70 years ago, Bernhard Peyer, the University of Zurich's first professor of paleontology, described a fossil approximately 3 meters (10 feet) long discovered in 242-million-year-old lagoon deposits at the…",
+          "url": "https://phys.org/news/2026-12-rebuilt-skull-ancient-swiss-sea.html",
           "source": "Phys.org",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "Venus may have once been habitable — but for 10 times shorter than we thought",
-          "summary": "If life ever existed on Venus, it may only have lasted 300 million years, early in the planet's history.",
-          "url": "https://www.space.com/astronomy/venus/venus-may-have-once-been-habitable-but-for-10-times-shorter-than-we-thought",
-          "source": "Space.com",
-          "date": "2026-12-14"
+          "date": "2026-12-17"
         }
       ]
     },
@@ -125,31 +125,31 @@
       "emoji": "🌍",
       "articles": [
         {
-          "title": "Agricultural insurance policies dissuade U.S. farmers from adapting to climate change, study finds",
-          "summary": "Risk management programs in the U.S. agricultural sector reward unsustainable behaviors rather than climate adaptation, leaving taxpayers—and the environment—more vulnerable in a warming world, according to a study by…",
-          "url": "https://phys.org/news/2026-12-agricultural-policies-dissuade-farmers-climate.html",
+          "title": "Weather systems increase heat release from the ocean to the atmosphere worldwide",
+          "summary": "Heat exchange between the ocean and atmosphere is a key process that regulates the Earth's climate. Areas where warm and cold currents converge are known for particularly strong heat exchange owing to large amounts of…",
+          "url": "https://phys.org/news/2026-12-weather-ocean-atmosphere-worldwide.html",
           "source": "Phys.org",
-          "date": "2026-12-16"
+          "date": "2026-12-17"
         },
         {
-          "title": "Distinct Ordovician carbonate ramp discovered in China",
-          "summary": "Researchers have identified a distinct Ordovician carbonate ramp in Chuzhou, Anhui province. The finding challenges the long-held view that the area was part of the shallow-water Yangtze Platform. It also sheds new…",
-          "url": "https://phys.org/news/2026-12-distinct-ordovician-carbonate-ramp-china.html",
-          "source": "Phys.org",
-          "date": "2026-12-16"
+          "title": "Explosive volcano may have caused ancient AMOC shutdown",
+          "summary": "Modelling research backs up the idea that a volcano eruption could have caused an ice sheet to collapse, setting off a major disruption to the global climate about 12,900 years ago",
+          "url": "https://www.newscientist.com/article/2604869-explosive-volcano-may-have-caused-ancient-amoc-shutdown/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "Offshore wind farms are quietly reshaping the ocean floor on a massive scale",
+          "summary": "Offshore wind farms are quietly reshaping the North Sea, redistributing up to 1.5 million tons of mud and its associated carbon every year. Scientists warn that these changes could have increasingly significant…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
+          "source": "Science Daily",
+          "date": "2026-12-17"
         }
       ]
     },
     "Technology & Inventions": {
       "emoji": "🤖",
       "articles": [
-        {
-          "title": "Tiny wires that outperform copper could revolutionize computer chips",
-          "summary": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
-          "source": "Science Daily",
-          "date": "2026-12-14"
-        },
         {
           "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
           "summary": "Ancient Roman scrolls buried nearly 2,000 years ago by the eruption of Mount Vesuvius may finally reveal their long-lost secrets thanks to a combination of X-ray technology, artificial intelligence, and a surprising…",
@@ -158,11 +158,11 @@
           "date": "2026-12-16"
         },
         {
-          "title": "AI could help prevent rheumatoid arthritis before the pain begins",
-          "summary": "Rheumatoid arthritis begins developing years before painful joint symptoms emerge, leaving behind hidden biological clues that scientists are learning to recognize. Researchers hope artificial intelligence can connect…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
-          "source": "Science Daily",
-          "date": "2026-12-15"
+          "title": "Hackers are coming for quantum computers, warns the FBI",
+          "summary": "As the quantum computing industry grows, the FBI is warning researchers in this field to be aware of the very real risk of hacking",
+          "url": "https://www.newscientist.com/article/2605032-hackers-are-coming-for-quantum-computers-warns-the-fbi/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist",
+          "date": "2026-12-17"
         },
         {
           "title": "'Fallout' season 3 teaser trailer shows off the series' iconic giant robot, Liberty Prime (video)",
@@ -184,32 +184,11 @@
       "emoji": "⚡",
       "articles": [
         {
-          "title": "Frontier supercomputer shines new light on the secret to self-heating fusion plasma",
-          "summary": "In the quest to harness fusion energy, keeping a fusion reaction going is as central a challenge as creating one. But whether certain particles released by fusion actually help or hinder the process has been an open…",
-          "url": "https://phys.org/news/2026-12-frontier-supercomputer-secret-fusion-plasma.html",
+          "title": "Far from passive, sea sponges actively sense ocean currents",
+          "summary": "They might look motionless and unreactive, but new research shows deep-sea glass sponges actively sense ocean currents, adjusting their efforts to save energy when feeding.",
+          "url": "https://phys.org/news/2026-12-passive-sea-sponges-ocean-currents.html",
           "source": "Phys.org",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "Heat waves and low river flows increasingly coincide across parts of Europe",
-          "summary": "Hot summers and low water levels in rivers are becoming increasingly common in Europe, as last summer also demonstrated. A study by researchers at the Climate Service Center Germany (GERICS), an institution of the…",
-          "url": "https://phys.org/news/2026-12-river-coincide-europe.html",
-          "source": "Phys.org",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "Scientists clear up the twisted history of corkscrew light",
-          "summary": "When chemist Michael Zuerch agreed last year to be an external reviewer for a physics graduate student's qualifying exam—the final step before embarking on a Ph.D. project—he expected to hear a routine recitation of…",
-          "url": "https://phys.org/news/2026-12-scientists-history-corkscrew.html",
-          "source": "Phys.org",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "Rapid, automated cooling system speeds neutron experiments",
-          "summary": "Scientists at the Department of Energy's (DOE) Oak Ridge National Laboratory (ORNL) and Georgia Tech, working in collaboration with Advanced Cooling Technologies (ACT), have demonstrated an automated cooling system at…",
-          "url": "https://phys.org/news/2026-12-rapid-automated-cooling-neutron.html",
-          "source": "Phys.org",
-          "date": "2026-12-16"
+          "date": "2026-12-17"
         },
         {
           "title": "A simple five-minute ultrasound could reveal hidden heart disease",
@@ -217,6 +196,13 @@
           "url": "https://www.sciencedaily.com/releases/2026/12/261213004656.htm",
           "source": "Science Daily",
           "date": "2026-12-15"
+        },
+        {
+          "title": "Pentagon UAP files part 9: 1952 flying saucer wave and more",
+          "summary": "The U.S. government released the 9th batch of its Pentagon UAP files on December 11, 2026, including the \"flying saucer\" wave over Washington, D.C. in 1952. The post Pentagon UAP files part 9: 1952 flying saucer wave…",
+          "url": "https://earthsky.org/human-world/pentagon-uap-files-part-9-washington-dc-1952/",
+          "source": "EarthSky",
+          "date": "2026-12-16"
         }
       ]
     }
