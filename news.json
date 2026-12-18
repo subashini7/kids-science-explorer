@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T18:13:23Z",
+  "updated": "2026-12-18T17:58:51Z",
   "topics": {
     "Chemistry": {
       "emoji": "🧪",
@@ -12,6 +12,13 @@
           "date": "2026-12-17"
         },
         {
+          "title": "Sound waves and milling turn zinc and water into nanoparticles at ultra-high concentrations",
+          "summary": "Zinc oxide nanoparticles are useful in everything from UV-blocking materials to electronics and sensors. Yet producing large quantities of these tiny particles can involve multiple chemical reagents and washing steps…",
+          "url": "https://phys.org/news/2026-12-milling-zinc-nanoparticles-ultra-high.html",
+          "source": "Phys.org",
+          "date": "2026-12-18"
+        },
+        {
           "title": "Astronomers discover 'chemically unique' star that could help hunt for the building blocks of life",
           "summary": "A carbon-based compound called benzonitrile has been discovered in a pre-stellar core, which is a collapsing clump of gas that will one day condense into a star.",
           "url": "https://www.space.com/astronomy/exoplanets/astronomers-discover-chemically-unique-star-that-could-help-hunt-for-the-building-blocks-of-life",
@@ -19,23 +26,16 @@
           "date": "2026-12-16"
         },
         {
+          "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+          "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are…",
+          "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+          "source": "NASA",
+          "date": "2026-12-18"
+        },
+        {
           "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
           "summary": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed…",
           "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
-          "source": "Science Daily",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
-          "summary": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
-          "source": "Science Daily",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
-          "summary": "Researchers have discovered that high-dose vitamin B3 may help children with a devastating genetic disorder survive potentially deadly complications triggered by common illnesses. The breakthrough offers new hope for…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
           "source": "Science Daily",
           "date": "2026-12-17"
         }
@@ -45,18 +45,18 @@
       "emoji": "🚀",
       "articles": [
         {
+          "title": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
+          "summary": "NASA announced today (Dec. 17) that it's targeting Jan. 19 for the next launch of Boeing's Starliner spacecraft, which will kick off an uncrewed mission to the International Space Station.",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi",
+          "source": "Space.com",
+          "date": "2026-12-18"
+        },
+        {
           "title": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
           "summary": "NASA’s Hubble Space Telescope has captured a glittering sea of stars near the heart of the Milky Way, preparing the way for Roman’s search for hidden planets and black holes. Combining data from both telescopes could…",
           "url": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
           "source": "Science Daily",
           "date": "2026-12-16"
-        },
-        {
-          "title": "Northern Coalsack Nebula",
-          "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the…",
-          "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
-          "source": "NASA",
-          "date": "2026-12-17"
         },
         {
           "title": "ULA starts preparing Atlas V rocket for new Starliner mission to the ISS",
@@ -73,11 +73,11 @@
           "date": "2026-12-16"
         },
         {
-          "title": "NASA's next-generation Roman Space Telescope arrives at its orbital parking spot to start unveiling the cosmos",
-          "summary": "Fresh off the rush of its incredible first images, NASA's latest space telescope has reached its deep-space destination.",
-          "url": "https://www.space.com/astronomy/nasas-next-generation-roman-space-telescope-arrives-at-its-orbital-parking-spot-to-start-unveiling-the-cosmos",
+          "title": "SpaceX launches classified mission to orbit for the U.S. Space Force (video, photos)",
+          "summary": "SpaceX launched the classified USSF-491 mission for the U.S. Space Force early this morning (Dec. 17), sending mystery payloads to orbit from California's central coast.",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission",
           "source": "Space.com",
-          "date": "2026-12-15"
+          "date": "2026-12-17"
         }
       ]
     },
@@ -92,13 +92,6 @@
           "date": "2026-12-17"
         },
         {
-          "title": "From dinosaurs to owls: The 170-million-year evolution of leg feathers",
-          "summary": "What do the feathered legs of an owl have in common with those of a dinosaur that lived millions of years ago? More than we might expect. Modern birds represent the only branch of dinosaurs to have survived the mass…",
-          "url": "https://phys.org/news/2026-12-dinosaurs-owls-million-year-evolution.html",
-          "source": "Phys.org",
-          "date": "2026-12-17"
-        },
-        {
           "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
           "summary": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago…",
           "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
@@ -106,18 +99,25 @@
           "date": "2026-12-15"
         },
         {
-          "title": "Part of the pituitary gland originated as a paired organ in the mouth, fish fossils suggest",
-          "summary": "Uncovering fundamental new insights into the anatomy and evolutionary history of a key organ in vertebrates, including humans, is a rare feat in 21st-century biology. A Czech-led international research team has just…",
-          "url": "https://phys.org/news/2026-12-pituitary-gland-paired-mouth-fish.html",
+          "title": "Submarine canyons threatened worldwide",
+          "summary": "Climate change and human activities are increasingly threatening submarine canyons and continental slopes, sites critical for the conservation of marine biodiversity. Fishing, waste dumping, pollution from litter and…",
+          "url": "https://phys.org/news/2026-12-submarine-canyons-threatened-worldwide.html",
           "source": "Phys.org",
-          "date": "2026-12-17"
+          "date": "2026-12-18"
         },
         {
-          "title": "Rebuilt skull gives ancient Swiss sea predator Helveticosaurus a leopard seal profile",
-          "summary": "More than 70 years ago, Bernhard Peyer, the University of Zurich's first professor of paleontology, described a fossil approximately 3 meters (10 feet) long discovered in 242-million-year-old lagoon deposits at the…",
-          "url": "https://phys.org/news/2026-12-rebuilt-skull-ancient-swiss-sea.html",
+          "title": "How prehistoric poop may have changed life on Earth forever",
+          "summary": "One of the most dramatic turning points in the history of life on Earth may have been fueled by something surprisingly ordinary: poop. Scientists propose that the accumulation of animal waste helped drive the Cambrian…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
+          "source": "Science Daily",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Four decades of fieldwork uncover 79 new fly species in Costa Rica's tropical forests",
+          "summary": "A new study from Costa Rica's Área de Conservación Guanacaste (ACG) has identified 79 species of parasitoid fly previously unknown to science, nearly doubling the number of known species worldwide in the genus Lespesia…",
+          "url": "https://phys.org/news/2026-12-decades-fieldwork-uncover-fly-species.html",
           "source": "Phys.org",
-          "date": "2026-12-17"
+          "date": "2026-12-18"
         }
       ]
     },
@@ -125,31 +125,45 @@
       "emoji": "🌍",
       "articles": [
         {
-          "title": "Weather systems increase heat release from the ocean to the atmosphere worldwide",
-          "summary": "Heat exchange between the ocean and atmosphere is a key process that regulates the Earth's climate. Areas where warm and cold currents converge are known for particularly strong heat exchange owing to large amounts of…",
-          "url": "https://phys.org/news/2026-12-weather-ocean-atmosphere-worldwide.html",
+          "title": "The influence of Arctic waves on winter weather",
+          "summary": "The polar vortex is a vast wind system that forms every winter in the stratosphere above the Arctic. Its strong winds influence how gravity waves propagate through the atmosphere. Conversely, the waves can alter the…",
+          "url": "https://phys.org/news/2026-12-arctic-winter-weather.html",
           "source": "Phys.org",
-          "date": "2026-12-17"
+          "date": "2026-12-18"
         },
         {
-          "title": "Explosive volcano may have caused ancient AMOC shutdown",
-          "summary": "Modelling research backs up the idea that a volcano eruption could have caused an ice sheet to collapse, setting off a major disruption to the global climate about 12,900 years ago",
-          "url": "https://www.newscientist.com/article/2604869-explosive-volcano-may-have-caused-ancient-amoc-shutdown/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist",
-          "date": "2026-12-17"
+          "title": "MBARI technology tracks how ocean predators respond to El Niño",
+          "summary": "The ocean is a dynamic environment, constantly reshaped by factors like temperature, currents and nutrients. Understanding our changing ocean requires persistent observations for weeks at a time. Piscivore is a novel…",
+          "url": "https://phys.org/news/2026-12-mbari-technology-tracks-ocean-predators.html",
+          "source": "Phys.org",
+          "date": "2026-12-18"
         },
         {
-          "title": "Offshore wind farms are quietly reshaping the ocean floor on a massive scale",
-          "summary": "Offshore wind farms are quietly reshaping the North Sea, redistributing up to 1.5 million tons of mud and its associated carbon every year. Scientists warn that these changes could have increasingly significant…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
-          "source": "Science Daily",
-          "date": "2026-12-17"
+          "title": "Mammatus clouds are ominous and beautiful",
+          "summary": "Mammatus clouds look like bubbling, low-hanging clouds. They're often associated with thunderstorms. Learn more about them and see photos here. The post Mammatus clouds are ominous and beautiful first appeared on…",
+          "url": "https://earthsky.org/earth/mammatus-clouds-best-photos-and-info/",
+          "source": "EarthSky",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "2027 Quadrantid meteor shower: Watch January 4 before dawn",
+          "summary": "The Quadrantid meteor shower in 2027 will peak in the hours before dawn on January 4, in a dark sky. The post 2027 Quadrantid meteor shower: Watch January 4 before dawn first appeared on EarthSky .",
+          "url": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/",
+          "source": "EarthSky",
+          "date": "2026-12-18"
         }
       ]
     },
     "Technology & Inventions": {
       "emoji": "🤖",
       "articles": [
+        {
+          "title": "Engineers create revolutionary new sound technology that could transform music",
+          "summary": "Researchers have developed a revolutionary speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving parts. The innovation could open up an entirely new frontier…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
+          "source": "Science Daily",
+          "date": "2026-12-18"
+        },
         {
           "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
           "summary": "Ancient Roman scrolls buried nearly 2,000 years ago by the eruption of Mount Vesuvius may finally reveal their long-lost secrets thanks to a combination of X-ray technology, artificial intelligence, and a surprising…",
@@ -158,11 +172,18 @@
           "date": "2026-12-16"
         },
         {
-          "title": "Hackers are coming for quantum computers, warns the FBI",
-          "summary": "As the quantum computing industry grows, the FBI is warning researchers in this field to be aware of the very real risk of hacking",
-          "url": "https://www.newscientist.com/article/2605032-hackers-are-coming-for-quantum-computers-warns-the-fbi/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "title": "Scaling up the UK’s sought-after semiconductor strengths",
+          "summary": "The UK semiconductor sector is an attractive investment opportunity, built on world-leading innovation, growing commercial momentum and strong, long-term global demand.",
+          "url": "https://www.newscientist.com/article/2603562-scaling-up-the-uks-sought-after-semiconductor-strengths/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
           "source": "New Scientist",
-          "date": "2026-12-17"
+          "date": "2026-12-18"
+        },
+        {
+          "title": "AI could spot early signs of Alzheimer’s in under a minute",
+          "summary": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak. The technology could detect subtle cognitive changes in…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+          "source": "Science Daily",
+          "date": "2026-12-18"
         },
         {
           "title": "'Fallout' season 3 teaser trailer shows off the series' iconic giant robot, Liberty Prime (video)",
@@ -170,13 +191,6 @@
           "url": "https://www.space.com/entertainment/space-movies-shows/fallout-season-3-teaser-trailer-shows-off-the-series-iconic-giant-robot-liberty-prime-video",
           "source": "Space.com",
           "date": "2026-12-15"
-        },
-        {
-          "title": "Will these two arbitrary thresholds really determine the fate of humanity?",
-          "summary": "As we leave 2026 behind us, we are marching towards two tipping points – the advent of superintelligent AI and surpassing 1.5°C of global warming. But these hard lines are fuzzier than they appear",
-          "url": "https://www.newscientist.com/article/2604718-will-these-two-arbitrary-thresholds-really-determine-the-fate-of-humanity/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist",
-          "date": "2026-12-16"
         }
       ]
     },
@@ -184,25 +198,39 @@
       "emoji": "⚡",
       "articles": [
         {
-          "title": "Far from passive, sea sponges actively sense ocean currents",
-          "summary": "They might look motionless and unreactive, but new research shows deep-sea glass sponges actively sense ocean currents, adjusting their efforts to save energy when feeding.",
-          "url": "https://phys.org/news/2026-12-passive-sea-sponges-ocean-currents.html",
+          "title": "Physicists discover a new way to control nuclear spins in silicon",
+          "summary": "Researchers at the University of Rochester have found a new way to make qubits—the building blocks of quantum computers—work more reliably. The approach uses moving electrons to get thousands of tiny atomic magnets…",
+          "url": "https://phys.org/news/2026-12-physicists-nuclear-silicon.html",
           "source": "Phys.org",
-          "date": "2026-12-17"
+          "date": "2026-12-18"
         },
         {
-          "title": "A simple five-minute ultrasound could reveal hidden heart disease",
-          "summary": "Hidden heart disease may leave detectable clues in the arteries of the neck and legs long before symptoms develop or coronary calcium appears. Researchers found that more than 90% of people with early, non-calcified…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261213004656.htm",
-          "source": "Science Daily",
-          "date": "2026-12-15"
+          "title": "Infection with common parasite may affect bees' survival as climate warms",
+          "summary": "For bees on a hot day, carrying a gut parasite may be like running a race with a heavy backpack—the extra load may drain energy and affect their ability to cope with the heat, according to an international study led by…",
+          "url": "https://phys.org/news/2026-12-infection-common-parasite-affect-bees.html",
+          "source": "Phys.org",
+          "date": "2026-12-18"
         },
         {
-          "title": "Pentagon UAP files part 9: 1952 flying saucer wave and more",
-          "summary": "The U.S. government released the 9th batch of its Pentagon UAP files on December 11, 2026, including the \"flying saucer\" wave over Washington, D.C. in 1952. The post Pentagon UAP files part 9: 1952 flying saucer wave…",
-          "url": "https://earthsky.org/human-world/pentagon-uap-files-part-9-washington-dc-1952/",
-          "source": "EarthSky",
-          "date": "2026-12-16"
+          "title": "A new kind of force has been directly measured for the first time",
+          "summary": "For decades researchers suspected that charged liquids could give rise to a new type of electromagnetic force, and now they have finally detected it",
+          "url": "https://www.newscientist.com/article/2604883-a-new-kind-of-force-has-been-directly-measured-for-the-first-time/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Lab-grown foxfire gives wood a glow that can last for years",
+          "summary": "A team of scientists has designed a \"biohybrid\" wood that glows with an eerie, blue-green light thanks to a bioluminescent fungus. Described in a paper to be published Dec. 18 in the journal Matter & Light, the glowing…",
+          "url": "https://phys.org/news/2026-12-lab-grown-foxfire-wood-years.html",
+          "source": "Phys.org",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Fungus-infused wood glows in the dark",
+          "summary": "Infecting blocks of wood with a bioluminescent fungus made them glow in the dark, which could be useful for eco-friendly lights or jewellery",
+          "url": "https://www.newscientist.com/article/2605303-fungus-infused-wood-glows-in-the-dark/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist",
+          "date": "2026-12-18"
         }
       ]
     }
