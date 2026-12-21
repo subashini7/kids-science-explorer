@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-20T17:37:34Z",
+  "updated": "2026-12-21T21:28:15Z",
   "topics": {
     "Chemistry": {
       "emoji": "🧪",
       "articles": [
         {
-          "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
-          "summary": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable. The breakthrough could unlock a new generation of sustainable…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+          "title": "When an RNA-building enzyme works in reverse, it can skew experiments",
+          "summary": "RNA plays diverse roles in living organisms, from carrying genetic information to regulating gene expression and catalyzing chemical reactions. The ability to synthesize and modify RNA has become increasingly important…",
+          "url": "https://phys.org/news/2026-12-rna-enzyme-reverse-skew.html",
+          "source": "Phys.org",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "Scientists discover a better way to make materials glow in the dark",
+          "summary": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
           "source": "Science Daily",
-          "date": "2026-12-17"
+          "date": "2026-12-21"
         },
         {
-          "title": "Protein self-assembly offers clues to how neurons build their synapses",
-          "summary": "Every thought, memory and movement depends on billions of neurons exchanging signals with each other. For this communication to happen reliably, neurons must build specialized junctions called synapses, where chemical…",
-          "url": "https://phys.org/news/2026-12-protein-clues-neurons-synapses.html",
-          "source": "Phys.org",
-          "date": "2026-12-19"
-        },
-        {
-          "title": "New chemistry strategy opens access to hard-to-make chiral 3D molecules for drug discovery",
-          "summary": "A long-standing problem in chemistry is constructing the desired form of certain target molecules. One example is a chiral tertiary alcohol, a structure with an alcohol group attached to a central carbon that also…",
-          "url": "https://phys.org/news/2026-12-chemistry-strategy-access-hard-chiral.html",
-          "source": "Phys.org",
-          "date": "2026-12-19"
-        },
-        {
-          "title": "How a bacterial motor captures proteins during membrane translocation",
-          "summary": "Living cells constantly synthesize proteins, many of which must cross biological membranes to reach the places where they carry out their functions. In bacteria, many unfolded protein chains pass through a membrane…",
-          "url": "https://phys.org/news/2026-12-bacterial-motor-captures-proteins-membrane.html",
-          "source": "Phys.org",
-          "date": "2026-12-19"
-        },
-        {
-          "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
-          "summary": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+          "title": "Scientists discover a hidden cause of diabetes in a long-ignored part of our DNA",
+          "summary": "Scientists have discovered a previously unknown genetic cause of diabetes in babies lurking within an overlooked region of human DNA. Mutations in two genes that do not produce proteins were found to disrupt around 800…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm",
           "source": "Science Daily",
-          "date": "2026-12-17"
+          "date": "2026-12-21"
+        },
+        {
+          "title": "RNA delivery by specialized nanoparticles could be used to treat muscular dystrophy",
+          "summary": "Muscular dystrophy, a disease that affects about 250,000 people in the United States, is caused by genetic mutations that impair cells' ability to make proteins needed for normal muscle function. In these patients…",
+          "url": "https://phys.org/news/2026-12-rna-delivery-specialized-nanoparticles-muscular.html",
+          "source": "Phys.org",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "Scientists discover a hidden weakness in “forever chemicals”",
+          "summary": "Scientists have captured previously elusive chemical reactions that reveal how “forever chemicals” break apart under extreme heat. The discovery could unlock more effective ways to destroy PFAS while reducing harmful…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
+          "source": "Science Daily",
+          "date": "2026-12-20"
         }
       ]
     },
@@ -52,31 +52,31 @@
           "date": "2026-12-18"
         },
         {
-          "title": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
-          "summary": "NASA announced today (Dec. 17) that it's targeting Jan. 19 for the next launch of Boeing's Starliner spacecraft, which will kick off an uncrewed mission to the International Space Station.",
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi",
+          "title": "On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight",
+          "summary": "On Dec. 21, 1968, NASA's Apollo 8 mission launched three astronauts to the moon and back. Here's why it mattered.",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-21-2026",
           "source": "Space.com",
-          "date": "2026-12-18"
+          "date": "2026-12-21"
+        },
+        {
+          "title": "New method nearly halves the time it takes to calculate fuel-saving routes between orbits",
+          "summary": "In the wake of the Artemis II mission, researchers are trying to hone the mechanics that go into jumping between orbits. A lot of calculations go into these trips before a spacecraft even makes it to the launch pad, and…",
+          "url": "https://phys.org/news/2026-12-method-halves-fuel-routes-orbits.html",
+          "source": "Phys.org",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "Hubble watches a star explode | Space photo of the day for Dec. 21, 2026",
+          "summary": "A Hubble Space Telescope image of the supernova 2023ONO inside of the galaxy ESO 480-G11.",
+          "url": "https://www.space.com/astronomy/hubble-space-telescope/hubble-watches-a-star-explode-space-photo-of-the-day-for-dec-21-2026",
+          "source": "Space.com",
+          "date": "2026-12-21"
         },
         {
           "title": "The James Webb Space Telescope is finally leading astronomers to the universe's first stars",
           "summary": "The James Webb Space Telescope has observed a \"pristine\" galaxy unspoiled by heavy elements, leading scientists closer to the first stars born just 100 million years after the Big Bang.",
           "url": "https://www.space.com/astronomy/james-webb-space-telescope/the-james-webb-space-telescope-is-finally-leading-astronomers-to-the-universes-first-stars",
           "source": "Space.com",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "ULA starts preparing Atlas V rocket for new Starliner mission to the ISS",
-          "summary": "The wheels are in motion for the next mission of Boeing's Starliner astronaut taxi, which could launch as soon as January.",
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss",
-          "source": "Space.com",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-          "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.&#160; Known as the Liquid Oxygen Flight Demonstration (LOXSAT)…",
-          "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-          "source": "NASA",
           "date": "2026-12-18"
         }
       ]
@@ -85,11 +85,18 @@
       "emoji": "🐾",
       "articles": [
         {
-          "title": "Fossil hunters uncover Japan's oldest known mammal relative",
-          "summary": "Late Triassic Japan has yielded plenty of fossil plants, insects and even fish, but what exactly walked on land is less clear. Now, paleontologists working in Japan may have just discovered the country's first…",
-          "url": "https://phys.org/news/2026-12-fossil-hunters-uncover-japan-oldest.html",
+          "title": "How rainforest reassembles itself, species by species",
+          "summary": "How ecosystems such as forests recover, and whether they recover at all, is a question that has long occupied ecologists. It is central to the protection and restoration of natural habitats and, in the current UN Decade…",
+          "url": "https://phys.org/news/2026-12-rainforest-reassembles-species.html",
           "source": "Phys.org",
-          "date": "2026-12-20"
+          "date": "2026-12-21"
+        },
+        {
+          "title": "A mysterious octopus explosion is taking the UK coast by storm – will it last?",
+          "summary": "An unprecedented bloom in octopus numbers around south-west England has brought opportunities and challenges for the fishing industry, raising questions about how to handle their impact on other species",
+          "url": "https://www.newscientist.com/article/2604787-uks-unprecedented-octopus-explosion-set-to-continue-as-seas-heat-up/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist",
+          "date": "2026-12-21"
         },
         {
           "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
@@ -99,25 +106,18 @@
           "date": "2026-12-17"
         },
         {
-          "title": "New shrew found hiding out in the Rockies",
-          "summary": "All of 3 inches (7.6 centimeters) from nose to rump and lighter than a nickel, a tiny new species of shrew has been found in the southern Rocky Mountains, the first land mammal discovered in the United States in nearly…",
-          "url": "https://phys.org/news/2026-12-shrew-rockies.html",
+          "title": "How a zebrafish egg forms its first two cells without splitting the yolk",
+          "summary": "Unlike mammalian egg cells, a zebrafish egg is made up of a large yolk mass topped by a small cap of cytoplasm—the source of the future organism. How this cell cap carries out its first division was not previously…",
+          "url": "https://phys.org/news/2026-12-zebrafish-egg-cells-yolk.html",
           "source": "Phys.org",
-          "date": "2026-12-19"
+          "date": "2026-12-21"
         },
         {
-          "title": "How prehistoric poop may have changed life on Earth forever",
-          "summary": "One of the most dramatic turning points in the history of life on Earth may have been fueled by something surprisingly ordinary: poop. Scientists propose that the accumulation of animal waste helped drive the Cambrian…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
-          "source": "Science Daily",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "New and long-lost sea slug species discovered beneath the waters of a busy Sicilian port",
-          "summary": "Syracuse is a busy port on the southeastern coast of Sicily with commercial ships, pleasure yachts and fishing boats all passing through its waters. There is plenty going on beneath the waves too, as a recent survey of…",
-          "url": "https://phys.org/news/2026-12-lost-sea-slug-species-beneath.html",
+          "title": "Extinct human relative Homo naledi offers a new clue to the evolution of upright walking",
+          "summary": "Standing upright and walking on two legs is an evolutionary marvel that requires tightly coordinated collaboration between muscles and bones. Billions of people today share this ability, and so did one of our extinct…",
+          "url": "https://phys.org/news/2026-12-extinct-human-homo-naledi-clue.html",
           "source": "Phys.org",
-          "date": "2026-12-20"
+          "date": "2026-12-21"
         }
       ]
     },
@@ -125,11 +125,32 @@
       "emoji": "🌍",
       "articles": [
         {
-          "title": "Sun news: Auroras at high latitudes like northern US states tonight?",
-          "summary": "Sun news December 20, 2026: A slow CME should reach Earth later today. A G1 storm is likely, so watch for auroras tonight at northern latitudes. The post Sun news: Auroras at high latitudes like northern US states…",
-          "url": "https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/",
+          "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+          "summary": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
+          "source": "Science Daily",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "Amazon deforestation can mean more rain locally but less across larger areas",
+          "summary": "The Amazon rainforest plays an important role in the regional water cycle. Trees absorb water from the soil and release it into the atmosphere through their leaves. Some of this moisture subsequently falls as rain…",
+          "url": "https://phys.org/news/2026-12-amazon-deforestation-locally-larger-areas.html",
+          "source": "Phys.org",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
+          "summary": "Physicists have discovered that an extraordinarily thin coating of environmental carbon-based molecules can control how electrical charge flows between colliding particles, solving a longstanding scientific mystery. The…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
+          "source": "Science Daily",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "Happy December solstice! Here’s all you need to know",
+          "summary": "December solstice is here! Northern Hemisphere gets its shortest day, Southern Hemisphere its longest. Celebrate the seasons! The post Happy December solstice! Here’s all you need to know first appeared on EarthSky .",
+          "url": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-december-solstice/",
           "source": "EarthSky",
-          "date": "2026-12-20"
+          "date": "2026-12-21"
         },
         {
           "title": "Mammatus clouds are ominous and beautiful",
@@ -151,18 +172,18 @@
           "date": "2026-12-18"
         },
         {
-          "title": "Digital transformation together with eco-innovation improves company productivity",
-          "summary": "Digital transformation and sustainability are playing an increasingly important role in corporate strategies. However, most research analyzing their impact on productivity has examined these two factors separately. But…",
-          "url": "https://phys.org/news/2026-12-digital-eco-company-productivity.html",
+          "title": "Streaming platforms like Tidal have implemented AI music bans, even as some listeners embrace AI‑generated tracks",
+          "summary": "The scale of the artificial intelligence music ban recently implemented by the streaming service Tidal is enormous. The policy took effect on Dec. 9, 2026, and Tidal has said it expects to remove approximately 29…",
+          "url": "https://phys.org/news/2026-12-streaming-platforms-tidal-ai-music.html",
           "source": "Phys.org",
-          "date": "2026-12-20"
+          "date": "2026-12-21"
         },
         {
-          "title": "Two-tesla field shifts exciton energies by a record amount in a layered semiconductor",
-          "summary": "A team from the Faculty of Physics at the University of Warsaw, in collaboration with scientists from Wrocław University of Science and Technology and from research centers in Münster, Prague and Grenoble, has observed…",
-          "url": "https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html",
+          "title": "Tiny laser system on a chip delivers extreme precision with potential for broad tuning",
+          "summary": "Ultrastable laser light is essential for applications ranging from high-precision measurements to advanced sensing. A research group led by Chalmers University of Technology in Sweden has now developed a laser system…",
+          "url": "https://phys.org/news/2026-12-tiny-laser-chip-extreme-precision.html",
           "source": "Phys.org",
-          "date": "2026-12-19"
+          "date": "2026-12-21"
         },
         {
           "title": "AI could spot early signs of Alzheimer’s in under a minute",
@@ -170,13 +191,6 @@
           "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
           "source": "Science Daily",
           "date": "2026-12-18"
-        },
-        {
-          "title": "AI amplifies injustice already embedded in policing, study argues",
-          "summary": "Artificial intelligence amplifies existing inequalities in policing because it is being introduced into a justice system that is not itself neutral, new University of Bath research argues.",
-          "url": "https://phys.org/news/2026-12-ai-amplifies-injustice-embedded-policing.html",
-          "source": "Phys.org",
-          "date": "2026-12-19"
         }
       ]
     },
@@ -184,25 +198,11 @@
       "emoji": "⚡",
       "articles": [
         {
-          "title": "NASA Takes Quantum Communications to Skies",
-          "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This…",
-          "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-          "source": "NASA",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "A new kind of force has been directly measured for the first time",
-          "summary": "For decades researchers suspected that charged liquids could give rise to a new type of electromagnetic force, and now they have finally detected it",
-          "url": "https://www.newscientist.com/article/2604883-a-new-kind-of-force-has-been-directly-measured-for-the-first-time/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "title": "Darkness shouldn’t be something we have to journey to find",
+          "summary": "Christmas lights can be charming, but our overly bright winter nights are taking a toll on us, says Richard Smyth",
+          "url": "https://www.newscientist.com/article/2605819-darkness-shouldnt-be-something-we-have-to-journey-to-find/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
           "source": "New Scientist",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Fungus-infused wood glows in the dark",
-          "summary": "Infecting blocks of wood with a bioluminescent fungus made them glow in the dark, which could be useful for eco-friendly lights or jewellery",
-          "url": "https://www.newscientist.com/article/2605303-fungus-infused-wood-glows-in-the-dark/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist",
-          "date": "2026-12-18"
+          "date": "2026-12-21"
         }
       ]
     }
