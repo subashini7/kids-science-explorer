@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-21T21:28:15Z",
+  "updated": "2026-12-22T19:49:04Z",
   "topics": {
     "Chemistry": {
       "emoji": "🧪",
       "articles": [
         {
-          "title": "When an RNA-building enzyme works in reverse, it can skew experiments",
-          "summary": "RNA plays diverse roles in living organisms, from carrying genetic information to regulating gene expression and catalyzing chemical reactions. The ability to synthesize and modify RNA has become increasingly important…",
-          "url": "https://phys.org/news/2026-12-rna-enzyme-reverse-skew.html",
+          "title": "Chemists use a ball mill to make amide synthesis faster and more sustainable",
+          "summary": "Amide compounds play a crucial role in chemistry, medicine and the life sciences. Amide bonds form the backbone of proteins, which are essential to life. They are also found in many pharmaceuticals and functional…",
+          "url": "https://phys.org/news/2026-12-chemists-ball-mill-amide-synthesis.html",
           "source": "Phys.org",
-          "date": "2026-12-21"
+          "date": "2026-12-22"
         },
         {
           "title": "Scientists discover a better way to make materials glow in the dark",
@@ -26,18 +26,18 @@
           "date": "2026-12-21"
         },
         {
-          "title": "RNA delivery by specialized nanoparticles could be used to treat muscular dystrophy",
-          "summary": "Muscular dystrophy, a disease that affects about 250,000 people in the United States, is caused by genetic mutations that impair cells' ability to make proteins needed for normal muscle function. In these patients…",
-          "url": "https://phys.org/news/2026-12-rna-delivery-specialized-nanoparticles-muscular.html",
+          "title": "Synthetic molecule recruits proteins to help restore gene expression in Friedreich's ataxia",
+          "summary": "In diseases driven by loss of a gene's expression, such as the neurodegenerative disorder Friedreich's ataxia, creating a synthetic (artificial) molecule to induce expression may help mitigate symptoms. St. Jude…",
+          "url": "https://phys.org/news/2026-12-synthetic-molecule-proteins-gene-friedreich.html",
           "source": "Phys.org",
-          "date": "2026-12-21"
+          "date": "2026-12-22"
         },
         {
-          "title": "Scientists discover a hidden weakness in “forever chemicals”",
-          "summary": "Scientists have captured previously elusive chemical reactions that reveal how “forever chemicals” break apart under extreme heat. The discovery could unlock more effective ways to destroy PFAS while reducing harmful…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
-          "source": "Science Daily",
-          "date": "2026-12-20"
+          "title": "300,000-year-old DNA expands evolutionary history of four mammal lineages",
+          "summary": "Genetic material dating back approximately 300,000 years and recovered from a site in northern Germany has revealed details of the evolutionary history of four mammal species: the red deer, the roe deer, and the extinct…",
+          "url": "https://phys.org/news/2026-12-year-dna-evolutionary-history-mammal.html",
+          "source": "Phys.org",
+          "date": "2026-12-22"
         }
       ]
     },
@@ -45,11 +45,11 @@
       "emoji": "🚀",
       "articles": [
         {
-          "title": "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
-          "summary": "On Dec. 18, 1999, NASA launched its flagship Terra satellite into Earth's orbit to collect data about Earth's changing climate. Here's why it mattered.",
-          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026",
-          "source": "Space.com",
-          "date": "2026-12-18"
+          "title": "How NASA flies moon spacecraft for decades on 1 tank of fuel",
+          "summary": "Nearly two decades into a mission planned to last only three years, NASA's LRO (Lunar Reconnaissance Orbiter) has enough fuel left in the tank to continue exploring the moon until about 2040.",
+          "url": "https://phys.org/news/2026-12-nasa-flies-moon-spacecraft-decades.html",
+          "source": "Phys.org",
+          "date": "2026-12-22"
         },
         {
           "title": "On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight",
@@ -59,11 +59,18 @@
           "date": "2026-12-21"
         },
         {
-          "title": "New method nearly halves the time it takes to calculate fuel-saving routes between orbits",
-          "summary": "In the wake of the Artemis II mission, researchers are trying to hone the mechanics that go into jumping between orbits. A lot of calculations go into these trips before a spacecraft even makes it to the launch pad, and…",
-          "url": "https://phys.org/news/2026-12-method-halves-fuel-routes-orbits.html",
-          "source": "Phys.org",
-          "date": "2026-12-21"
+          "title": "Space Out in the Large Magellanic Cloud",
+          "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that…",
+          "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+          "source": "NASA",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "Astronauts move SpaceX Crew Dragon capsule at ISS to make room for Boeing's Starliner (video)",
+          "summary": "The four astronauts of SpaceX's Crew-13 mission moved their Crew Dragon capsule to a different port at the ISS on Monday (Dec. 21) to make room for Boeing's Starliner spacecraft.",
+          "url": "https://www.space.com/space-exploration/international-space-station/astronauts-move-spacex-crew-dragon-capsule-at-iss-to-make-room-for-boeings-starliner-video",
+          "source": "Space.com",
+          "date": "2026-12-22"
         },
         {
           "title": "Hubble watches a star explode | Space photo of the day for Dec. 21, 2026",
@@ -71,13 +78,6 @@
           "url": "https://www.space.com/astronomy/hubble-space-telescope/hubble-watches-a-star-explode-space-photo-of-the-day-for-dec-21-2026",
           "source": "Space.com",
           "date": "2026-12-21"
-        },
-        {
-          "title": "The James Webb Space Telescope is finally leading astronomers to the universe's first stars",
-          "summary": "The James Webb Space Telescope has observed a \"pristine\" galaxy unspoiled by heavy elements, leading scientists closer to the first stars born just 100 million years after the Big Bang.",
-          "url": "https://www.space.com/astronomy/james-webb-space-telescope/the-james-webb-space-telescope-is-finally-leading-astronomers-to-the-universes-first-stars",
-          "source": "Space.com",
-          "date": "2026-12-18"
         }
       ]
     },
@@ -85,18 +85,18 @@
       "emoji": "🐾",
       "articles": [
         {
-          "title": "How rainforest reassembles itself, species by species",
-          "summary": "How ecosystems such as forests recover, and whether they recover at all, is a question that has long occupied ecologists. It is central to the protection and restoration of natural habitats and, in the current UN Decade…",
-          "url": "https://phys.org/news/2026-12-rainforest-reassembles-species.html",
+          "title": "Brain imprint offers clues to how Cretaceous flying reptiles sensed their wings during flight",
+          "summary": "The identification in England of a new species of tapejarid—a group of pterosaurs, flying reptiles of the dinosaur era—has reshaped scientists' understanding of the group's evolutionary history. The study, published in…",
+          "url": "https://phys.org/news/2026-12-brain-imprint-clues-cretaceous-flying.html",
           "source": "Phys.org",
-          "date": "2026-12-21"
+          "date": "2026-12-22"
         },
         {
-          "title": "A mysterious octopus explosion is taking the UK coast by storm – will it last?",
-          "summary": "An unprecedented bloom in octopus numbers around south-west England has brought opportunities and challenges for the fishing industry, raising questions about how to handle their impact on other species",
-          "url": "https://www.newscientist.com/article/2604787-uks-unprecedented-octopus-explosion-set-to-continue-as-seas-heat-up/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist",
-          "date": "2026-12-21"
+          "title": "Field experiment pinpoints when pesticide exposure takes a heavier toll on bumblebee colonies",
+          "summary": "Pesticides protect crops against insects and other organisms that cause damage. However, they can also harm species that are not being targeted, including pollinators such as bumblebees. Pesticides are assessed…",
+          "url": "https://phys.org/news/2026-12-field-pesticide-exposure-heavier-toll.html",
+          "source": "Phys.org",
+          "date": "2026-12-22"
         },
         {
           "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
@@ -106,18 +106,18 @@
           "date": "2026-12-17"
         },
         {
-          "title": "How a zebrafish egg forms its first two cells without splitting the yolk",
-          "summary": "Unlike mammalian egg cells, a zebrafish egg is made up of a large yolk mass topped by a small cap of cytoplasm—the source of the future organism. How this cell cap carries out its first division was not previously…",
-          "url": "https://phys.org/news/2026-12-zebrafish-egg-cells-yolk.html",
+          "title": "Why parasitic space aliens could be the real Grinches",
+          "summary": "Unlike the Grinch, who stole Christmas yet had a Dickensian change of heart, predatory species of the sort that attacked Earth in Roland Emmerich's 1996 movie \"Independence Day\" were apex predators from space. Those…",
+          "url": "https://phys.org/news/2026-12-parasitic-space-aliens-real-grinches.html",
           "source": "Phys.org",
-          "date": "2026-12-21"
+          "date": "2026-12-22"
         },
         {
-          "title": "Extinct human relative Homo naledi offers a new clue to the evolution of upright walking",
-          "summary": "Standing upright and walking on two legs is an evolutionary marvel that requires tightly coordinated collaboration between muscles and bones. Billions of people today share this ability, and so did one of our extinct…",
-          "url": "https://phys.org/news/2026-12-extinct-human-homo-naledi-clue.html",
+          "title": "The dinosaur body plan began evolving before dinosaurs walked the Earth",
+          "summary": "Dinosaurs evolved from a group of ancient reptiles known as archosaurs during the Triassic Period. However, exactly when and in what order they acquired their distinctive anatomical features is still the subject of…",
+          "url": "https://phys.org/news/2026-12-dinosaur-body-began-evolving-dinosaurs.html",
           "source": "Phys.org",
-          "date": "2026-12-21"
+          "date": "2026-12-22"
         }
       ]
     },
@@ -132,10 +132,24 @@
           "date": "2026-12-21"
         },
         {
-          "title": "Amazon deforestation can mean more rain locally but less across larger areas",
-          "summary": "The Amazon rainforest plays an important role in the regional water cycle. Trees absorb water from the soil and release it into the atmosphere through their leaves. Some of this moisture subsequently falls as rain…",
-          "url": "https://phys.org/news/2026-12-amazon-deforestation-locally-larger-areas.html",
+          "title": "Noctilucent clouds possibly already observed in 1884",
+          "summary": "Noctilucent clouds (NLCs) are the highest clouds in Earth's atmosphere. They form in the mesosphere at a height of approximately 83 kilometers (52 miles). As they float so high, their minute ice crystals still receive…",
+          "url": "https://phys.org/news/2026-12-noctilucent-clouds-possibly.html",
           "source": "Phys.org",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "The seismic story behind the thousands of earthquakes that shook Santorini in 2025",
+          "summary": "From January through March 2025, Santorini, Greece, was shaken by thousands of earthquakes. Most of these were little quivers that people didn't register, but hundreds were large enough to cause residents and tourists…",
+          "url": "https://phys.org/news/2026-12-seismic-story-thousands-earthquakes-shook.html",
+          "source": "Phys.org",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+          "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale…",
+          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+          "source": "NASA",
           "date": "2026-12-21"
         },
         {
@@ -144,20 +158,6 @@
           "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
           "source": "Science Daily",
           "date": "2026-12-17"
-        },
-        {
-          "title": "Happy December solstice! Here’s all you need to know",
-          "summary": "December solstice is here! Northern Hemisphere gets its shortest day, Southern Hemisphere its longest. Celebrate the seasons! The post Happy December solstice! Here’s all you need to know first appeared on EarthSky .",
-          "url": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-december-solstice/",
-          "source": "EarthSky",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "Mammatus clouds are ominous and beautiful",
-          "summary": "Mammatus clouds look like bubbling, low-hanging clouds. They're often associated with thunderstorms. Learn more about them and see photos here. The post Mammatus clouds are ominous and beautiful first appeared on…",
-          "url": "https://earthsky.org/earth/mammatus-clouds-best-photos-and-info/",
-          "source": "EarthSky",
-          "date": "2026-12-18"
         }
       ]
     },
@@ -165,25 +165,32 @@
       "emoji": "🤖",
       "articles": [
         {
+          "title": "Simple trick can fool the AI cameras guiding farm robots",
+          "summary": "Artificial intelligence-powered cameras are increasingly being deployed in the fields growing the world's food. These smart cameras aid agricultural robots in detecting and identifying tree trunks, finding fruit and…",
+          "url": "https://phys.org/news/2026-12-simple-ai-cameras-farm-robots.html",
+          "source": "Phys.org",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "Researchers develop DANCE, an AI tool for filtering out 'false signals' in the brain",
+          "summary": "A research team led by Professor Ji-Woong Choi, director of the Brain Engineering Convergence Research Center at DGIST, in collaboration with a team led by Professor Han-Joon Kim of Kumoh National Institute of…",
+          "url": "https://phys.org/news/2026-12-ai-tool-filtering-false-brain.html",
+          "source": "Phys.org",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "A flurry of new quantum computer designs has entered the race to usefulness",
+          "summary": "There are a small number of established quantum computer designs, but it isn't too late for a completely fresh approach to usurp them all",
+          "url": "https://www.newscientist.com/article/2605112-could-a-flurry-of-new-quantum-computer-designs-change-the-race-to-quantum-usefulness/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist",
+          "date": "2026-12-22"
+        },
+        {
           "title": "Engineers create revolutionary new sound technology that could transform music",
           "summary": "Researchers have developed a revolutionary speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving parts. The innovation could open up an entirely new frontier…",
           "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
           "source": "Science Daily",
           "date": "2026-12-18"
-        },
-        {
-          "title": "Streaming platforms like Tidal have implemented AI music bans, even as some listeners embrace AI‑generated tracks",
-          "summary": "The scale of the artificial intelligence music ban recently implemented by the streaming service Tidal is enormous. The policy took effect on Dec. 9, 2026, and Tidal has said it expects to remove approximately 29…",
-          "url": "https://phys.org/news/2026-12-streaming-platforms-tidal-ai-music.html",
-          "source": "Phys.org",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "Tiny laser system on a chip delivers extreme precision with potential for broad tuning",
-          "summary": "Ultrastable laser light is essential for applications ranging from high-precision measurements to advanced sensing. A research group led by Chalmers University of Technology in Sweden has now developed a laser system…",
-          "url": "https://phys.org/news/2026-12-tiny-laser-chip-extreme-precision.html",
-          "source": "Phys.org",
-          "date": "2026-12-21"
         },
         {
           "title": "AI could spot early signs of Alzheimer’s in under a minute",
