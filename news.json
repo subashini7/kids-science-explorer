@@ -1,16 +1,9 @@
 {
-  "updated": "2026-12-22T19:49:04Z",
+  "updated": "2026-12-23T19:28:19Z",
   "topics": {
     "Chemistry": {
       "emoji": "🧪",
       "articles": [
-        {
-          "title": "Chemists use a ball mill to make amide synthesis faster and more sustainable",
-          "summary": "Amide compounds play a crucial role in chemistry, medicine and the life sciences. Amide bonds form the backbone of proteins, which are essential to life. They are also found in many pharmaceuticals and functional…",
-          "url": "https://phys.org/news/2026-12-chemists-ball-mill-amide-synthesis.html",
-          "source": "Phys.org",
-          "date": "2026-12-22"
-        },
         {
           "title": "Scientists discover a better way to make materials glow in the dark",
           "summary": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of…",
@@ -19,24 +12,31 @@
           "date": "2026-12-21"
         },
         {
-          "title": "Scientists discover a hidden cause of diabetes in a long-ignored part of our DNA",
-          "summary": "Scientists have discovered a previously unknown genetic cause of diabetes in babies lurking within an overlooked region of human DNA. Mutations in two genes that do not produce proteins were found to disrupt around 800…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm",
+          "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+          "summary": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
           "source": "Science Daily",
-          "date": "2026-12-21"
+          "date": "2026-12-23"
         },
         {
-          "title": "Synthetic molecule recruits proteins to help restore gene expression in Friedreich's ataxia",
-          "summary": "In diseases driven by loss of a gene's expression, such as the neurodegenerative disorder Friedreich's ataxia, creating a synthetic (artificial) molecule to induce expression may help mitigate symptoms. St. Jude…",
-          "url": "https://phys.org/news/2026-12-synthetic-molecule-proteins-gene-friedreich.html",
-          "source": "Phys.org",
-          "date": "2026-12-22"
+          "title": "Scientists discover a hidden weakness in “forever chemicals”",
+          "summary": "Scientists have captured previously elusive chemical reactions that reveal how “forever chemicals” break apart under extreme heat. The discovery could unlock more effective ways to destroy PFAS while reducing harmful…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
+          "source": "Science Daily",
+          "date": "2026-12-20"
         },
         {
-          "title": "300,000-year-old DNA expands evolutionary history of four mammal lineages",
-          "summary": "Genetic material dating back approximately 300,000 years and recovered from a site in northern Germany has revealed details of the evolutionary history of four mammal species: the red deer, the roe deer, and the extinct…",
-          "url": "https://phys.org/news/2026-12-year-dna-evolutionary-history-mammal.html",
+          "title": "A dual-atom electrode enables stable hydrogen production at high current densities",
+          "summary": "A newly developed platinum-cobalt dual-atom electrode enables efficient and stable hydrogen production at high current densities with ultralow platinum loading.",
+          "url": "https://phys.org/news/2026-12-dual-atom-electrode-enables-stable.html",
           "source": "Phys.org",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "NASA looks to legendary Apollo director Gene Kranz for advice on Moon Base command and control",
+          "summary": "NASA welcomed back legendary Apollo flight director Gene Kranz for a discussion about the past and soon-to-be-future of command and control, with a focus on the moon.",
+          "url": "https://www.space.com/space-exploration/artemis/nasa-looks-to-legendary-apollo-director-gene-kranz-for-advice-on-moon-base-command-and-control",
+          "source": "Space.com",
           "date": "2026-12-22"
         }
       ]
@@ -45,13 +45,6 @@
       "emoji": "🚀",
       "articles": [
         {
-          "title": "How NASA flies moon spacecraft for decades on 1 tank of fuel",
-          "summary": "Nearly two decades into a mission planned to last only three years, NASA's LRO (Lunar Reconnaissance Orbiter) has enough fuel left in the tank to continue exploring the moon until about 2040.",
-          "url": "https://phys.org/news/2026-12-nasa-flies-moon-spacecraft-decades.html",
-          "source": "Phys.org",
-          "date": "2026-12-22"
-        },
-        {
           "title": "On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight",
           "summary": "On Dec. 21, 1968, NASA's Apollo 8 mission launched three astronauts to the moon and back. Here's why it mattered.",
           "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-21-2026",
@@ -59,25 +52,32 @@
           "date": "2026-12-21"
         },
         {
+          "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+          "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet…",
+          "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+          "source": "NASA",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+          "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is…",
+          "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+          "source": "NASA",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+          "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also…",
+          "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+          "source": "NASA",
+          "date": "2026-12-22"
+        },
+        {
           "title": "Space Out in the Large Magellanic Cloud",
           "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that…",
           "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
           "source": "NASA",
           "date": "2026-12-22"
-        },
-        {
-          "title": "Astronauts move SpaceX Crew Dragon capsule at ISS to make room for Boeing's Starliner (video)",
-          "summary": "The four astronauts of SpaceX's Crew-13 mission moved their Crew Dragon capsule to a different port at the ISS on Monday (Dec. 21) to make room for Boeing's Starliner spacecraft.",
-          "url": "https://www.space.com/space-exploration/international-space-station/astronauts-move-spacex-crew-dragon-capsule-at-iss-to-make-room-for-boeings-starliner-video",
-          "source": "Space.com",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "Hubble watches a star explode | Space photo of the day for Dec. 21, 2026",
-          "summary": "A Hubble Space Telescope image of the supernova 2023ONO inside of the galaxy ESO 480-G11.",
-          "url": "https://www.space.com/astronomy/hubble-space-telescope/hubble-watches-a-star-explode-space-photo-of-the-day-for-dec-21-2026",
-          "source": "Space.com",
-          "date": "2026-12-21"
         }
       ]
     },
@@ -85,18 +85,11 @@
       "emoji": "🐾",
       "articles": [
         {
-          "title": "Brain imprint offers clues to how Cretaceous flying reptiles sensed their wings during flight",
-          "summary": "The identification in England of a new species of tapejarid—a group of pterosaurs, flying reptiles of the dinosaur era—has reshaped scientists' understanding of the group's evolutionary history. The study, published in…",
-          "url": "https://phys.org/news/2026-12-brain-imprint-clues-cretaceous-flying.html",
-          "source": "Phys.org",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "Field experiment pinpoints when pesticide exposure takes a heavier toll on bumblebee colonies",
-          "summary": "Pesticides protect crops against insects and other organisms that cause damage. However, they can also harm species that are not being targeted, including pollinators such as bumblebees. Pesticides are assessed…",
-          "url": "https://phys.org/news/2026-12-field-pesticide-exposure-heavier-toll.html",
-          "source": "Phys.org",
-          "date": "2026-12-22"
+          "title": "How koalas are forcing us to rethink why some animals have cat-like pupils",
+          "summary": "Vertical pupils were thought to have evolved to help with hunting at night, but a study of hundreds of mammalian species suggests we may need to think again",
+          "url": "https://www.newscientist.com/article/2605923-vertical-pupils-arent-a-special-adaptation-for-predators-after-all/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist",
+          "date": "2026-12-23"
         },
         {
           "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
@@ -106,24 +99,38 @@
           "date": "2026-12-17"
         },
         {
-          "title": "Why parasitic space aliens could be the real Grinches",
-          "summary": "Unlike the Grinch, who stole Christmas yet had a Dickensian change of heart, predatory species of the sort that attacked Earth in Roland Emmerich's 1996 movie \"Independence Day\" were apex predators from space. Those…",
-          "url": "https://phys.org/news/2026-12-parasitic-space-aliens-real-grinches.html",
+          "title": "Smart plant combinations could make farming more resilient to climate change",
+          "summary": "An analysis of 12 years of farm data from western Kenya shows that push-pull farming can help make agriculture more resilient to climate change. The method, which uses different plants to repel insect pests and protect…",
+          "url": "https://phys.org/news/2026-12-smart-combinations-farming-resilient-climate.html",
           "source": "Phys.org",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "A bizarre contagious cancer is spreading from fish to fish",
+          "summary": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+          "source": "Science Daily",
           "date": "2026-12-22"
         },
         {
-          "title": "The dinosaur body plan began evolving before dinosaurs walked the Earth",
-          "summary": "Dinosaurs evolved from a group of ancient reptiles known as archosaurs during the Triassic Period. However, exactly when and in what order they acquired their distinctive anatomical features is still the subject of…",
-          "url": "https://phys.org/news/2026-12-dinosaur-body-began-evolving-dinosaurs.html",
+          "title": "Schoolgirl's fossil tooth likely came from a steppe mammoth, scientists say",
+          "summary": "A fossilized tooth found on a beach by a Suffolk schoolgirl likely came from a prehistoric steppe mammoth, according to analysis at the University of East Anglia. The fossil was discovered at Covehithe, near Southwold…",
+          "url": "https://phys.org/news/2026-12-schoolgirl-fossil-tooth-steppe-mammoth.html",
           "source": "Phys.org",
-          "date": "2026-12-22"
+          "date": "2026-12-23"
         }
       ]
     },
     "Earth & Climate": {
       "emoji": "🌍",
       "articles": [
+        {
+          "title": "Trawling has complex consequences for the carbon cycle",
+          "summary": "Fishing nets disturb more than just sea life when they're dragged across the ocean floor. They also stir up marine sediment, which contains one of the largest pools of organic carbon on Earth. But whether this…",
+          "url": "https://phys.org/news/2026-12-trawling-complex-consequences-carbon.html",
+          "source": "Phys.org",
+          "date": "2026-12-23"
+        },
         {
           "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
           "summary": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone…",
@@ -132,32 +139,25 @@
           "date": "2026-12-21"
         },
         {
-          "title": "Noctilucent clouds possibly already observed in 1884",
-          "summary": "Noctilucent clouds (NLCs) are the highest clouds in Earth's atmosphere. They form in the mesosphere at a height of approximately 83 kilometers (52 miles). As they float so high, their minute ice crystals still receive…",
-          "url": "https://phys.org/news/2026-12-noctilucent-clouds-possibly.html",
+          "title": "Camp dels Ninots reveals how European ecosystems changed during a period of global warming 4.5 million years ago",
+          "summary": "Approximately 4.5 million years ago, Earth was experiencing a period of global warming during which temperatures were higher than they are today, polar ice caps were smaller and ecosystems were undergoing major…",
+          "url": "https://phys.org/news/2026-12-dels-ninots-reveals-european-ecosystems.html",
           "source": "Phys.org",
-          "date": "2026-12-22"
+          "date": "2026-12-23"
         },
         {
-          "title": "The seismic story behind the thousands of earthquakes that shook Santorini in 2025",
-          "summary": "From January through March 2025, Santorini, Greece, was shaken by thousands of earthquakes. Most of these were little quivers that people didn't register, but hundreds were large enough to cause residents and tourists…",
-          "url": "https://phys.org/news/2026-12-seismic-story-thousands-earthquakes-shook.html",
+          "title": "Drought-tolerant variants discovered in Amazonian cacao trees",
+          "summary": "Cacao trees on farms have a limited ability to adapt to our changing climate and, at the same time, are being attacked by persistent diseases. These two factors have caused a global shortage of cacao seeds—the unique…",
+          "url": "https://phys.org/news/2026-12-drought-tolerant-variants-amazonian-cacao.html",
           "source": "Phys.org",
-          "date": "2026-12-22"
+          "date": "2026-12-23"
         },
         {
-          "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-          "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale…",
-          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-          "source": "NASA",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
-          "summary": "Physicists have discovered that an extraordinarily thin coating of environmental carbon-based molecules can control how electrical charge flows between colliding particles, solving a longstanding scientific mystery. The…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
-          "source": "Science Daily",
-          "date": "2026-12-17"
+          "title": "Tracing how vanished oceans left their mark in Earth's mantle",
+          "summary": "Ancient oceans may have left a lasting mark deep within Earth, shaping both magma production and mineral deposits. In a new review, Professor Wan Bo and colleagues at the Institute of Geology and Geophysics of the…",
+          "url": "https://phys.org/news/2026-12-oceans-left-earth-mantle.html",
+          "source": "Phys.org",
+          "date": "2026-12-23"
         }
       ]
     },
@@ -165,37 +165,9 @@
       "emoji": "🤖",
       "articles": [
         {
-          "title": "Simple trick can fool the AI cameras guiding farm robots",
-          "summary": "Artificial intelligence-powered cameras are increasingly being deployed in the fields growing the world's food. These smart cameras aid agricultural robots in detecting and identifying tree trunks, finding fruit and…",
-          "url": "https://phys.org/news/2026-12-simple-ai-cameras-farm-robots.html",
-          "source": "Phys.org",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "Researchers develop DANCE, an AI tool for filtering out 'false signals' in the brain",
-          "summary": "A research team led by Professor Ji-Woong Choi, director of the Brain Engineering Convergence Research Center at DGIST, in collaboration with a team led by Professor Han-Joon Kim of Kumoh National Institute of…",
-          "url": "https://phys.org/news/2026-12-ai-tool-filtering-false-brain.html",
-          "source": "Phys.org",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "A flurry of new quantum computer designs has entered the race to usefulness",
-          "summary": "There are a small number of established quantum computer designs, but it isn't too late for a completely fresh approach to usurp them all",
-          "url": "https://www.newscientist.com/article/2605112-could-a-flurry-of-new-quantum-computer-designs-change-the-race-to-quantum-usefulness/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist",
-          "date": "2026-12-22"
-        },
-        {
           "title": "Engineers create revolutionary new sound technology that could transform music",
           "summary": "Researchers have developed a revolutionary speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving parts. The innovation could open up an entirely new frontier…",
           "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
-          "source": "Science Daily",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "AI could spot early signs of Alzheimer’s in under a minute",
-          "summary": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak. The technology could detect subtle cognitive changes in…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
           "source": "Science Daily",
           "date": "2026-12-18"
         }
@@ -205,11 +177,32 @@
       "emoji": "⚡",
       "articles": [
         {
-          "title": "Darkness shouldn’t be something we have to journey to find",
-          "summary": "Christmas lights can be charming, but our overly bright winter nights are taking a toll on us, says Richard Smyth",
-          "url": "https://www.newscientist.com/article/2605819-darkness-shouldnt-be-something-we-have-to-journey-to-find/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist",
-          "date": "2026-12-21"
+          "title": "Detector that misses almost half its photons is all it takes to prove quantum spookiness",
+          "summary": "Griffith University physicists have run the simplest possible cheat-proof test of quantum steering, the spooky action at a distance that challenged Einstein's 1935 view on quantum mechanics, closing a loophole that has…",
+          "url": "https://phys.org/news/2026-12-detector-photons-quantum-spookiness.html",
+          "source": "Phys.org",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Electron beam generates luminescent letters on a fiber 100 times thinner than a human hair",
+          "summary": "Future optical fiber networks must transmit not only classical information in the form of binary bits (1s and 0s) but also quantum information in the form of quantum bits (qubits). In the optical world, a single photon…",
+          "url": "https://phys.org/news/2026-12-electron-generates-luminescent-letters-fiber.html",
+          "source": "Phys.org",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Quantum interface links more than 100 atoms to one optical fiber while keeping each accessible",
+          "summary": "Connecting quantum devices into larger networks requires interfaces linking individually controllable atoms with photons in optical fibers. In a recent study, researchers from Japan developed a quantum interface…",
+          "url": "https://phys.org/news/2026-12-quantum-interface-links-atoms-optical.html",
+          "source": "Phys.org",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Tiny quantum device turns hidden shifts in light into visible images",
+          "summary": "Physicists have invented a minute quantum device that can reveal the invisible by unveiling phase information in light that the eye cannot distinguish, for example, in transparent cells. The new system is microscopic…",
+          "url": "https://phys.org/news/2026-12-tiny-quantum-device-hidden-shifts.html",
+          "source": "Phys.org",
+          "date": "2026-12-23"
         }
       ]
     }
