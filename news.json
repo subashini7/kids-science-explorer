@@ -1,15 +1,29 @@
 {
-  "updated": "2026-12-23T19:28:19Z",
+  "updated": "2026-12-24T19:25:04Z",
   "topics": {
     "Chemistry": {
       "emoji": "🧪",
       "articles": [
+        {
+          "title": "Custom protein scaffolds guide crystal growth with atomic precision",
+          "summary": "Researchers at the UW Medicine Institute for Protein Design have taken a major step toward programming the assembly of inorganic materials: They've created proteins that can guide the growth of minerals and do so with…",
+          "url": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
+          "source": "Phys.org",
+          "date": "2026-12-24"
+        },
         {
           "title": "Scientists discover a better way to make materials glow in the dark",
           "summary": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of…",
           "url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
           "source": "Science Daily",
           "date": "2026-12-21"
+        },
+        {
+          "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
+          "summary": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpected biological…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
+          "source": "Science Daily",
+          "date": "2026-12-24"
         },
         {
           "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
@@ -19,25 +33,11 @@
           "date": "2026-12-23"
         },
         {
-          "title": "Scientists discover a hidden weakness in “forever chemicals”",
-          "summary": "Scientists have captured previously elusive chemical reactions that reveal how “forever chemicals” break apart under extreme heat. The discovery could unlock more effective ways to destroy PFAS while reducing harmful…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
-          "source": "Science Daily",
-          "date": "2026-12-20"
-        },
-        {
-          "title": "A dual-atom electrode enables stable hydrogen production at high current densities",
-          "summary": "A newly developed platinum-cobalt dual-atom electrode enables efficient and stable hydrogen production at high current densities with ultralow platinum loading.",
-          "url": "https://phys.org/news/2026-12-dual-atom-electrode-enables-stable.html",
+          "title": "Molecular shape helps sensor tell similar gas molecules apart",
+          "summary": "Distinguishing chemically similar molecules is important for applications such as monitoring environmental pollutants and detecting disease. Yet subtle differences in molecular structure are difficult to detect because…",
+          "url": "https://phys.org/news/2026-12-molecular-sensor-similar-gas-molecules.html",
           "source": "Phys.org",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "NASA looks to legendary Apollo director Gene Kranz for advice on Moon Base command and control",
-          "summary": "NASA welcomed back legendary Apollo flight director Gene Kranz for a discussion about the past and soon-to-be-future of command and control, with a focus on the moon.",
-          "url": "https://www.space.com/space-exploration/artemis/nasa-looks-to-legendary-apollo-director-gene-kranz-for-advice-on-moon-base-command-and-control",
-          "source": "Space.com",
-          "date": "2026-12-22"
+          "date": "2026-12-24"
         }
       ]
     },
@@ -73,17 +73,31 @@
           "date": "2026-12-22"
         },
         {
-          "title": "Space Out in the Large Magellanic Cloud",
-          "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that…",
-          "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
-          "source": "NASA",
-          "date": "2026-12-22"
+          "title": "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere",
+          "summary": "Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star's powerful winds and…",
+          "url": "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html",
+          "source": "Phys.org",
+          "date": "2026-12-24"
         }
       ]
     },
     "Animals & Nature": {
       "emoji": "🐾",
       "articles": [
+        {
+          "title": "Why do some mammals have vertical pupils? A study of over 700 species challenges old explanations",
+          "summary": "We may have to rethink our ideas about why some mammals have vertical pupils. For decades, scientists have suggested that they help protect the sensitive retinas of nocturnal animals from bright light. Some have also…",
+          "url": "https://phys.org/news/2026-12-mammals-vertical-pupils-species-explanations.html",
+          "source": "Phys.org",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "How the tiger got its stripes: Putting Turing's theory to the test in a gel",
+          "summary": "When you look at the striped markings of a tiger or a zebrafish, the wings of a butterfly or the ridges and valleys of a fingerprint, it is hard to believe that these patterns organized themselves naturally rather than…",
+          "url": "https://phys.org/news/2026-12-tiger-stripes-turing-theory-gel.html",
+          "source": "Phys.org",
+          "date": "2026-12-23"
+        },
         {
           "title": "How koalas are forcing us to rethink why some animals have cat-like pupils",
           "summary": "Vertical pupils were thought to have evolved to help with hunting at night, but a study of hundreds of mammalian species suggests we may need to think again",
@@ -92,18 +106,11 @@
           "date": "2026-12-23"
         },
         {
-          "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
-          "summary": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
-          "source": "Science Daily",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "Smart plant combinations could make farming more resilient to climate change",
-          "summary": "An analysis of 12 years of farm data from western Kenya shows that push-pull farming can help make agriculture more resilient to climate change. The method, which uses different plants to repel insect pests and protect…",
-          "url": "https://phys.org/news/2026-12-smart-combinations-farming-resilient-climate.html",
+          "title": "Age beats rank as a predictor of mating success in Guinea baboons",
+          "summary": "Males of many animal species are known to compete for the attention of potential mates and opportunities to reproduce. Dominant males thus often gain greater access to potential mates and end up fathering more offspring.",
+          "url": "https://phys.org/news/2026-12-age-predictor-success-guinea-baboons.html",
           "source": "Phys.org",
-          "date": "2026-12-23"
+          "date": "2026-12-24"
         },
         {
           "title": "A bizarre contagious cancer is spreading from fish to fish",
@@ -111,13 +118,6 @@
           "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
           "source": "Science Daily",
           "date": "2026-12-22"
-        },
-        {
-          "title": "Schoolgirl's fossil tooth likely came from a steppe mammoth, scientists say",
-          "summary": "A fossilized tooth found on a beach by a Suffolk schoolgirl likely came from a prehistoric steppe mammoth, according to analysis at the University of East Anglia. The fossil was discovered at Covehithe, near Southwold…",
-          "url": "https://phys.org/news/2026-12-schoolgirl-fossil-tooth-steppe-mammoth.html",
-          "source": "Phys.org",
-          "date": "2026-12-23"
         }
       ]
     },
@@ -125,11 +125,18 @@
       "emoji": "🌍",
       "articles": [
         {
-          "title": "Trawling has complex consequences for the carbon cycle",
-          "summary": "Fishing nets disturb more than just sea life when they're dragged across the ocean floor. They also stir up marine sediment, which contains one of the largest pools of organic carbon on Earth. But whether this…",
-          "url": "https://phys.org/news/2026-12-trawling-complex-consequences-carbon.html",
+          "title": "Rock added to farm fields can remove CO₂ from atmosphere without becoming a source",
+          "summary": "One way to remove carbon dioxide (CO2), the primary greenhouse gas emitted from human activities, from the atmosphere comes from an unusual source: farmers growing crops. Using a practice called enhanced rock…",
+          "url": "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html",
           "source": "Phys.org",
           "date": "2026-12-23"
+        },
+        {
+          "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+          "summary": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+          "source": "Science Daily",
+          "date": "2026-12-24"
         },
         {
           "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
@@ -139,25 +146,18 @@
           "date": "2026-12-21"
         },
         {
-          "title": "Camp dels Ninots reveals how European ecosystems changed during a period of global warming 4.5 million years ago",
-          "summary": "Approximately 4.5 million years ago, Earth was experiencing a period of global warming during which temperatures were higher than they are today, polar ice caps were smaller and ecosystems were undergoing major…",
-          "url": "https://phys.org/news/2026-12-dels-ninots-reveals-european-ecosystems.html",
-          "source": "Phys.org",
+          "title": "Hydrogen and carbon monoxide sinks on Mars: Signs of life?",
+          "summary": "There are hydrogen and carbon monoxide sinks on Mars. On Earth, similar sinks are created by microbes. Could the same be true for Mars? The post Hydrogen and carbon monoxide sinks on Mars: Signs of life? first appeared…",
+          "url": "https://earthsky.org/space/hydrogen-and-carbon-monoxide-sinks-mars-life-astrobiology/",
+          "source": "EarthSky",
           "date": "2026-12-23"
         },
         {
-          "title": "Drought-tolerant variants discovered in Amazonian cacao trees",
-          "summary": "Cacao trees on farms have a limited ability to adapt to our changing climate and, at the same time, are being attacked by persistent diseases. These two factors have caused a global shortage of cacao seeds—the unique…",
-          "url": "https://phys.org/news/2026-12-drought-tolerant-variants-amazonian-cacao.html",
-          "source": "Phys.org",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "Tracing how vanished oceans left their mark in Earth's mantle",
-          "summary": "Ancient oceans may have left a lasting mark deep within Earth, shaping both magma production and mineral deposits. In a new review, Professor Wan Bo and colleagues at the Institute of Geology and Geophysics of the…",
-          "url": "https://phys.org/news/2026-12-oceans-left-earth-mantle.html",
-          "source": "Phys.org",
-          "date": "2026-12-23"
+          "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
+          "summary": "Physicists have discovered that an extraordinarily thin coating of environmental carbon-based molecules can control how electrical charge flows between colliding particles, solving a longstanding scientific mystery. The…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
+          "source": "Science Daily",
+          "date": "2026-12-17"
         }
       ]
     },
@@ -177,32 +177,39 @@
       "emoji": "⚡",
       "articles": [
         {
-          "title": "Detector that misses almost half its photons is all it takes to prove quantum spookiness",
-          "summary": "Griffith University physicists have run the simplest possible cheat-proof test of quantum steering, the spooky action at a distance that challenged Einstein's 1935 view on quantum mechanics, closing a loophole that has…",
-          "url": "https://phys.org/news/2026-12-detector-photons-quantum-spookiness.html",
+          "title": "Changing laser color redirects electrons from a single molecule without moving the beam",
+          "summary": "Researchers led by Hirofumi Yanagisawa at Shizuoka University have found a way to control where electrons escape from a single molecule using the color of light. The team included Hirotaka Kitoh-Nishioka of Kindai…",
+          "url": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html",
           "source": "Phys.org",
-          "date": "2026-12-23"
+          "date": "2026-12-24"
         },
         {
-          "title": "Electron beam generates luminescent letters on a fiber 100 times thinner than a human hair",
-          "summary": "Future optical fiber networks must transmit not only classical information in the form of binary bits (1s and 0s) but also quantum information in the form of quantum bits (qubits). In the optical world, a single photon…",
-          "url": "https://phys.org/news/2026-12-electron-generates-luminescent-letters-fiber.html",
+          "title": "Researchers calculate how flying-focus laser pulses can increase gamma-ray yield",
+          "summary": "Researchers have developed a mathematical model to assess the effectiveness of flying-focus laser pulses in Compton radiation sources. The new model will help create compact, high-power X-ray and gamma-ray sources for…",
+          "url": "https://phys.org/news/2026-12-flying-focus-laser-pulses-gamma.html",
           "source": "Phys.org",
-          "date": "2026-12-23"
+          "date": "2026-12-24"
         },
         {
-          "title": "Quantum interface links more than 100 atoms to one optical fiber while keeping each accessible",
-          "summary": "Connecting quantum devices into larger networks requires interfaces linking individually controllable atoms with photons in optical fibers. In a recent study, researchers from Japan developed a quantum interface…",
-          "url": "https://phys.org/news/2026-12-quantum-interface-links-atoms-optical.html",
+          "title": "Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests",
+          "summary": "A recent Physical Review Letters study proposes a class of models in which dark matter annihilates into particles carrying baryon number, offering a potential explanation for unusual antimatter nuclei tentatively…",
+          "url": "https://phys.org/news/2026-12-baryon-piece-cosmic-antihelium-puzzle.html",
           "source": "Phys.org",
-          "date": "2026-12-23"
+          "date": "2026-12-24"
         },
         {
-          "title": "Tiny quantum device turns hidden shifts in light into visible images",
-          "summary": "Physicists have invented a minute quantum device that can reveal the invisible by unveiling phase information in light that the eye cannot distinguish, for example, in transparent cells. The new system is microscopic…",
-          "url": "https://phys.org/news/2026-12-tiny-quantum-device-hidden-shifts.html",
+          "title": "A new way to read risk signals when energy markets are in turmoil",
+          "summary": "When energy markets are in turmoil, how reliable are the risk signals they send? Price shocks in crude oil, natural gas and other energy markets can spread across interconnected markets, affecting electricity prices…",
+          "url": "https://phys.org/news/2026-12-energy-turmoil.html",
           "source": "Phys.org",
-          "date": "2026-12-23"
+          "date": "2026-12-24"
+        },
+        {
+          "title": "6 skywatching highlights that made 2026 unforgettable",
+          "summary": "Here are our six favorite skywatching memories of 2026.",
+          "url": "https://www.space.com/stargazing/6-skywatching-highlights-that-made-2026-unforgettable",
+          "source": "Space.com",
+          "date": "2026-12-24"
         }
       ]
     }
