@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T19:25:04Z",
+  "updated": "2026-12-25T19:12:42Z",
   "topics": {
     "Chemistry": {
       "emoji": "🧪",
@@ -10,13 +10,6 @@
           "url": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
           "source": "Phys.org",
           "date": "2026-12-24"
-        },
-        {
-          "title": "Scientists discover a better way to make materials glow in the dark",
-          "summary": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
-          "source": "Science Daily",
-          "date": "2026-12-21"
         },
         {
           "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
@@ -38,19 +31,19 @@
           "url": "https://phys.org/news/2026-12-molecular-sensor-similar-gas-molecules.html",
           "source": "Phys.org",
           "date": "2026-12-24"
+        },
+        {
+          "title": "Bacteria can share defenses against viruses, a potential hurdle for phage therapy",
+          "summary": "If you have a sore throat or an infection has set in from a cut, you can go to the doctor, get a prescription for penicillin, take a few tablets, and pretty quickly you're well again. The infection has been knocked out…",
+          "url": "https://phys.org/news/2026-12-bacteria-defenses-viruses-potential-hurdle.html",
+          "source": "Phys.org",
+          "date": "2026-12-24"
         }
       ]
     },
     "Space & Astronomy": {
       "emoji": "🚀",
       "articles": [
-        {
-          "title": "On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight",
-          "summary": "On Dec. 21, 1968, NASA's Apollo 8 mission launched three astronauts to the moon and back. Here's why it mattered.",
-          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-21-2026",
-          "source": "Space.com",
-          "date": "2026-12-21"
-        },
         {
           "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
           "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet…",
@@ -66,17 +59,24 @@
           "date": "2026-12-22"
         },
         {
-          "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-          "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also…",
-          "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-          "source": "NASA",
-          "date": "2026-12-22"
-        },
-        {
           "title": "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere",
           "summary": "Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star's powerful winds and…",
           "url": "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html",
           "source": "Phys.org",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Astronauts move SpaceX Crew Dragon capsule at ISS to make room for Boeing's Starliner (video)",
+          "summary": "The four astronauts of SpaceX's Crew-13 mission moved their Crew Dragon capsule to a different port at the ISS on Monday (Dec. 21) to make room for Boeing's Starliner spacecraft.",
+          "url": "https://www.space.com/space-exploration/international-space-station/astronauts-move-spacex-crew-dragon-capsule-at-iss-to-make-room-for-boeings-starliner-video",
+          "source": "Space.com",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+          "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+          "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+          "source": "NASA",
           "date": "2026-12-24"
         }
       ]
@@ -92,18 +92,18 @@
           "date": "2026-12-24"
         },
         {
-          "title": "How the tiger got its stripes: Putting Turing's theory to the test in a gel",
-          "summary": "When you look at the striped markings of a tiger or a zebrafish, the wings of a butterfly or the ridges and valleys of a fingerprint, it is hard to believe that these patterns organized themselves naturally rather than…",
-          "url": "https://phys.org/news/2026-12-tiger-stripes-turing-theory-gel.html",
-          "source": "Phys.org",
-          "date": "2026-12-23"
-        },
-        {
           "title": "How koalas are forcing us to rethink why some animals have cat-like pupils",
           "summary": "Vertical pupils were thought to have evolved to help with hunting at night, but a study of hundreds of mammalian species suggests we may need to think again",
           "url": "https://www.newscientist.com/article/2605923-vertical-pupils-arent-a-special-adaptation-for-predators-after-all/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
           "source": "New Scientist",
           "date": "2026-12-23"
+        },
+        {
+          "title": "New mouse brain map offers a clearer picture of how mammalian brains are wired",
+          "summary": "Scientists have spent decades working to understand how billions of interconnected brain cells produce everything from movement and memory to thought and behavior. Now, an international team that includes George Mason…",
+          "url": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html",
+          "source": "Phys.org",
+          "date": "2026-12-25"
         },
         {
           "title": "Age beats rank as a predictor of mating success in Guinea baboons",
@@ -125,13 +125,6 @@
       "emoji": "🌍",
       "articles": [
         {
-          "title": "Rock added to farm fields can remove CO₂ from atmosphere without becoming a source",
-          "summary": "One way to remove carbon dioxide (CO2), the primary greenhouse gas emitted from human activities, from the atmosphere comes from an unusual source: farmers growing crops. Using a practice called enhanced rock…",
-          "url": "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html",
-          "source": "Phys.org",
-          "date": "2026-12-23"
-        },
-        {
           "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
           "summary": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of…",
           "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
@@ -139,11 +132,18 @@
           "date": "2026-12-24"
         },
         {
-          "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
-          "summary": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
-          "source": "Science Daily",
-          "date": "2026-12-21"
+          "title": "Expert study says Venezuela's twin quakes may have killed almost 35,000",
+          "summary": "The twin earthquakes that struck Venezuela in June may have killed nearly 35,000 people, about five times the official toll, consulting firm Anova, which examined 1,000 stricken buildings, told AFP on Thursday.",
+          "url": "https://phys.org/news/2026-12-expert-venezuela-twin-quakes.html",
+          "source": "Phys.org",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "Wretched US weather prompts holiday travel chaos",
+          "summary": "A powerful winter storm threatened to disrupt holiday celebrations in the United States on Friday after heavy rain, snow and winds caused flight disruptions across the country.",
+          "url": "https://phys.org/news/2026-12-wretched-weather-prompts-holiday-chaos.html",
+          "source": "Phys.org",
+          "date": "2026-12-25"
         },
         {
           "title": "Hydrogen and carbon monoxide sinks on Mars: Signs of life?",
@@ -153,25 +153,17 @@
           "date": "2026-12-23"
         },
         {
-          "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
-          "summary": "Physicists have discovered that an extraordinarily thin coating of environmental carbon-based molecules can control how electrical charge flows between colliding particles, solving a longstanding scientific mystery. The…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
-          "source": "Science Daily",
-          "date": "2026-12-17"
+          "title": "Batteries will soon be providing much of the power you use at home",
+          "summary": "Vast amounts of battery storage are helping to balance power grids and store surplus renewable energy for use later, and global capacity is set to grow 10-fold in the next decade",
+          "url": "https://www.newscientist.com/article/2601148-2027-will-be-the-year-batteries-start-providing-much-of-your-power/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist",
+          "date": "2026-12-23"
         }
       ]
     },
     "Technology & Inventions": {
       "emoji": "🤖",
-      "articles": [
-        {
-          "title": "Engineers create revolutionary new sound technology that could transform music",
-          "summary": "Researchers have developed a revolutionary speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving parts. The innovation could open up an entirely new frontier…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
-          "source": "Science Daily",
-          "date": "2026-12-18"
-        }
-      ]
+      "articles": []
     },
     "Physics": {
       "emoji": "⚡",
@@ -198,18 +190,18 @@
           "date": "2026-12-24"
         },
         {
-          "title": "A new way to read risk signals when energy markets are in turmoil",
-          "summary": "When energy markets are in turmoil, how reliable are the risk signals they send? Price shocks in crude oil, natural gas and other energy markets can spread across interconnected markets, affecting electricity prices…",
-          "url": "https://phys.org/news/2026-12-energy-turmoil.html",
-          "source": "Phys.org",
-          "date": "2026-12-24"
-        },
-        {
           "title": "6 skywatching highlights that made 2026 unforgettable",
           "summary": "Here are our six favorite skywatching memories of 2026.",
           "url": "https://www.space.com/stargazing/6-skywatching-highlights-that-made-2026-unforgettable",
           "source": "Space.com",
           "date": "2026-12-24"
+        },
+        {
+          "title": "Why does an evergreen tree have a pyramid shape?",
+          "summary": "Those who admire the pyramid shape of an evergreen tree might enjoy knowing that its shape has evolved in response to wind, snow, and light. The post Why does an evergreen tree have a pyramid shape? first appeared on…",
+          "url": "https://earthsky.org/earth/evergreen-tree-shape/",
+          "source": "EarthSky",
+          "date": "2026-12-25"
         }
       ]
     }
