@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T19:12:42Z",
+  "updated": "2026-12-26T17:55:37Z",
   "topics": {
     "Chemistry": {
       "emoji": "🧪",
@@ -52,13 +52,6 @@
           "date": "2026-12-23"
         },
         {
-          "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-          "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is…",
-          "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-          "source": "NASA",
-          "date": "2026-12-22"
-        },
-        {
           "title": "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere",
           "summary": "Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star's powerful winds and…",
           "url": "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html",
@@ -66,24 +59,45 @@
           "date": "2026-12-24"
         },
         {
-          "title": "Astronauts move SpaceX Crew Dragon capsule at ISS to make room for Boeing's Starliner (video)",
-          "summary": "The four astronauts of SpaceX's Crew-13 mission moved their Crew Dragon capsule to a different port at the ISS on Monday (Dec. 21) to make room for Boeing's Starliner spacecraft.",
-          "url": "https://www.space.com/space-exploration/international-space-station/astronauts-move-spacex-crew-dragon-capsule-at-iss-to-make-room-for-boeings-starliner-video",
-          "source": "Space.com",
-          "date": "2026-12-22"
-        },
-        {
           "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
           "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
           "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
           "source": "NASA",
           "date": "2026-12-24"
+        },
+        {
+          "title": "China's delayed uncrewed moon mission scheduled for 2027",
+          "summary": "A Chinese uncrewed lunar mission meant to advance efforts to land a crew on the moon is scheduled for next year, Beijing's human spaceflight agency said Thursday, after the original launch was delayed.",
+          "url": "https://phys.org/news/2026-12-china-delayed-uncrewed-moon-mission.html",
+          "source": "Phys.org",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan",
+          "summary": "On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan, Saturn's largest moon. Here's why it mattered.",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026",
+          "source": "Space.com",
+          "date": "2026-12-25"
         }
       ]
     },
     "Animals & Nature": {
       "emoji": "🐾",
       "articles": [
+        {
+          "title": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
+          "summary": "Deer, pigs, cattle and various other hoofed animals belong to a group of mammals called artiodactyls. While most living artiodactyls are medium-sized or large animals, some of their extinct relatives were exceptionally…",
+          "url": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html",
+          "source": "Phys.org",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "Honeybees maintain cooling behavior even when some workers are impaired",
+          "summary": "Honeybees are social, highly organized insects that work together to complete shared tasks. Like other social animals, they need to rapidly adapt to unexpected changes to ensure that the collective needs of their colony…",
+          "url": "https://phys.org/news/2026-12-honeybees-cooling-behavior-workers-impaired.html",
+          "source": "Phys.org",
+          "date": "2026-12-26"
+        },
         {
           "title": "Why do some mammals have vertical pupils? A study of over 700 species challenges old explanations",
           "summary": "We may have to rethink our ideas about why some mammals have vertical pupils. For decades, scientists have suggested that they help protect the sensitive retinas of nocturnal animals from bright light. Some have also…",
@@ -104,20 +118,6 @@
           "url": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html",
           "source": "Phys.org",
           "date": "2026-12-25"
-        },
-        {
-          "title": "Age beats rank as a predictor of mating success in Guinea baboons",
-          "summary": "Males of many animal species are known to compete for the attention of potential mates and opportunities to reproduce. Dominant males thus often gain greater access to potential mates and end up fathering more offspring.",
-          "url": "https://phys.org/news/2026-12-age-predictor-success-guinea-baboons.html",
-          "source": "Phys.org",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "A bizarre contagious cancer is spreading from fish to fish",
-          "summary": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
-          "source": "Science Daily",
-          "date": "2026-12-22"
         }
       ]
     },
@@ -150,7 +150,7 @@
           "summary": "There are hydrogen and carbon monoxide sinks on Mars. On Earth, similar sinks are created by microbes. Could the same be true for Mars? The post Hydrogen and carbon monoxide sinks on Mars: Signs of life? first appeared…",
           "url": "https://earthsky.org/space/hydrogen-and-carbon-monoxide-sinks-mars-life-astrobiology/",
           "source": "EarthSky",
-          "date": "2026-12-23"
+          "date": "2026-12-24"
         },
         {
           "title": "Batteries will soon be providing much of the power you use at home",
@@ -195,13 +195,6 @@
           "url": "https://www.space.com/stargazing/6-skywatching-highlights-that-made-2026-unforgettable",
           "source": "Space.com",
           "date": "2026-12-24"
-        },
-        {
-          "title": "Why does an evergreen tree have a pyramid shape?",
-          "summary": "Those who admire the pyramid shape of an evergreen tree might enjoy knowing that its shape has evolved in response to wind, snow, and light. The post Why does an evergreen tree have a pyramid shape? first appeared on…",
-          "url": "https://earthsky.org/earth/evergreen-tree-shape/",
-          "source": "EarthSky",
-          "date": "2026-12-25"
         }
       ]
     }
