@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T17:55:37Z",
+  "updated": "2026-12-27T18:21:31Z",
   "topics": {
     "Chemistry": {
       "emoji": "🧪",
@@ -19,13 +19,6 @@
           "date": "2026-12-24"
         },
         {
-          "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
-          "summary": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
-          "source": "Science Daily",
-          "date": "2026-12-23"
-        },
-        {
           "title": "Molecular shape helps sensor tell similar gas molecules apart",
           "summary": "Distinguishing chemically similar molecules is important for applications such as monitoring environmental pollutants and detecting disease. Yet subtle differences in molecular structure are difficult to detect because…",
           "url": "https://phys.org/news/2026-12-molecular-sensor-similar-gas-molecules.html",
@@ -38,19 +31,19 @@
           "url": "https://phys.org/news/2026-12-bacteria-defenses-viruses-potential-hurdle.html",
           "source": "Phys.org",
           "date": "2026-12-24"
+        },
+        {
+          "title": "Autism’s many genetic causes may share a surprising biological connection",
+          "summary": "Scientists have discovered that different autism-linked genetic mutations disrupt many of the same processes during early brain development in mice. Surprisingly, many of these disruptions appear to be temporary…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
+          "source": "Science Daily",
+          "date": "2026-12-27"
         }
       ]
     },
     "Space & Astronomy": {
       "emoji": "🚀",
       "articles": [
-        {
-          "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-          "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet…",
-          "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-          "source": "NASA",
-          "date": "2026-12-23"
-        },
         {
           "title": "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere",
           "summary": "Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star's powerful winds and…",
@@ -66,18 +59,25 @@
           "date": "2026-12-24"
         },
         {
-          "title": "China's delayed uncrewed moon mission scheduled for 2027",
-          "summary": "A Chinese uncrewed lunar mission meant to advance efforts to land a crew on the moon is scheduled for next year, Beijing's human spaceflight agency said Thursday, after the original launch was delayed.",
-          "url": "https://phys.org/news/2026-12-china-delayed-uncrewed-moon-mission.html",
-          "source": "Phys.org",
-          "date": "2026-12-24"
-        },
-        {
           "title": "On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan",
           "summary": "On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan, Saturn's largest moon. Here's why it mattered.",
           "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026",
           "source": "Space.com",
           "date": "2026-12-25"
+        },
+        {
+          "title": "5 years of the James Webb Space Telescope! See 5 cosmic gifts NASA's flagship space telescope has given astronomers",
+          "summary": "The James Webb Space Telescope launched five years ago on Christmas Day 2021; since then, it has given scientists some incredible gifts, some of which were complete surprises.",
+          "url": "https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers",
+          "source": "Space.com",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+          "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or…",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+          "source": "NASA",
+          "date": "2026-12-26"
         }
       ]
     },
@@ -106,18 +106,18 @@
           "date": "2026-12-24"
         },
         {
-          "title": "How koalas are forcing us to rethink why some animals have cat-like pupils",
-          "summary": "Vertical pupils were thought to have evolved to help with hunting at night, but a study of hundreds of mammalian species suggests we may need to think again",
-          "url": "https://www.newscientist.com/article/2605923-vertical-pupils-arent-a-special-adaptation-for-predators-after-all/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist",
-          "date": "2026-12-23"
-        },
-        {
           "title": "New mouse brain map offers a clearer picture of how mammalian brains are wired",
           "summary": "Scientists have spent decades working to understand how billions of interconnected brain cells produce everything from movement and memory to thought and behavior. Now, an international team that includes George Mason…",
           "url": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html",
           "source": "Phys.org",
           "date": "2026-12-25"
+        },
+        {
+          "title": "Antelope skull found by villager 30 years ago suggests two extinct species were actually one",
+          "summary": "In the summer of 1996, local villager Zhang Yongsheng was digging for sand near his home in Dazhai village in northern China to build his house when he came across a chunk of sand. When he broke it open, he discovered…",
+          "url": "https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html",
+          "source": "Phys.org",
+          "date": "2026-12-26"
         }
       ]
     },
@@ -130,6 +130,13 @@
           "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
           "source": "Science Daily",
           "date": "2026-12-24"
+        },
+        {
+          "title": "El Niño–linked flooding, landslides kill 17 in Ecuador",
+          "summary": "Powerful floods and landslides have killed at least 17 people in Ecuador, government officials said Friday, after torrential rains linked to the El Niño weather phenomenon.",
+          "url": "https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html",
+          "source": "Phys.org",
+          "date": "2026-12-26"
         },
         {
           "title": "Expert study says Venezuela's twin quakes may have killed almost 35,000",
@@ -151,19 +158,20 @@
           "url": "https://earthsky.org/space/hydrogen-and-carbon-monoxide-sinks-mars-life-astrobiology/",
           "source": "EarthSky",
           "date": "2026-12-24"
-        },
-        {
-          "title": "Batteries will soon be providing much of the power you use at home",
-          "summary": "Vast amounts of battery storage are helping to balance power grids and store surplus renewable energy for use later, and global capacity is set to grow 10-fold in the next decade",
-          "url": "https://www.newscientist.com/article/2601148-2027-will-be-the-year-batteries-start-providing-much-of-your-power/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist",
-          "date": "2026-12-23"
         }
       ]
     },
     "Technology & Inventions": {
       "emoji": "🤖",
-      "articles": []
+      "articles": [
+        {
+          "title": "AI vs encryption – will our data be safe in 2027?",
+          "summary": "Artificial intelligence has made massive strides in cracking the encryption that keeps the internet secure",
+          "url": "https://www.newscientist.com/article/2605808-ai-vs-encryption-will-our-data-be-safe-in-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist",
+          "date": "2026-12-27"
+        }
+      ]
     },
     "Physics": {
       "emoji": "⚡",
@@ -176,18 +184,18 @@
           "date": "2026-12-24"
         },
         {
-          "title": "Researchers calculate how flying-focus laser pulses can increase gamma-ray yield",
-          "summary": "Researchers have developed a mathematical model to assess the effectiveness of flying-focus laser pulses in Compton radiation sources. The new model will help create compact, high-power X-ray and gamma-ray sources for…",
-          "url": "https://phys.org/news/2026-12-flying-focus-laser-pulses-gamma.html",
+          "title": "Brazil swelters under intense Christmas Day heat wave",
+          "summary": "Residents of Brazil's major cities celebrated Christmas on Friday by visiting beaches and seeking to cool off amid a heat wave that has prompted authorities to issue public health warnings.",
+          "url": "https://phys.org/news/2026-12-brazil-swelters-intense-christmas-day.html",
           "source": "Phys.org",
-          "date": "2026-12-24"
+          "date": "2026-12-26"
         },
         {
-          "title": "Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests",
-          "summary": "A recent Physical Review Letters study proposes a class of models in which dark matter annihilates into particles carrying baryon number, offering a potential explanation for unusual antimatter nuclei tentatively…",
-          "url": "https://phys.org/news/2026-12-baryon-piece-cosmic-antihelium-puzzle.html",
-          "source": "Phys.org",
-          "date": "2026-12-24"
+          "title": "Our 6 favorite astrophotos of 2026, captured by you",
+          "summary": "From northern lights dancing above a Boeing Dreamliner to totality over Greenland, we celebrate some of the most spectacular images shared by our readers and contributors this year.",
+          "url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
+          "source": "Space.com",
+          "date": "2026-12-27"
         },
         {
           "title": "6 skywatching highlights that made 2026 unforgettable",
