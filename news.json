@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-27T18:21:31Z",
+  "updated": "2026-12-28T23:12:20Z",
   "topics": {
     "Chemistry": {
       "emoji": "🧪",
       "articles": [
         {
-          "title": "Custom protein scaffolds guide crystal growth with atomic precision",
-          "summary": "Researchers at the UW Medicine Institute for Protein Design have taken a major step toward programming the assembly of inorganic materials: They've created proteins that can guide the growth of minerals and do so with…",
-          "url": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
+          "title": "Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time",
+          "summary": "Selective excitation of molecular vibrations offers a promising route toward controlling chemical reactions. The vibrational energy of a molecule is quantized, forming a ladder of discrete energy levels. Through…",
+          "url": "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html",
           "source": "Phys.org",
-          "date": "2026-12-24"
+          "date": "2026-12-28"
         },
         {
-          "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
-          "summary": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpected biological…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
+          "title": "Researchers uncover host–guest structures in the amorphous regions of a polymer",
+          "summary": "Understanding how molecules enter and occupy spaces within disordered materials is important for investigating their internal structures. Researchers at Keio University and Kanazawa University have found that when…",
+          "url": "https://phys.org/news/2026-12-uncover-hostguest-amorphous-regions-polymer.html",
+          "source": "Phys.org",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials",
+          "summary": "Applying a weak magnetic field to an atomically thin layer of moiré quantum material can trigger a magnetic response in exactly the opposite direction from what conventional simplified theories predict. A new study led…",
+          "url": "https://phys.org/news/2026-12-physicists-reveal-electron-interactions-reverse.html",
+          "source": "Phys.org",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "Researchers identify protein switch in early human embryonic development",
+          "summary": "A protein called KLF17 helps human embryos activate a network of genes essential for early development, a new study has found. When researchers reduced KLF17 levels, the first cell divisions proceeded normally, but few…",
+          "url": "https://phys.org/news/2026-12-protein-early-human-embryonic.html",
+          "source": "Phys.org",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
+          "summary": "Scientists have uncovered a strange form of quantum magnetism in sodium superoxide that effectively operates in just one dimension. When cooled to extremely low temperatures, the material appears to enter an unusual…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
           "source": "Science Daily",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "Molecular shape helps sensor tell similar gas molecules apart",
-          "summary": "Distinguishing chemically similar molecules is important for applications such as monitoring environmental pollutants and detecting disease. Yet subtle differences in molecular structure are difficult to detect because…",
-          "url": "https://phys.org/news/2026-12-molecular-sensor-similar-gas-molecules.html",
-          "source": "Phys.org",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "Bacteria can share defenses against viruses, a potential hurdle for phage therapy",
-          "summary": "If you have a sore throat or an infection has set in from a cut, you can go to the doctor, get a prescription for penicillin, take a few tablets, and pretty quickly you're well again. The infection has been knocked out…",
-          "url": "https://phys.org/news/2026-12-bacteria-defenses-viruses-potential-hurdle.html",
-          "source": "Phys.org",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "Autism’s many genetic causes may share a surprising biological connection",
-          "summary": "Scientists have discovered that different autism-linked genetic mutations disrupt many of the same processes during early brain development in mice. Surprisingly, many of these disruptions appear to be temporary…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
-          "source": "Science Daily",
-          "date": "2026-12-27"
+          "date": "2026-12-28"
         }
       ]
     },
@@ -45,18 +45,18 @@
       "emoji": "🚀",
       "articles": [
         {
-          "title": "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere",
-          "summary": "Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star's powerful winds and…",
-          "url": "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html",
+          "title": "First infrared detection of class of carbon-based molecules offers new insights into the life cycle of stars",
+          "summary": "A Chapman University researcher is helping advance our understanding of the chemistry of the universe after using observations from NASA's James Webb Space Telescope (JWST) to identify evidence of a class of…",
+          "url": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html",
           "source": "Phys.org",
-          "date": "2026-12-24"
+          "date": "2026-12-28"
         },
         {
-          "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-          "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
-          "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+          "title": "Webb Telescope Brings Hidden Stars to Light",
+          "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA&#8217;s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two…",
+          "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
           "source": "NASA",
-          "date": "2026-12-24"
+          "date": "2026-12-28"
         },
         {
           "title": "On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan",
@@ -73,11 +73,11 @@
           "date": "2026-12-25"
         },
         {
-          "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-          "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or…",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+          "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+          "summary": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or…",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
           "source": "NASA",
-          "date": "2026-12-26"
+          "date": "2026-12-28"
         }
       ]
     },
@@ -85,45 +85,59 @@
       "emoji": "🐾",
       "articles": [
         {
-          "title": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
-          "summary": "Deer, pigs, cattle and various other hoofed animals belong to a group of mammals called artiodactyls. While most living artiodactyls are medium-sized or large animals, some of their extinct relatives were exceptionally…",
-          "url": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html",
-          "source": "Phys.org",
-          "date": "2026-12-25"
+          "title": "The ambitious plan to catalogue all life on Earth through DNA barcoding",
+          "summary": "Almost 1.7 million animal species have had their DNA \"barcodes\" recorded in a digital registry – an initiative some researchers argue is vital for monitoring the loss of biodiversity due to climate change and human…",
+          "url": "https://www.newscientist.com/article/2604455-the-ambitious-plan-to-catalogue-all-life-on-earth-through-dna-barcoding/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist",
+          "date": "2026-12-28"
         },
         {
-          "title": "Honeybees maintain cooling behavior even when some workers are impaired",
-          "summary": "Honeybees are social, highly organized insects that work together to complete shared tasks. Like other social animals, they need to rapidly adapt to unexpected changes to ensure that the collective needs of their colony…",
-          "url": "https://phys.org/news/2026-12-honeybees-cooling-behavior-workers-impaired.html",
+          "title": "Open global sound library captures the buzz of 53 mosquito species",
+          "summary": "Mosquito-borne diseases place an extremely heavy burden on human and animal health. In recent years, several technologies have been developed to monitor mosquito vectors, including deep-learning-based technologies used…",
+          "url": "https://phys.org/news/2026-12-global-library-captures-mosquito-species.html",
           "source": "Phys.org",
-          "date": "2026-12-26"
+          "date": "2026-12-28"
         },
         {
-          "title": "Why do some mammals have vertical pupils? A study of over 700 species challenges old explanations",
-          "summary": "We may have to rethink our ideas about why some mammals have vertical pupils. For decades, scientists have suggested that they help protect the sensitive retinas of nocturnal animals from bright light. Some have also…",
-          "url": "https://phys.org/news/2026-12-mammals-vertical-pupils-species-explanations.html",
-          "source": "Phys.org",
-          "date": "2026-12-24"
+          "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
+          "summary": "Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+          "source": "Science Daily",
+          "date": "2026-12-28"
         },
         {
-          "title": "New mouse brain map offers a clearer picture of how mammalian brains are wired",
-          "summary": "Scientists have spent decades working to understand how billions of interconnected brain cells produce everything from movement and memory to thought and behavior. Now, an international team that includes George Mason…",
-          "url": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html",
-          "source": "Phys.org",
-          "date": "2026-12-25"
+          "title": "A bizarre contagious cancer is spreading from fish to fish",
+          "summary": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+          "source": "Science Daily",
+          "date": "2026-12-22"
         },
         {
-          "title": "Antelope skull found by villager 30 years ago suggests two extinct species were actually one",
-          "summary": "In the summer of 1996, local villager Zhang Yongsheng was digging for sand near his home in Dazhai village in northern China to build his house when he came across a chunk of sand. When he broke it open, he discovered…",
-          "url": "https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html",
-          "source": "Phys.org",
-          "date": "2026-12-26"
+          "title": "'Avengers: Doomsday' mid-credits and post-credits scenes explained",
+          "summary": "A tribute to a legendary actor and a big red dinosaur fulfill the film’s obligatory bonus content.",
+          "url": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-mid-credits-and-post-credits-scenes-explained",
+          "source": "Space.com",
+          "date": "2026-12-23"
         }
       ]
     },
     "Earth & Climate": {
       "emoji": "🌍",
       "articles": [
+        {
+          "title": "Blending storm motion and deep learning to improve short-term rain forecasts for flood-prone basins",
+          "summary": "When intense rain falls on steep mountain terrain, the water reaches the river fast, and a rain forecast that misplaces or mistimes a storm can soon become a wrong flood forecast. South Korea knows this problem well…",
+          "url": "https://phys.org/news/2026-12-blending-storm-motion-deep-short.html",
+          "source": "Phys.org",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "Antarctic air bubbles reveal a 500-year lag between temperature and CO₂ peaks during past warmings",
+          "summary": "During the major deglaciations of the past, roughly 500 years elapsed between the peak temperature in Antarctica and the peak in atmospheric CO₂ concentration. Without calling into question the role of CO₂ in today's…",
+          "url": "https://phys.org/news/2026-12-antarctic-air-reveal-year-lag.html",
+          "source": "Phys.org",
+          "date": "2026-12-28"
+        },
         {
           "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
           "summary": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of…",
@@ -132,25 +146,11 @@
           "date": "2026-12-24"
         },
         {
-          "title": "El Niño–linked flooding, landslides kill 17 in Ecuador",
-          "summary": "Powerful floods and landslides have killed at least 17 people in Ecuador, government officials said Friday, after torrential rains linked to the El Niño weather phenomenon.",
-          "url": "https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html",
-          "source": "Phys.org",
-          "date": "2026-12-26"
-        },
-        {
-          "title": "Expert study says Venezuela's twin quakes may have killed almost 35,000",
-          "summary": "The twin earthquakes that struck Venezuela in June may have killed nearly 35,000 people, about five times the official toll, consulting firm Anova, which examined 1,000 stricken buildings, told AFP on Thursday.",
-          "url": "https://phys.org/news/2026-12-expert-venezuela-twin-quakes.html",
-          "source": "Phys.org",
-          "date": "2026-12-25"
-        },
-        {
-          "title": "Wretched US weather prompts holiday travel chaos",
-          "summary": "A powerful winter storm threatened to disrupt holiday celebrations in the United States on Friday after heavy rain, snow and winds caused flight disruptions across the country.",
-          "url": "https://phys.org/news/2026-12-wretched-weather-prompts-holiday-chaos.html",
-          "source": "Phys.org",
-          "date": "2026-12-25"
+          "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+          "summary": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
+          "source": "Science Daily",
+          "date": "2026-12-21"
         },
         {
           "title": "Hydrogen and carbon monoxide sinks on Mars: Signs of life?",
@@ -165,6 +165,20 @@
       "emoji": "🤖",
       "articles": [
         {
+          "title": "Researchers propose a new method for detecting quantum coherence",
+          "summary": "Quantum computers and sensors rely on a fundamental property known as quantum coherence, which is the ability of a system to exist in a superposition of several distinct classical states simultaneously. Verifying that a…",
+          "url": "https://phys.org/news/2026-12-method-quantum-coherence.html",
+          "source": "Phys.org",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "AI agents helped researchers beat human competitors in top cosmology contest",
+          "summary": "With human help, AI agents built a machine learning model that can analyze deep-space images so well that it won in a competition.",
+          "url": "https://www.space.com/technology/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmology-contest",
+          "source": "Space.com",
+          "date": "2026-12-28"
+        },
+        {
           "title": "AI vs encryption – will our data be safe in 2027?",
           "summary": "Artificial intelligence has made massive strides in cracking the encryption that keeps the internet secure",
           "url": "https://www.newscientist.com/article/2605808-ai-vs-encryption-will-our-data-be-safe-in-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
@@ -177,18 +191,25 @@
       "emoji": "⚡",
       "articles": [
         {
-          "title": "Changing laser color redirects electrons from a single molecule without moving the beam",
-          "summary": "Researchers led by Hirofumi Yanagisawa at Shizuoka University have found a way to control where electrons escape from a single molecule using the color of light. The team included Hirotaka Kitoh-Nishioka of Kindai…",
-          "url": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html",
-          "source": "Phys.org",
-          "date": "2026-12-24"
+          "title": "Strange distortions in cosmic light could unmask dark matter",
+          "summary": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+          "source": "Science Daily",
+          "date": "2026-12-28"
         },
         {
-          "title": "Brazil swelters under intense Christmas Day heat wave",
-          "summary": "Residents of Brazil's major cities celebrated Christmas on Friday by visiting beaches and seeking to cool off amid a heat wave that has prompted authorities to issue public health warnings.",
-          "url": "https://phys.org/news/2026-12-brazil-swelters-intense-christmas-day.html",
+          "title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
+          "summary": "The Ion Traps and Lasers Laboratory at the University of Granada (UGR) has used a single calcium ion as a sensor to characterize the magnetic field of a 7-tesla superconducting magnet cooled without liquid helium. The…",
+          "url": "https://phys.org/news/2026-12-stability-liquid-helium-free-superconducting.html",
           "source": "Phys.org",
-          "date": "2026-12-26"
+          "date": "2026-12-28"
+        },
+        {
+          "title": "Color by numbers: A simple formula predicts how dyes absorb light",
+          "summary": "From the green of leaves to the red of blood, color is everywhere in nature. Yet designing new dyes with exactly the right color still relies heavily on trial and error. Now, a researcher from Japan has developed a…",
+          "url": "https://phys.org/news/2026-12-simple-formula-dyes-absorb.html",
+          "source": "Phys.org",
+          "date": "2026-12-28"
         },
         {
           "title": "Our 6 favorite astrophotos of 2026, captured by you",
