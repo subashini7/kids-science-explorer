@@ -1,36 +1,15 @@
 {
-  "updated": "2026-12-28T23:12:20Z",
+  "updated": "2026-12-29T20:38:09Z",
   "topics": {
     "Chemistry": {
       "emoji": "🧪",
       "articles": [
         {
-          "title": "Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time",
-          "summary": "Selective excitation of molecular vibrations offers a promising route toward controlling chemical reactions. The vibrational energy of a molecule is quantized, forming a ladder of discrete energy levels. Through…",
-          "url": "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html",
+          "title": "Revealing the hidden electronic redistribution behind nickel-catalyzed urea oxidation",
+          "summary": "Understanding how the electronic structure of a catalyst governs its chemical reactivity is a fundamental challenge in chemistry. In the urea oxidation reaction (UOR), nickel-based catalysts have attracted considerable…",
+          "url": "https://phys.org/news/2026-12-revealing-hidden-electronic-redistribution-nickel.html",
           "source": "Phys.org",
-          "date": "2026-12-28"
-        },
-        {
-          "title": "Researchers uncover host–guest structures in the amorphous regions of a polymer",
-          "summary": "Understanding how molecules enter and occupy spaces within disordered materials is important for investigating their internal structures. Researchers at Keio University and Kanazawa University have found that when…",
-          "url": "https://phys.org/news/2026-12-uncover-hostguest-amorphous-regions-polymer.html",
-          "source": "Phys.org",
-          "date": "2026-12-28"
-        },
-        {
-          "title": "Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials",
-          "summary": "Applying a weak magnetic field to an atomically thin layer of moiré quantum material can trigger a magnetic response in exactly the opposite direction from what conventional simplified theories predict. A new study led…",
-          "url": "https://phys.org/news/2026-12-physicists-reveal-electron-interactions-reverse.html",
-          "source": "Phys.org",
-          "date": "2026-12-28"
-        },
-        {
-          "title": "Researchers identify protein switch in early human embryonic development",
-          "summary": "A protein called KLF17 helps human embryos activate a network of genes essential for early development, a new study has found. When researchers reduced KLF17 levels, the first cell divisions proceeded normally, but few…",
-          "url": "https://phys.org/news/2026-12-protein-early-human-embryonic.html",
-          "source": "Phys.org",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
@@ -38,6 +17,27 @@
           "url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
           "source": "Science Daily",
           "date": "2026-12-28"
+        },
+        {
+          "title": "Autism’s many genetic causes may share a surprising biological connection",
+          "summary": "Scientists have discovered that different autism-linked genetic mutations disrupt many of the same processes during early brain development in mice. Surprisingly, many of these disruptions appear to be temporary…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
+          "source": "Science Daily",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "Aircraft emissions leave a growing sulfur and aerosol footprint in the stratosphere",
+          "summary": "Commercial aviation is altering the chemistry of the lower stratosphere in ways that could have implications for climate and the ozone layer. A new study drawing on a decade of airborne measurements has found that…",
+          "url": "https://phys.org/news/2026-12-aircraft-emissions-sulfur-aerosol-footprint.html",
+          "source": "Phys.org",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "Offshore generators could turn ocean waves into electricity while helping beaches hold onto sand",
+          "summary": "Ocean waves constantly reshape Australia's coast. They sweep sand along the shores, eroding some beaches while building others up. But as sea levels slowly rise, erosion is gaining the upper hand on many of the world's…",
+          "url": "https://phys.org/news/2026-12-offshore-generators-ocean-electricity-beaches.html",
+          "source": "Phys.org",
+          "date": "2026-12-29"
         }
       ]
     },
@@ -45,11 +45,11 @@
       "emoji": "🚀",
       "articles": [
         {
-          "title": "First infrared detection of class of carbon-based molecules offers new insights into the life cycle of stars",
-          "summary": "A Chapman University researcher is helping advance our understanding of the chemistry of the universe after using observations from NASA's James Webb Space Telescope (JWST) to identify evidence of a class of…",
-          "url": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html",
+          "title": "Alien rings could be brighter than their own planets",
+          "summary": "NASA's Habitable Worlds Observatory (HWO) is still more than a decade away from launching. However, its proposed mission objectives, particularly the search for exoplanet biosignatures, are providing researchers with a…",
+          "url": "https://phys.org/news/2026-12-alien-brighter-planets.html",
           "source": "Phys.org",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "title": "Webb Telescope Brings Hidden Stars to Light",
@@ -59,18 +59,11 @@
           "date": "2026-12-28"
         },
         {
-          "title": "On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan",
-          "summary": "On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan, Saturn's largest moon. Here's why it mattered.",
-          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026",
-          "source": "Space.com",
-          "date": "2026-12-25"
-        },
-        {
-          "title": "5 years of the James Webb Space Telescope! See 5 cosmic gifts NASA's flagship space telescope has given astronomers",
-          "summary": "The James Webb Space Telescope launched five years ago on Christmas Day 2021; since then, it has given scientists some incredible gifts, some of which were complete surprises.",
-          "url": "https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers",
-          "source": "Space.com",
-          "date": "2026-12-25"
+          "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+          "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or…",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+          "source": "NASA",
+          "date": "2026-12-29"
         },
         {
           "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
@@ -78,12 +71,26 @@
           "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
           "source": "NASA",
           "date": "2026-12-28"
+        },
+        {
+          "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+          "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or…",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+          "source": "NASA",
+          "date": "2026-12-26"
         }
       ]
     },
     "Animals & Nature": {
       "emoji": "🐾",
       "articles": [
+        {
+          "title": "Carbon clues: How we can improve our knowledge of extinct mammal diets",
+          "summary": "How can scientists learn what extinct animals ate? Fossilized stomach contents—including the infamous \"fish within a fish\"—offer direct evidence, but such finds are exceptional. Another method is far less intuitive…",
+          "url": "https://phys.org/news/2026-12-carbon-clues-knowledge-extinct-mammal.html",
+          "source": "Phys.org",
+          "date": "2026-12-29"
+        },
         {
           "title": "The ambitious plan to catalogue all life on Earth through DNA barcoding",
           "summary": "Almost 1.7 million animal species have had their DNA \"barcodes\" recorded in a digital registry – an initiative some researchers argue is vital for monitoring the loss of biodiversity due to climate change and human…",
@@ -92,11 +99,18 @@
           "date": "2026-12-28"
         },
         {
-          "title": "Open global sound library captures the buzz of 53 mosquito species",
-          "summary": "Mosquito-borne diseases place an extremely heavy burden on human and animal health. In recent years, several technologies have been developed to monitor mosquito vectors, including deep-learning-based technologies used…",
-          "url": "https://phys.org/news/2026-12-global-library-captures-mosquito-species.html",
+          "title": "AI model spots maize leaf diseases and pests from field photos",
+          "summary": "Maize leaves often show disease as small streaks and spots that look alike, and insect pests can be hard to see against the plant. Researchers at Qassim University and two partner universities in Pakistan have tested a…",
+          "url": "https://phys.org/news/2026-12-ai-maize-leaf-diseases-pests.html",
           "source": "Phys.org",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
+        },
+        {
+          "title": "Floating plastic may be a breeding trap for some wildlife, lake experiment reveals",
+          "summary": "Plastic waste is rapidly accumulating in many lakes, rivers, seas and oceans worldwide. Despite the efforts of some governments, clearing this debris or reversing its effects on aquatic habitats has so far proved very…",
+          "url": "https://phys.org/news/2026-12-plastic-wildlife-lake-reveals.html",
+          "source": "Phys.org",
+          "date": "2026-12-29"
         },
         {
           "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
@@ -104,20 +118,6 @@
           "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
           "source": "Science Daily",
           "date": "2026-12-28"
-        },
-        {
-          "title": "A bizarre contagious cancer is spreading from fish to fish",
-          "summary": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
-          "source": "Science Daily",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "'Avengers: Doomsday' mid-credits and post-credits scenes explained",
-          "summary": "A tribute to a legendary actor and a big red dinosaur fulfill the film’s obligatory bonus content.",
-          "url": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-mid-credits-and-post-credits-scenes-explained",
-          "source": "Space.com",
-          "date": "2026-12-23"
         }
       ]
     },
@@ -125,18 +125,25 @@
       "emoji": "🌍",
       "articles": [
         {
-          "title": "Blending storm motion and deep learning to improve short-term rain forecasts for flood-prone basins",
-          "summary": "When intense rain falls on steep mountain terrain, the water reaches the river fast, and a rain forecast that misplaces or mistimes a storm can soon become a wrong flood forecast. South Korea knows this problem well…",
-          "url": "https://phys.org/news/2026-12-blending-storm-motion-deep-short.html",
-          "source": "Phys.org",
-          "date": "2026-12-28"
+          "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
+          "summary": "Scientists analyzing astonishing footage of Myanmar’s 2025 earthquake have captured the first visual evidence that earthquake faults can slip along curved paths. The discovery confirms a long-standing geological theory…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+          "source": "Science Daily",
+          "date": "2026-12-29"
         },
         {
-          "title": "Antarctic air bubbles reveal a 500-year lag between temperature and CO₂ peaks during past warmings",
-          "summary": "During the major deglaciations of the past, roughly 500 years elapsed between the peak temperature in Antarctica and the peak in atmospheric CO₂ concentration. Without calling into question the role of CO₂ in today's…",
-          "url": "https://phys.org/news/2026-12-antarctic-air-reveal-year-lag.html",
+          "title": "Stressed adults are turning to toys—here's the type of play that actually helps, according to research",
+          "summary": "As the news feels more relentless—from conflict to a warming climate—many adults are reaching for something unexpected: toys.",
+          "url": "https://phys.org/news/2026-12-stressed-adults-toys-play.html",
           "source": "Phys.org",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
+        },
+        {
+          "title": "2027 Quadrantid meteor shower: Watch January 4 before dawn",
+          "summary": "The Quadrantid meteor shower has an exceedingly narrow peak, lasting only a few hours. Here's where and when to look. The post 2027 Quadrantid meteor shower: Watch January 4 before dawn first appeared on EarthSky .",
+          "url": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/",
+          "source": "EarthSky",
+          "date": "2026-12-29"
         },
         {
           "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
@@ -144,13 +151,6 @@
           "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
           "source": "Science Daily",
           "date": "2026-12-24"
-        },
-        {
-          "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
-          "summary": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
-          "source": "Science Daily",
-          "date": "2026-12-21"
         },
         {
           "title": "Hydrogen and carbon monoxide sinks on Mars: Signs of life?",
@@ -165,11 +165,11 @@
       "emoji": "🤖",
       "articles": [
         {
-          "title": "Researchers propose a new method for detecting quantum coherence",
-          "summary": "Quantum computers and sensors rely on a fundamental property known as quantum coherence, which is the ability of a system to exist in a superposition of several distinct classical states simultaneously. Verifying that a…",
-          "url": "https://phys.org/news/2026-12-method-quantum-coherence.html",
+          "title": "Researchers develop 4D polarization holography, redefining ecological risk assessment of nanoplastics",
+          "summary": "A research team led by Professor Edmund Lam of the Department of Electrical and Computer Engineering in the Faculty of Engineering at the University of Hong Kong (HKU) has developed Polarization Holographic Imaging…",
+          "url": "https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html",
           "source": "Phys.org",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "title": "AI agents helped researchers beat human competitors in top cosmology contest",
@@ -198,18 +198,18 @@
           "date": "2026-12-28"
         },
         {
-          "title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
-          "summary": "The Ion Traps and Lasers Laboratory at the University of Granada (UGR) has used a single calcium ion as a sensor to characterize the magnetic field of a 7-tesla superconducting magnet cooled without liquid helium. The…",
-          "url": "https://phys.org/news/2026-12-stability-liquid-helium-free-superconducting.html",
+          "title": "A pulse of light reverses electron spin alignment without relying on a magnetic field",
+          "summary": "A research team at the University of Regensburg has discovered how light can be used to selectively turn magnetic properties on and off in a material that is otherwise nonmagnetic. The physicists led by Professor Rupert…",
+          "url": "https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html",
           "source": "Phys.org",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
-          "title": "Color by numbers: A simple formula predicts how dyes absorb light",
-          "summary": "From the green of leaves to the red of blood, color is everywhere in nature. Yet designing new dyes with exactly the right color still relies heavily on trial and error. Now, a researcher from Japan has developed a…",
-          "url": "https://phys.org/news/2026-12-simple-formula-dyes-absorb.html",
+          "title": "'I'm booorrrred!' How parents can approach this big feeling during school breaks",
+          "summary": "School breaks mean lots of time away from usual routines. As the days stretch on, parents may hear a familiar phrase: \"I'm booorrrred!\" Parents may feel pressure to find something entertaining for their children to do…",
+          "url": "https://phys.org/news/2026-12-im-booorrrred-parents-approach-big.html",
           "source": "Phys.org",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "title": "Our 6 favorite astrophotos of 2026, captured by you",
@@ -217,13 +217,6 @@
           "url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
           "source": "Space.com",
           "date": "2026-12-27"
-        },
-        {
-          "title": "6 skywatching highlights that made 2026 unforgettable",
-          "summary": "Here are our six favorite skywatching memories of 2026.",
-          "url": "https://www.space.com/stargazing/6-skywatching-highlights-that-made-2026-unforgettable",
-          "source": "Space.com",
-          "date": "2026-12-24"
         }
       ]
     }
