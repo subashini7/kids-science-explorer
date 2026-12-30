@@ -1,15 +1,22 @@
 {
-  "updated": "2026-12-29T20:38:09Z",
+  "updated": "2026-12-30T23:43:20Z",
   "topics": {
     "Chemistry": {
       "emoji": "🧪",
       "articles": [
         {
-          "title": "Revealing the hidden electronic redistribution behind nickel-catalyzed urea oxidation",
-          "summary": "Understanding how the electronic structure of a catalyst governs its chemical reactivity is a fundamental challenge in chemistry. In the urea oxidation reaction (UOR), nickel-based catalysts have attracted considerable…",
-          "url": "https://phys.org/news/2026-12-revealing-hidden-electronic-redistribution-nickel.html",
-          "source": "Phys.org",
-          "date": "2026-12-29"
+          "title": "2026 NASA Engineering & Safety Center Honor Awards",
+          "summary": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P…",
+          "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+          "source": "NASA",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+          "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in…",
+          "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+          "source": "NASA",
+          "date": "2026-12-30"
         },
         {
           "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
@@ -19,24 +26,17 @@
           "date": "2026-12-28"
         },
         {
-          "title": "Autism’s many genetic causes may share a surprising biological connection",
-          "summary": "Scientists have discovered that different autism-linked genetic mutations disrupt many of the same processes during early brain development in mice. Surprisingly, many of these disruptions appear to be temporary…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
-          "source": "Science Daily",
-          "date": "2026-12-27"
+          "title": "The anatomy of a simple splash of liquid",
+          "summary": "When watched in slow motion, the response to an object falling into water is beautiful. In the video, a drop of water falls onto a smooth surface of water.",
+          "url": "https://phys.org/news/2026-12-anatomy-simple-splash-liquid.html",
+          "source": "Phys.org",
+          "date": "2026-12-30"
         },
         {
-          "title": "Aircraft emissions leave a growing sulfur and aerosol footprint in the stratosphere",
-          "summary": "Commercial aviation is altering the chemistry of the lower stratosphere in ways that could have implications for climate and the ozone layer. A new study drawing on a decade of airborne measurements has found that…",
-          "url": "https://phys.org/news/2026-12-aircraft-emissions-sulfur-aerosol-footprint.html",
-          "source": "Phys.org",
-          "date": "2026-12-29"
-        },
-        {
-          "title": "Offshore generators could turn ocean waves into electricity while helping beaches hold onto sand",
-          "summary": "Ocean waves constantly reshape Australia's coast. They sweep sand along the shores, eroding some beaches while building others up. But as sea levels slowly rise, erosion is gaining the upper hand on many of the world's…",
-          "url": "https://phys.org/news/2026-12-offshore-generators-ocean-electricity-beaches.html",
-          "source": "Phys.org",
+          "title": "The first in-body CRISPR treatment is expected to be approved soon",
+          "summary": "Gene-editing cells inside the body will allow a much wider range of conditions to be treated in a relatively simple, affordable way",
+          "url": "https://www.newscientist.com/article/2604176-the-first-in-body-crispr-treatment-is-expected-to-be-approved-soon/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist",
           "date": "2026-12-29"
         }
       ]
@@ -45,18 +45,18 @@
       "emoji": "🚀",
       "articles": [
         {
-          "title": "Alien rings could be brighter than their own planets",
-          "summary": "NASA's Habitable Worlds Observatory (HWO) is still more than a decade away from launching. However, its proposed mission objectives, particularly the search for exoplanet biosignatures, are providing researchers with a…",
-          "url": "https://phys.org/news/2026-12-alien-brighter-planets.html",
-          "source": "Phys.org",
-          "date": "2026-12-29"
+          "title": "From Hubble to Roman to Webb, 2026 was the year of the space telescope",
+          "summary": "The failed Swift reboost mission, Hubble's 200,000th orbit, and Roman's spectacular first photos are some of the telescope highlights in 2026",
+          "url": "https://www.space.com/astronomy/from-hubble-to-roman-to-webb-2026-was-the-year-of-the-space-telescope",
+          "source": "Space.com",
+          "date": "2026-12-30"
         },
         {
-          "title": "Webb Telescope Brings Hidden Stars to Light",
-          "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA&#8217;s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two…",
-          "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+          "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+          "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth…",
+          "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
           "source": "NASA",
-          "date": "2026-12-28"
+          "date": "2026-12-30"
         },
         {
           "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
@@ -66,31 +66,24 @@
           "date": "2026-12-29"
         },
         {
-          "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-          "summary": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or…",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
-          "source": "NASA",
-          "date": "2026-12-28"
+          "title": "How life could survive Mars' harsh conditions",
+          "summary": "Recent Mars missions have detected organic compounds that raise the possibility of past or even present life on the red planet, although their biological origin remains unconfirmed. A perspective published in PNAS Nexus…",
+          "url": "https://phys.org/news/2026-12-life-survive-mars-harsh-conditions.html",
+          "source": "Phys.org",
+          "date": "2026-12-30"
         },
         {
-          "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-          "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or…",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-          "source": "NASA",
-          "date": "2026-12-26"
+          "title": "Astronauts successfully replace cooling pump on ISS: NASA",
+          "summary": "Two spacewalking astronauts on Tuesday successfully completed the installation of a new cooling pump for the International Space Station, NASA said.",
+          "url": "https://phys.org/news/2026-12-astronauts-successfully-cooling-iss-nasa.html",
+          "source": "Phys.org",
+          "date": "2026-12-30"
         }
       ]
     },
     "Animals & Nature": {
       "emoji": "🐾",
       "articles": [
-        {
-          "title": "Carbon clues: How we can improve our knowledge of extinct mammal diets",
-          "summary": "How can scientists learn what extinct animals ate? Fossilized stomach contents—including the infamous \"fish within a fish\"—offer direct evidence, but such finds are exceptional. Another method is far less intuitive…",
-          "url": "https://phys.org/news/2026-12-carbon-clues-knowledge-extinct-mammal.html",
-          "source": "Phys.org",
-          "date": "2026-12-29"
-        },
         {
           "title": "The ambitious plan to catalogue all life on Earth through DNA barcoding",
           "summary": "Almost 1.7 million animal species have had their DNA \"barcodes\" recorded in a digital registry – an initiative some researchers argue is vital for monitoring the loss of biodiversity due to climate change and human…",
@@ -99,31 +92,52 @@
           "date": "2026-12-28"
         },
         {
-          "title": "AI model spots maize leaf diseases and pests from field photos",
-          "summary": "Maize leaves often show disease as small streaks and spots that look alike, and insect pests can be hard to see against the plant. Researchers at Qassim University and two partner universities in Pakistan have tested a…",
-          "url": "https://phys.org/news/2026-12-ai-maize-leaf-diseases-pests.html",
+          "title": "How fights over mates may have given walruses their tusks",
+          "summary": "One clue to how walruses got their tusks comes from a walrus that didn't have any. Neotherium mirum, known from fossils more than 15 million years old at California's Sharktooth Hill Bonebed, already had an unusual way…",
+          "url": "https://phys.org/news/2026-12-walruses-tusks.html",
           "source": "Phys.org",
-          "date": "2026-12-29"
+          "date": "2026-12-30"
         },
         {
-          "title": "Floating plastic may be a breeding trap for some wildlife, lake experiment reveals",
-          "summary": "Plastic waste is rapidly accumulating in many lakes, rivers, seas and oceans worldwide. Despite the efforts of some governments, clearing this debris or reversing its effects on aquatic habitats has so far proved very…",
-          "url": "https://phys.org/news/2026-12-plastic-wildlife-lake-reveals.html",
+          "title": "A nearly century-old museum skin confirms Kenya's legendary spotted marozi was a lion",
+          "summary": "The marozi, a mythical creature from East Africa with a tawny hide and short mane like a lion's and dense spots on its legs and flanks like a leopard's, has been a scientific puzzle ever since it was first spotted in…",
+          "url": "https://phys.org/news/2026-12-century-museum-skin-kenya-legendary.html",
           "source": "Phys.org",
-          "date": "2026-12-29"
+          "date": "2026-12-30"
         },
         {
-          "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
-          "summary": "Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
-          "source": "Science Daily",
-          "date": "2026-12-28"
+          "title": "Arctic plants may fail to keep up with rapid warming",
+          "summary": "As the Arctic warms, suitable habitats for plants are shifting northward. But many Arctic plants may struggle to keep up, putting them at greater regional risk, according to a new study.",
+          "url": "https://phys.org/news/2026-12-arctic-rapid.html",
+          "source": "Phys.org",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Beetles, spiders and flies, oh my. Scientists find 2,000 critter species sharing our homes",
+          "summary": "Guess who else is home for the holidays? Ladybugs, stink bugs, spiders of all kinds and, in one unfortunate case, an alligator.",
+          "url": "https://phys.org/news/2026-12-beetles-spiders-flies-scientists-critter.html",
+          "source": "Phys.org",
+          "date": "2026-12-30"
         }
       ]
     },
     "Earth & Climate": {
       "emoji": "🌍",
       "articles": [
+        {
+          "title": "How climate change is complicating lending to some of the world's poorest",
+          "summary": "From more severe floods and wildfires to intensifying heat waves and longer droughts, climate change is making it harder for people to protect their homes and earn a living.",
+          "url": "https://phys.org/news/2026-12-climate-complicating-world-poorest.html",
+          "source": "Phys.org",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Gravity shapes seafloor volcanoes on ocean worlds",
+          "summary": "When we think of ocean worlds, we often think of Earth since that's the only planet we know of that has oceans. However, while Earth has surface oceans, there are several planetary bodies within our own solar system…",
+          "url": "https://phys.org/news/2026-12-gravity-seafloor-volcanoes-ocean-worlds.html",
+          "source": "Phys.org",
+          "date": "2026-12-30"
+        },
         {
           "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
           "summary": "Scientists analyzing astonishing footage of Myanmar’s 2025 earthquake have captured the first visual evidence that earthquake faults can slip along curved paths. The discovery confirms a long-standing geological theory…",
@@ -132,32 +146,18 @@
           "date": "2026-12-29"
         },
         {
-          "title": "Stressed adults are turning to toys—here's the type of play that actually helps, according to research",
-          "summary": "As the news feels more relentless—from conflict to a warming climate—many adults are reaching for something unexpected: toys.",
-          "url": "https://phys.org/news/2026-12-stressed-adults-toys-play.html",
+          "title": "'Unrelenting' storms set to slam California",
+          "summary": "California on Tuesday was buckling up for a week of extreme weather against the backdrop of El Niño, as powerful storms were expected to batter the region with intense rain and violent winds as well as heavy mountain…",
+          "url": "https://phys.org/news/2026-12-unrelenting-storms-slam-california.html",
           "source": "Phys.org",
-          "date": "2026-12-29"
+          "date": "2026-12-30"
         },
         {
-          "title": "2027 Quadrantid meteor shower: Watch January 4 before dawn",
-          "summary": "The Quadrantid meteor shower has an exceedingly narrow peak, lasting only a few hours. Here's where and when to look. The post 2027 Quadrantid meteor shower: Watch January 4 before dawn first appeared on EarthSky .",
-          "url": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/",
-          "source": "EarthSky",
-          "date": "2026-12-29"
-        },
-        {
-          "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
-          "summary": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
-          "source": "Science Daily",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "Hydrogen and carbon monoxide sinks on Mars: Signs of life?",
-          "summary": "There are hydrogen and carbon monoxide sinks on Mars. On Earth, similar sinks are created by microbes. Could the same be true for Mars? The post Hydrogen and carbon monoxide sinks on Mars: Signs of life? first appeared…",
-          "url": "https://earthsky.org/space/hydrogen-and-carbon-monoxide-sinks-mars-life-astrobiology/",
-          "source": "EarthSky",
-          "date": "2026-12-24"
+          "title": "In Antarctica, an ice pilot takes on the frozen ocean",
+          "summary": "After six days navigating seas where waves towered as high as 12 meters (39 feet), the French icebreaker L'Astrolabe and its supply cargo finally neared the Dumont d'Urville research station beyond the Antarctic Circle.",
+          "url": "https://phys.org/news/2026-12-antarctica-ice-frozen-ocean.html",
+          "source": "Phys.org",
+          "date": "2026-12-30"
         }
       ]
     },
@@ -165,11 +165,11 @@
       "emoji": "🤖",
       "articles": [
         {
-          "title": "Researchers develop 4D polarization holography, redefining ecological risk assessment of nanoplastics",
-          "summary": "A research team led by Professor Edmund Lam of the Department of Electrical and Computer Engineering in the Faculty of Engineering at the University of Hong Kong (HKU) has developed Polarization Holographic Imaging…",
-          "url": "https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html",
-          "source": "Phys.org",
-          "date": "2026-12-29"
+          "title": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
+          "summary": "Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to better computer memory and more powerful…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
+          "source": "Science Daily",
+          "date": "2026-12-30"
         },
         {
           "title": "AI agents helped researchers beat human competitors in top cosmology contest",
@@ -177,19 +177,19 @@
           "url": "https://www.space.com/technology/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmology-contest",
           "source": "Space.com",
           "date": "2026-12-28"
-        },
-        {
-          "title": "AI vs encryption – will our data be safe in 2027?",
-          "summary": "Artificial intelligence has made massive strides in cracking the encryption that keeps the internet secure",
-          "url": "https://www.newscientist.com/article/2605808-ai-vs-encryption-will-our-data-be-safe-in-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist",
-          "date": "2026-12-27"
         }
       ]
     },
     "Physics": {
       "emoji": "⚡",
       "articles": [
+        {
+          "title": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force",
+          "summary": "Dark matter has mostly been an explanation for the universe's excess gravity, which cannot be explained by the observed ordinary matter. So far, no experiments have actually found dark matter particles.",
+          "url": "https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html",
+          "source": "Phys.org",
+          "date": "2026-12-30"
+        },
         {
           "title": "Strange distortions in cosmic light could unmask dark matter",
           "summary": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could…",
@@ -198,18 +198,18 @@
           "date": "2026-12-28"
         },
         {
-          "title": "A pulse of light reverses electron spin alignment without relying on a magnetic field",
-          "summary": "A research team at the University of Regensburg has discovered how light can be used to selectively turn magnetic properties on and off in a material that is otherwise nonmagnetic. The physicists led by Professor Rupert…",
-          "url": "https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html",
-          "source": "Phys.org",
+          "title": "The “impossible” LED breakthrough that could change everything",
+          "summary": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light. The breakthrough could unlock powerful new…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
+          "source": "Science Daily",
           "date": "2026-12-29"
         },
         {
-          "title": "'I'm booorrrred!' How parents can approach this big feeling during school breaks",
-          "summary": "School breaks mean lots of time away from usual routines. As the days stretch on, parents may hear a familiar phrase: \"I'm booorrrred!\" Parents may feel pressure to find something entertaining for their children to do…",
-          "url": "https://phys.org/news/2026-12-im-booorrrred-parents-approach-big.html",
-          "source": "Phys.org",
-          "date": "2026-12-29"
+          "title": "How low should your blood pressure go? Researchers make the case for going lower",
+          "summary": "Targeting a systolic blood pressure below 120 mm Hg could prevent more heart attacks, strokes, and cases of heart failure, even when blood pressure measurements are imperfect. Researchers found that the overall health…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222034139.htm",
+          "source": "Science Daily",
+          "date": "2026-12-30"
         },
         {
           "title": "Our 6 favorite astrophotos of 2026, captured by you",
