@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T23:43:20Z",
+  "updated": "2026-12-31T20:25:05Z",
   "topics": {
     "Chemistry": {
       "emoji": "🧪",
@@ -10,6 +10,13 @@
           "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
           "source": "NASA",
           "date": "2026-12-30"
+        },
+        {
+          "title": "Experiment finds first evidence of solar neutrino absorption on argon",
+          "summary": "Neutrinos are elementary particles with no electric charge that interact very weakly with other matter. While the fusion reactions in the sun produce a vast number of neutrinos, detecting their interactions with other…",
+          "url": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html",
+          "source": "Phys.org",
+          "date": "2026-12-31"
         },
         {
           "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
@@ -26,18 +33,11 @@
           "date": "2026-12-28"
         },
         {
-          "title": "The anatomy of a simple splash of liquid",
-          "summary": "When watched in slow motion, the response to an object falling into water is beautiful. In the video, a drop of water falls onto a smooth surface of water.",
-          "url": "https://phys.org/news/2026-12-anatomy-simple-splash-liquid.html",
-          "source": "Phys.org",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "The first in-body CRISPR treatment is expected to be approved soon",
-          "summary": "Gene-editing cells inside the body will allow a much wider range of conditions to be treated in a relatively simple, affordable way",
-          "url": "https://www.newscientist.com/article/2604176-the-first-in-body-crispr-treatment-is-expected-to-be-approved-soon/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist",
-          "date": "2026-12-29"
+          "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+          "summary": "Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties. The discovery could unlock sustainable production of valuable natural compounds that…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+          "source": "Science Daily",
+          "date": "2026-12-31"
         }
       ]
     },
@@ -52,6 +52,13 @@
           "date": "2026-12-30"
         },
         {
+          "title": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
+          "summary": "Astronomers have found an unusual ring-like structure in RUBIES-166691, a massive, dust-obscured galaxy seen when the universe was about 1.5 billion years old. James Webb Space Telescope observations reveal that…",
+          "url": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
+          "source": "Phys.org",
+          "date": "2026-12-31"
+        },
+        {
           "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
           "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth…",
           "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
@@ -59,31 +66,31 @@
           "date": "2026-12-30"
         },
         {
-          "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-          "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or…",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+          "title": "On this day in space! Dec. 31, 2004: NASA's Cassini spacecraft flies by Saturn's walnut moon Iapetus",
+          "summary": "On Dec. 31, 2004, NASA's Cassini spacecraft flew by Iapetus, Saturn's third largest moon. Here's why the flyby mattered.",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026",
+          "source": "Space.com",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Artemis III SLS Short Stack Rolls Out",
+          "summary": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space…",
+          "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
           "source": "NASA",
-          "date": "2026-12-29"
-        },
-        {
-          "title": "How life could survive Mars' harsh conditions",
-          "summary": "Recent Mars missions have detected organic compounds that raise the possibility of past or even present life on the red planet, although their biological origin remains unconfirmed. A perspective published in PNAS Nexus…",
-          "url": "https://phys.org/news/2026-12-life-survive-mars-harsh-conditions.html",
-          "source": "Phys.org",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Astronauts successfully replace cooling pump on ISS: NASA",
-          "summary": "Two spacewalking astronauts on Tuesday successfully completed the installation of a new cooling pump for the International Space Station, NASA said.",
-          "url": "https://phys.org/news/2026-12-astronauts-successfully-cooling-iss-nasa.html",
-          "source": "Phys.org",
-          "date": "2026-12-30"
+          "date": "2026-12-31"
         }
       ]
     },
     "Animals & Nature": {
       "emoji": "🐾",
       "articles": [
+        {
+          "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+          "summary": "Australasia was once dominated by a bizarre family of crocodilians that included giant aquatic predators, dwarf island species, and formidable hunters that stalked prey on land. Fossil and archaeological evidence…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+          "source": "Science Daily",
+          "date": "2026-12-31"
+        },
         {
           "title": "The ambitious plan to catalogue all life on Earth through DNA barcoding",
           "summary": "Almost 1.7 million animal species have had their DNA \"barcodes\" recorded in a digital registry – an initiative some researchers argue is vital for monitoring the loss of biodiversity due to climate change and human…",
@@ -111,13 +118,6 @@
           "url": "https://phys.org/news/2026-12-arctic-rapid.html",
           "source": "Phys.org",
           "date": "2026-12-30"
-        },
-        {
-          "title": "Beetles, spiders and flies, oh my. Scientists find 2,000 critter species sharing our homes",
-          "summary": "Guess who else is home for the holidays? Ladybugs, stink bugs, spiders of all kinds and, in one unfortunate case, an alligator.",
-          "url": "https://phys.org/news/2026-12-beetles-spiders-flies-scientists-critter.html",
-          "source": "Phys.org",
-          "date": "2026-12-30"
         }
       ]
     },
@@ -130,6 +130,13 @@
           "url": "https://phys.org/news/2026-12-climate-complicating-world-poorest.html",
           "source": "Phys.org",
           "date": "2026-12-30"
+        },
+        {
+          "title": "Study identifies invasive plants that can intensify wildfires in Chile",
+          "summary": "Climate change, prolonged droughts and increasingly hot summers are among the factors raising the risk of wildfires in Chile and contributing to their spread. Other, less widely recognized factors may also play a role…",
+          "url": "https://phys.org/news/2026-12-invasive-wildfires-chile.html",
+          "source": "Phys.org",
+          "date": "2026-12-31"
         },
         {
           "title": "Gravity shapes seafloor volcanoes on ocean worlds",
@@ -151,13 +158,6 @@
           "url": "https://phys.org/news/2026-12-unrelenting-storms-slam-california.html",
           "source": "Phys.org",
           "date": "2026-12-30"
-        },
-        {
-          "title": "In Antarctica, an ice pilot takes on the frozen ocean",
-          "summary": "After six days navigating seas where waves towered as high as 12 meters (39 feet), the French icebreaker L'Astrolabe and its supply cargo finally neared the Dumont d'Urville research station beyond the Antarctic Circle.",
-          "url": "https://phys.org/news/2026-12-antarctica-ice-frozen-ocean.html",
-          "source": "Phys.org",
-          "date": "2026-12-30"
         }
       ]
     },
@@ -169,7 +169,7 @@
           "summary": "Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to better computer memory and more powerful…",
           "url": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
           "source": "Science Daily",
-          "date": "2026-12-30"
+          "date": "2026-12-29"
         },
         {
           "title": "AI agents helped researchers beat human competitors in top cosmology contest",
