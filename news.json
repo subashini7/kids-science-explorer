@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T20:25:05Z",
+  "updated": "2027-01-01T20:40:41Z",
   "topics": {
     "Chemistry": {
       "emoji": "🧪",
@@ -10,6 +10,13 @@
           "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
           "source": "NASA",
           "date": "2026-12-30"
+        },
+        {
+          "title": "Rethinking AC electrosynthesis: Direct current can be just as selective and more efficient",
+          "summary": "For more than a century, chemists who use electricity to drive chemical reactions have relied primarily on direct current (DC), in which electricity flows in one direction and each electrode maintains a fixed role. More…",
+          "url": "https://phys.org/news/2026-12-rethinking-ac-electrosynthesis-current-efficient.html",
+          "source": "Phys.org",
+          "date": "2027-01-01"
         },
         {
           "title": "Experiment finds first evidence of solar neutrino absorption on argon",
@@ -26,24 +33,24 @@
           "date": "2026-12-30"
         },
         {
-          "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
-          "summary": "Scientists have uncovered a strange form of quantum magnetism in sodium superoxide that effectively operates in just one dimension. When cooled to extremely low temperatures, the material appears to enter an unusual…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
+          "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+          "summary": "Scientists have identified two types of brain cells with altered gene activity in people with depression, revealing disruptions in systems that regulate mood, stress, and inflammation. The breakthrough could open the…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
           "source": "Science Daily",
-          "date": "2026-12-28"
-        },
-        {
-          "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
-          "summary": "Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties. The discovery could unlock sustainable production of valuable natural compounds that…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
-          "source": "Science Daily",
-          "date": "2026-12-31"
+          "date": "2027-01-01"
         }
       ]
     },
     "Space & Astronomy": {
       "emoji": "🚀",
       "articles": [
+        {
+          "title": "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
+          "summary": "From NASA's next Artemis mission and a new generation of lunar landers to Mars exploration and asteroid hunting, 2027 is shaping up to be another big year for spaceflight.",
+          "url": "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027",
+          "source": "Space.com",
+          "date": "2027-01-01"
+        },
         {
           "title": "From Hubble to Roman to Webb, 2026 was the year of the space telescope",
           "summary": "The failed Swift reboost mission, Hubble's 200,000th orbit, and Roman's spectacular first photos are some of the telescope highlights in 2026",
@@ -59,25 +66,18 @@
           "date": "2026-12-31"
         },
         {
+          "title": "On this day in space! Jan. 1, 1801: Sicilian astronomer Giuseppe Piazzi discovers dwarf planet Ceres, the largest asteroid in the asteroid belt",
+          "summary": "On January 1, 1801, a Sicilian astronomer named Giuseppe Piazzi discovered the dwarf planet Ceres orbiting the sun between Mars and Jupiter. Here's why it mattered.",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-january-1-2027",
+          "source": "Space.com",
+          "date": "2027-01-01"
+        },
+        {
           "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
           "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth…",
           "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
           "source": "NASA",
           "date": "2026-12-30"
-        },
-        {
-          "title": "On this day in space! Dec. 31, 2004: NASA's Cassini spacecraft flies by Saturn's walnut moon Iapetus",
-          "summary": "On Dec. 31, 2004, NASA's Cassini spacecraft flew by Iapetus, Saturn's third largest moon. Here's why the flyby mattered.",
-          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026",
-          "source": "Space.com",
-          "date": "2026-12-31"
-        },
-        {
-          "title": "Artemis III SLS Short Stack Rolls Out",
-          "summary": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space…",
-          "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
-          "source": "NASA",
-          "date": "2026-12-31"
         }
       ]
     },
@@ -90,13 +90,6 @@
           "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
           "source": "Science Daily",
           "date": "2026-12-31"
-        },
-        {
-          "title": "The ambitious plan to catalogue all life on Earth through DNA barcoding",
-          "summary": "Almost 1.7 million animal species have had their DNA \"barcodes\" recorded in a digital registry – an initiative some researchers argue is vital for monitoring the loss of biodiversity due to climate change and human…",
-          "url": "https://www.newscientist.com/article/2604455-the-ambitious-plan-to-catalogue-all-life-on-earth-through-dna-barcoding/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist",
-          "date": "2026-12-28"
         },
         {
           "title": "How fights over mates may have given walruses their tusks",
@@ -113,9 +106,16 @@
           "date": "2026-12-30"
         },
         {
-          "title": "Arctic plants may fail to keep up with rapid warming",
-          "summary": "As the Arctic warms, suitable habitats for plants are shifting northward. But many Arctic plants may struggle to keep up, putting them at greater regional risk, according to a new study.",
-          "url": "https://phys.org/news/2026-12-arctic-rapid.html",
+          "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+          "summary": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+          "source": "Science Daily",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "Can a bellbird really kill a gum tree? Amazingly, the answer is 'yes' (with some help)",
+          "summary": "The punctuated chiming of a bellbird colony is surely one of the defining experiences of eucalypt woodland in southeastern Australia. If you've walked close to a bellbird colony, you suddenly become aware of the…",
+          "url": "https://phys.org/news/2026-12-bellbird-gum-tree-amazingly.html",
           "source": "Phys.org",
           "date": "2026-12-30"
         }
@@ -130,6 +130,13 @@
           "url": "https://phys.org/news/2026-12-climate-complicating-world-poorest.html",
           "source": "Phys.org",
           "date": "2026-12-30"
+        },
+        {
+          "title": "New imaging technology spots genes that shape soybean roots",
+          "summary": "The global population is growing, and we need the food to support it. At the same time, extreme weather is becoming more frequent, increasing the likelihood of floods and droughts even in the world's agricultural…",
+          "url": "https://phys.org/news/2026-12-imaging-technology-genes-soybean-roots.html",
+          "source": "Phys.org",
+          "date": "2027-01-01"
         },
         {
           "title": "Study identifies invasive plants that can intensify wildfires in Chile",
@@ -151,13 +158,6 @@
           "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
           "source": "Science Daily",
           "date": "2026-12-29"
-        },
-        {
-          "title": "'Unrelenting' storms set to slam California",
-          "summary": "California on Tuesday was buckling up for a week of extreme weather against the backdrop of El Niño, as powerful storms were expected to batter the region with intense rain and violent winds as well as heavy mountain…",
-          "url": "https://phys.org/news/2026-12-unrelenting-storms-slam-california.html",
-          "source": "Phys.org",
-          "date": "2026-12-30"
         }
       ]
     },
@@ -191,18 +191,18 @@
           "date": "2026-12-30"
         },
         {
-          "title": "Strange distortions in cosmic light could unmask dark matter",
-          "summary": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could…",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
-          "source": "Science Daily",
-          "date": "2026-12-28"
-        },
-        {
           "title": "The “impossible” LED breakthrough that could change everything",
           "summary": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light. The breakthrough could unlock powerful new…",
           "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
           "source": "Science Daily",
           "date": "2026-12-29"
+        },
+        {
+          "title": "Strange distortions in cosmic light could unmask dark matter",
+          "summary": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could…",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+          "source": "Science Daily",
+          "date": "2026-12-28"
         },
         {
           "title": "How low should your blood pressure go? Researchers make the case for going lower",
